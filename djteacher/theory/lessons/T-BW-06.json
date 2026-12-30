@@ -1,0 +1,322 @@
+{
+ "id": "T-BW-06",
+ "track": "bollywood",
+ "title": "Eras and styles a Bollywood DJ needs",
+ "level": 2,
+ "prerequisites": [
+  "T-BW-04",
+  "T-CORE-09"
+ ],
+ "skills": [
+  "theory_genre_bollywood",
+  "theory_sets"
+ ],
+ "summary": "Film song has moved through styles including disco, romantic ghazal-pop, remix albums and DJ-shaped party sounds. Knowing roughly which is which helps you build blocks a crowd recognises.",
+ "sections": [
+  {
+   "heading": "Film song as popular music",
+   "body": "Song numbers have been a regular feature of Indian cinema since 1931 [s1]. Cassettes dominated the industry in the 1980s and 1990s before online streaming [s1]. Punjabi is also used in some Bollywood songs [s1].",
+   "claims": [
+    {
+     "text": "Song numbers have been a regular feature of Indian cinema since 1931",
+     "source": "s1",
+     "quote": "Right from the advent of Indian cinema in 1931, musicals with song numbers have been a regular feature in Indian cinema."
+    },
+    {
+     "text": "Cassettes dominated the industry in the 1980s and 1990s before online streaming",
+     "source": "s1",
+     "quote": "The industry was dominated by cassette tapes in the 1980s and 1990s, before transitioning to online streaming in the 2000s"
+    },
+    {
+     "text": "Punjabi is also used in some Bollywood songs",
+     "source": "s1",
+     "quote": "Punjabi is also occasionally used for Bollywood songs."
+    }
+   ]
+  },
+  {
+   "heading": "Disco and 90s romance",
+   "body": "South Asian disco, popularised by film music, peaked in the early 1980s [s1]. Aashiqui (1990) sparked a wave of ghazal-style romantic music that dominated the early 1990s [s1].",
+   "claims": [
+    {
+     "text": "South Asian disco, popularised by film music, peaked in the early 1980s",
+     "source": "s1",
+     "quote": "disco peaked in popularity in the early 1980s, when a South Asian disco scene arose, popularised by filmi Bollywood music"
+    },
+    {
+     "text": "Aashiqui (1990) sparked a wave of ghazal-style romantic music that dominated the early 1990s",
+     "source": "s1",
+     "quote": "sparked by the success of Nadeem–Shravan's Aashiqui (1990). It had a big impact on Bollywood music at the time, ushering in ghazal-type romantic music that dominated the early 1990s"
+    }
+   ]
+  },
+  {
+   "heading": "Item numbers",
+   "body": "An item number is a song inserted into a film that may or may not matter to the plot [s2]. The term describes a catchy, upbeat dance sequence [s2]. Item numbers are strongly associated with the objectification of women on screen [s2].",
+   "claims": [
+    {
+     "text": "An item number is a song inserted into a film that may or may not matter to the plot",
+     "source": "s2",
+     "quote": "an item number or special song is a musical number inserted into a film that may or may not have any relevance to the plot."
+    },
+    {
+     "text": "The term describes a catchy, upbeat dance sequence",
+     "source": "s2",
+     "quote": "to describe a catchy, upbeat, often provocative dance sequence performed in a movie."
+    },
+    {
+     "text": "Item numbers are strongly associated with the objectification of women on screen",
+     "source": "s2",
+     "quote": "Such item numbers are strongly associated with the objectification of women on screen"
+    }
+   ]
+  },
+  {
+   "heading": "Remix, mashup and DJ culture",
+   "body": "Bally Sagoo signed with Sony in 1994 to make Bollywood Flashback, reworking film songs [s3]. A Sarai essay argues that DJ-produced remix aesthetics have influenced how film songs are recorded [s4]. The same essay credits DJ Kiran Kamath with introducing the Bollywood mashup, with the Zero Hour Mashup at the end of 2011 [s4]. A DJ edit changes arrangement for live use; it is not automatically a remix [s5]. Older or variable-tempo tracks need their grids checked at the start and end [s5].",
+   "claims": [
+    {
+     "text": "Bally Sagoo signed with Sony in 1994 to make Bollywood Flashback, reworking film songs",
+     "source": "s3",
+     "quote": "In 1994, Sagoo signed with Sony Records to produce Bollywood Flashback. He became the first Indian artist to reach national mainstream radio when the album track \"Chura Liya\" (a re-working of Asha Bhosle's song)"
+    },
+    {
+     "text": "A Sarai essay argues that DJ-produced remix aesthetics have influenced how film songs are recorded",
+     "source": "s4",
+     "quote": "This aesthetics of the remix (DJ produced techno music) has influenced the film industry’s song recording techniques."
+    },
+    {
+     "text": "The same essay credits DJ Kiran Kamath with introducing the Bollywood mashup, with the Zero Hour Mashup at the end of 2011",
+     "source": "s4",
+     "quote": "Kiran Kamath who first introduced the concept of the mashup in Bollywood with his Zero Hour Mashup (released by T- Series) at the end of 2011"
+    },
+    {
+     "text": "A DJ edit changes arrangement for live use; it is not automatically a remix",
+     "source": "s5",
+     "quote": "It is not automatically a remix: an edit may keep the recognizable song intact while changing its structure for practical use."
+    },
+    {
+     "text": "Older or variable-tempo tracks need their grids checked at the start and end",
+     "source": "s5",
+     "quote": "Check the beginning and ending of older or variable-tempo tracks instead of trusting the first analyzed grid."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Tag each track with an era and a style (classic, 90s romantic, disco, item/dance, Punjabi pop, remix, EDM remix) so you can build a block from one family.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Prefer a clearly labelled edit or remix when you need a drum intro, and listen to it first.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "A practitioner suggests grouping tracks that share an era, language, rhythm or energy, then using a flexible track to move on [s5].",
+   "source": "s5",
+   "quote": "Group a few tracks that share an era, language, rhythm, or energy level.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: For older recordings that you have not grid-checked, plan cuts and echo-outs, not long blends.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Bollywood",
+   "title": "Music of Bollywood",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Item_number",
+   "title": "Item number",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://en.wikipedia.org/wiki/Bally_Sagoo",
+   "title": "Bally Sagoo",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://sarai.net/item-numbers-and-loudness/",
+   "title": "Item Numbers and Loudness",
+   "publisher": "Sarai (CSDS)",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://lunarkal.com/bollywood-dj-edits-desi-weddings/",
+   "title": "Bollywood DJ Edits: A Practical Desi Wedding Set Plan",
+   "publisher": "Lunarkal",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is an item number?",
+   "options": [
+    "A wedding prayer",
+    "The first song on a CD",
+    "A drum solo",
+    "A song in a film that may or may not matter to the plot"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "It is an inserted special song [s2].",
+   "source": "s2",
+   "quote": "may or may not have any relevance to the plot."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Which film started the early-1990s ghazal-style romantic wave described here?",
+   "options": [
+    "Silsila",
+    "Shool",
+    "Woh Kaun Thi",
+    "Aashiqui"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Aashiqui (1990) sparked it [s1].",
+   "source": "s1",
+   "quote": "sparked by the success of Nadeem–Shravan's Aashiqui (1990)"
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A DJ edit is always a remix.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "An edit may keep the song intact and only change its structure [s5].",
+   "source": "s5",
+   "quote": "It is not automatically a remix"
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Which 1994 project reworked film songs with a DJ-producer?",
+   "options": [
+    "Disco Dancer",
+    "Zero Hour Mashup",
+    "Aashiqui",
+    "Bollywood Flashback"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Bally Sagoo made Bollywood Flashback [s3].",
+   "source": "s3",
+   "quote": "In 1994, Sagoo signed with Sony Records to produce Bollywood Flashback."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "When did South Asian disco peak, according to the article?",
+   "options": [
+    "Early 1980s",
+    "Early 1960s",
+    "Late 1990s",
+    "2010s"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Early 1980s [s1].",
+   "source": "s1",
+   "quote": "disco peaked in popularity in the early 1980s"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Make a crate list for your seven bollywood and punjabi files with columns: era (check the release year yourself), style, original or remix/edit, grid stable or not.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L9.GRID",
+   "self_check": "Every year has a source you looked up, not a guess, and every 'stable' track has been checked at both ends."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Play the first and last minute of each track with the metronome-like waveform grid visible. Flag any where the markers slide off the drums.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L9.GRID",
+   "self_check": "Flagged tracks are either re-analysed with variable BPM or given a short dependable section marked by hot cues."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Build a two-track mini-block from one style (for example two upbeat film party songs) and join them with one technique.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L3.D9",
+   "self_check": "A listener would say both songs belong to the same part of the night; if unsure, record it and listen the next day."
+  }
+ ],
+ "caveats": [
+  "This is a sketch, not a history. Large areas (1940s-70s classics, regional industries, Indipop, current trends) are only touched or left out.",
+  "Release years and styles of the tracks in your folders were not researched; look them up.",
+  "No source was found on how older film recordings' tempo behaves, so no claim is made about recording methods. Check each grid.",
+  "Wikipedia sections cited here have their own incomplete citations; treat dates as approximate."
+ ],
+ "glossary": [
+  {
+   "term": "filmi",
+   "definition": "Of or from films, used for film music",
+   "source": "s1"
+  },
+  {
+   "term": "item number",
+   "definition": "Special inserted dance song",
+   "source": "s2"
+  },
+  {
+   "term": "DJ edit",
+   "definition": "Version rearranged for live DJ use",
+   "source": "s5"
+  },
+  {
+   "term": "mashup",
+   "definition": "A kind of remix that grows out of the aesthetic of sampling",
+   "source": "s4"
+  }
+ ]
+}

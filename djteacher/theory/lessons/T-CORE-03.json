@@ -1,0 +1,280 @@
+{
+ "id": "T-CORE-03",
+ "track": "core",
+ "title": "Song form: intro, verse, chorus, bridge, outro",
+ "level": 1,
+ "prerequisites": [
+  "T-CORE-02"
+ ],
+ "skills": [
+  "theory_structure"
+ ],
+ "summary": "Songs are built from sections with different jobs. If you can name the section you are hearing, you can decide where to come in and where to get out.",
+ "sections": [
+  {
+   "heading": "Sections and form",
+   "body": "The combination of a song's sections is its structure, or form [s1]. In pop and rock, a section typically lasts between 8 and 24 bars and holds 2 to 4 phrases [s2]. Core sections such as verse and chorus carry the main content, while auxiliary sections such as intro and outro frame them [s2].",
+   "claims": [
+    {
+     "text": "The combination of a song's sections is its structure, or form.",
+     "source": "s1",
+     "quote": "The combination of a song's sections is the song's structure or form."
+    },
+    {
+     "text": "In pop and rock, a section typically lasts between 8 and 24 bars and holds 2 to 4 phrases.",
+     "source": "s2",
+     "quote": "In pop/rock music, a section typically spans between 8 and 24 bars and includes 2–4 phrases."
+    },
+    {
+     "text": "Core sections such as verse and chorus carry the main content, while auxiliary sections such as intro and outro frame them.",
+     "source": "s2",
+     "quote": "core section: Core sections form the main musical and poetic content of a song. … auxiliary section: Auxiliary modules help to frame the core modules, introducing them, providing temporary relief from them, or winding down from them."
+    }
+   ]
+  },
+  {
+   "heading": "Verse, pre-chorus, chorus",
+   "body": "Verses usually change their lyrics each time and often move the story on [s3]. Choruses keep mostly the same lyrics each time and contain the title lyrics or hook [s3]. A chorus typically sounds more intense than the verse [s3]. A pre-chorus is recognised most easily by a gain in energy [s3].",
+   "claims": [
+    {
+     "text": "Verses usually change their lyrics each time and often move the story on.",
+     "source": "s3",
+     "quote": "Verse sections are lyric-variant and often contain lyrics that advance the narrative."
+    },
+    {
+     "text": "Choruses keep mostly the same lyrics each time and contain the title lyrics or hook.",
+     "source": "s3",
+     "quote": "Chorus sections are lyric-invariant and contain the primary lyrical material of the song (the title lyrics and/or lyrical hook)."
+    },
+    {
+     "text": "A chorus typically sounds more intense than the verse.",
+     "source": "s3",
+     "quote": "Chorus function is also typified by heightened musical intensity relative to the verse"
+    },
+    {
+     "text": "A pre-chorus is recognised most easily by a gain in energy.",
+     "source": "s3",
+     "quote": "Prechorus sections can be recognized most easily by energy gain."
+    }
+   ]
+  },
+  {
+   "heading": "Bridge, intro and outro",
+   "body": "A bridge brings something new that contrasts with the rest, usually before a return to the chorus [s4]. The intro sets up the rhythm, mood or main ideas before the song gets going [s4]. The outro brings the track to an end, often by taking elements away bit by bit [s4]. A drum fill is a common way to signal the end of a phrase or section [s2].",
+   "claims": [
+    {
+     "text": "A bridge brings something new that contrasts with the rest, usually before a return to the chorus.",
+     "source": "s4",
+     "quote": "Bridge – Something new that contrasts with the rest, often almost like a different song. It bridges what’s happened so far and the finale, which is usually a return to the chorus."
+    },
+    {
+     "text": "The intro sets up the rhythm, mood or main ideas before the song gets going.",
+     "source": "s4",
+     "quote": "Intro – The opening, setting up the rhythm, mood or main ideas before the song gets going."
+    },
+    {
+     "text": "The outro brings the track to an end, often by taking elements away bit by bit.",
+     "source": "s4",
+     "quote": "Outro – The closing section, bringing the track to an end, often by taking elements away bit by bit."
+    },
+    {
+     "text": "A drum fill is a common way to signal the end of a phrase or section.",
+     "source": "s2",
+     "quote": "The end of the verse is signaled by a drum fill, a common end-of-phrase or end-of-section gesture."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Check the intro and outro before a gig: short pop intros are harder to mix, and many pop songs have no outro. [s4]",
+   "source": "s4",
+   "quote": "Pop intros are often very short: good for radio, not so good for DJs. … Plenty of pop songs don’t have one, which is a pain when you want to mix out.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Label your hot cues with section names (intro, verse, chorus, outro) so you can choose an entry and exit point at a glance.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://learningmusic.ableton.com/song-structure/song-structure.html",
+   "title": "Play with song structures (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-form-in-popular-music/",
+   "title": "Introduction to Form in Popular Music (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+   "title": "Verse-Chorus Form (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.digitaldjtips.com/song-sections-every-dj-should-know/",
+   "title": "What's A Breakdown? The 14 Song Sections Every DJ Should Know",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Which section usually has the same words every time and contains the hook?",
+   "options": [
+    "Verse",
+    "Chorus",
+    "Intro",
+    "Bridge"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The chorus is lyric-invariant and holds the title or hook. [s3]",
+   "source": "s3",
+   "quote": "Chorus sections are lyric-invariant and contain the primary lyrical material"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What is the easiest clue that you are in a pre-chorus?",
+   "options": [
+    "Energy is building",
+    "The song has stopped",
+    "The key is minor",
+    "The vocals are gone"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Pre-choruses are recognised by energy gain. [s3]",
+   "source": "s3",
+   "quote": "Prechorus sections can be recognized most easily by energy gain."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A bridge usually repeats the same material as the verse.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A bridge contrasts with the rest. [s4]",
+   "source": "s4",
+   "quote": "Bridge – Something new that contrasts with the rest"
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "question": "Which are auxiliary (framing) sections?",
+   "options": [
+    "Intro",
+    "Outro",
+    "Verse",
+    "Chorus"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Intros and outros frame the core sections. [s2]",
+   "source": "s2",
+   "quote": "They can include introduction, outro, or coda sections."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "Every pop song has an outro you can mix out of.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Plenty of pop songs have no outro. [s4]",
+   "source": "s4",
+   "quote": "Plenty of pop songs don’t have one, which is a pain when you want to mix out."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Map \"Until I Found You\" (romantic pop) section by section: name each section and count its bars.",
+   "folders": [
+    "romantic pop"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Check each chorus you marked has mostly the same words; check each verse has different words."
+  },
+  {
+   "id": "p2",
+   "type": "listen",
+   "instructions": "Play \"Abhi Toh Party Shuru Hui Hai\" (bollywood) and call out each section change the moment it happens. Note what told you: lyrics, a fill, or a change of energy.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": null,
+   "self_check": "Play it again with your notes: every change you called should match an audible clue."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Set hot cues at intro, first chorus and outro (or last section) on two tracks, then fade from one outro into the other intro.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L2.D6",
+   "self_check": "If you cannot find a usable intro or outro, note it: that track needs a different transition."
+  }
+ ],
+ "caveats": [
+  "Verse-chorus labels come mainly from Western pop and rock; Bollywood and club tracks often need different names (see the other lessons).",
+  "Listeners do not always agree on a section name, and Digital DJ Tips says as much.",
+  "Not every song has a pre-chorus or a bridge."
+ ],
+ "glossary": [
+  {
+   "term": "Form",
+   "definition": "The combination and order of a song's sections.",
+   "source": "s1"
+  },
+  {
+   "term": "Chorus",
+   "definition": "The repeated section holding the title or hook lyrics.",
+   "source": "s3"
+  },
+  {
+   "term": "Bridge",
+   "definition": "A contrasting section.",
+   "source": "s4"
+  },
+  {
+   "term": "Outro",
+   "definition": "The closing section.",
+   "source": "s4"
+  }
+ ]
+}

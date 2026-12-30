@@ -1,0 +1,235 @@
+{
+ "id": "T-CORE-09",
+ "track": "core",
+ "title": "Energy and set programming",
+ "level": 3,
+ "prerequisites": [
+  "T-CORE-03",
+  "T-CORE-08"
+ ],
+ "skills": [
+  "theory_energy",
+  "theory_sets"
+ ],
+ "summary": "A set is a journey, not a list of bangers. Learn the phases of a night, how warm-ups differ from peak time, and how to read the room.",
+ "sections": [
+  {
+   "heading": "The shape of a set",
+   "body": "A common flow starts with a warm-up, builds energy, reaches peaks and ends with a memorable closing track [s1]. After a peak you can pull back to medium energy to give people a breather [s1].",
+   "claims": [
+    {
+     "text": "A common flow starts with a warm-up, builds energy, reaches peaks and ends with a memorable closing track.",
+     "source": "s1",
+     "quote": "Most DJ sets follow a natural flow, beginning with a warm-up, building energy, reaching peak moments, and finishing with a memorable closing track."
+    },
+    {
+     "text": "After a peak you can pull back to medium energy to give people a breather.",
+     "source": "s1",
+     "quote": "After your peak, you can pull back to a medium energy level and give audiences a breather."
+    }
+   ]
+  },
+  {
+   "heading": "Warming up",
+   "body": "A warm-up favours familiar music at lower energy and tempo, not peak-time tracks [s2]. Above everything else, the warm-up job is to set the vibe and make people feel welcome [s2]. If you play the headliner's big hits yourself, you leave the next DJ nowhere to go [s2].",
+   "claims": [
+    {
+     "text": "A warm-up favours familiar music at lower energy and tempo, not peak-time tracks.",
+     "source": "s2",
+     "quote": "Play familiar music, but not peak-time tracks … Sticking to lower-energy, lower-tempo tracks that have a familiar feel"
+    },
+    {
+     "text": "Above everything else, the warm-up job is to set the vibe and make people feel welcome.",
+     "source": "s2",
+     "quote": "Above everything else, the job is to set the vibe and make everyone feel welcome."
+    },
+    {
+     "text": "If you play the headliner's big hits yourself, you leave the next DJ nowhere to go.",
+     "source": "s2",
+     "quote": "If you have a guest DJ/producer playing later on but you play his or her big hits yourself, what are they meant to play?"
+    }
+   ]
+  },
+  {
+   "heading": "Reading the room",
+   "body": "Watch for bobbing heads, tapping feet, little dance moves and smiles, even before people dance [s2]. A crowd moving towards the dancefloor often means you are on the right track [s3]. Good DJs have an idea of what they want to play but do not stick to a fixed list [s4].",
+   "claims": [
+    {
+     "text": "Watch for bobbing heads, tapping feet, little dance moves and smiles, even before people dance.",
+     "source": "s2",
+     "quote": "Look for bobbing heads, feet tapping, little dance moves at the edge of the floor or at the bar, smiles"
+    },
+    {
+     "text": "A crowd moving towards the dancefloor often means you are on the right track.",
+     "source": "s3",
+     "quote": "If people are milling around the dancefloor it’s often a good sign you’re on the right track."
+    },
+    {
+     "text": "Good DJs have an idea of what they want to play but do not stick to a fixed list.",
+     "source": "s4",
+     "quote": "Pro DJs always have an idea of what they want to play, but never stick to a pre-determined list."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Sort your crates by energy as well as genre so you can move up or down on purpose.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Rate each track in your folders 1 to 5 for energy by your own ears and write it in the comment field; plan a 20-minute arc with those numbers.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://zipdj.com/blog/how-to-structure-a-dj-set",
+   "title": "How to Structure a DJ Set",
+   "publisher": "ZIPDJ",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.digitaldjtips.com/5-essential-tips-for-playing-a-great-warm-up-set/",
+   "title": "5 Essential Tips for Playing A Great Warm-Up Set",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.digitaldjtips.com/how-to-read-a-crowd/",
+   "title": "How To Read A Crowd",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.digitaldjtips.com/2021/09/10-things-beginner-djs-do-that-pros-dont/",
+   "title": "10 Mistakes Beginner DJs Make",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What should a warm-up mostly play?",
+   "options": [
+    "The biggest anthems",
+    "Familiar, lower-energy tracks",
+    "Only brand new releases",
+    "The fastest tracks"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Lower-energy, familiar material. [s2]",
+   "source": "s2",
+   "quote": "Play familiar music, but not peak-time tracks – A warm-up shouldn’t pack the floor (it’s not possible anyway), but equally shouldn’t scare people off!"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What is a good move right after a peak?",
+   "options": [
+    "Pull back to medium energy",
+    "Turn the gain into the red",
+    "Stop the music",
+    "Play the same peak track again"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Give a breather. [s1]",
+   "source": "s1",
+   "quote": "pull back to a medium energy level and give audiences a breather."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A skilled DJ sticks rigidly to a pre-planned list.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They adapt to the crowd. [s4]",
+   "source": "s4",
+   "quote": "Pro DJs always have an idea of what they want to play, but never stick to a pre-determined list."
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "question": "Which are positive signs from a crowd that is not yet dancing?",
+   "options": [
+    "Bobbing heads",
+    "Feet tapping",
+    "Smiles",
+    "An empty bar"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Watch small movements. [s2]",
+   "source": "s2",
+   "quote": "Look for bobbing heads, feet tapping, little dance moves at the edge of the floor or at the bar, smiles"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Give every track in your electronic, punjabi and bollywood folders an energy score from 1 to 5 and order eight of them into warm-up, build, peak, breather.",
+   "folders": [
+    "electronic",
+    "punjabi",
+    "bollywood"
+   ],
+   "drill_id": "L11.D19",
+   "self_check": "Play the order back: energy should rise, peak, then ease, with no unplanned drop in the middle."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Record a 15-minute run through your arc with Mixxx recording on.",
+   "folders": [
+    "electronic",
+    "punjabi",
+    "bollywood"
+   ],
+   "drill_id": "L11.D18",
+   "self_check": "Listen next day: write one thing that worked and one transition where energy fell by accident."
+  }
+ ],
+ "caveats": [
+  "Energy is a subjective judgment; no number in any software replaces the room.",
+  "The phase model is one common shape, not a rule; venue, slot and audience change it."
+ ],
+ "glossary": [
+  {
+   "term": "Warm-up",
+   "definition": "The opening section that sets the mood.",
+   "source": "s1"
+  },
+  {
+   "term": "Peak time",
+   "definition": "The high-energy part of the night, built from high-impact tracks.",
+   "source": "s1"
+  }
+ ]
+}

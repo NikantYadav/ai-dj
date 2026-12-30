@@ -1,0 +1,154 @@
+diff --git a/src/controllers/scripting/controllerscriptenginebase.cpp b/src/controllers/scripting/controllerscriptenginebase.cpp
+index 075ef6f..09900a3 100644
+--- a/src/controllers/scripting/controllerscriptenginebase.cpp
++++ b/src/controllers/scripting/controllerscriptenginebase.cpp
+@@ -1,10 +1,12 @@
+ #include "controllers/scripting/controllerscriptenginebase.h"
+ 
++#include <QFileInfo>
+ #include <QJSEngine>
+ 
+ #include "controllers/controller.h"
+ #include "controllers/scripting/colormapperjsproxy.h"
+ #include "errordialoghandler.h"
++#include "mixer/playermanager.h"
+ #ifdef MIXXX_USE_QML
+ #include <QQmlEngine>
+ #endif
+@@ -30,6 +32,33 @@ ControllerScriptEngineBase::ControllerScriptEngineBase(
+     qRegisterMetaType<QMessageBox::StandardButton>("QMessageBox::StandardButton");
+ }
+ 
++void ControllerScriptEngineBase::registerPlayerManager(
++        std::shared_ptr<PlayerManager> pPlayerManager) {
++    s_pPlayerManager = std::move(pPlayerManager);
++}
++
++bool ControllerScriptEngineBase::loadTrackToPlayer(
++        const QString& group, const QString& path) {
++    VERIFY_OR_DEBUG_ASSERT(s_pPlayerManager != nullptr) {
++        qWarning() << "loadTrackToPlayer: PlayerManager not registered";
++        return false;
++    }
++    if (path.isEmpty()) {
++        qWarning() << "loadTrackToPlayer: empty path";
++        return false;
++    }
++    const QFileInfo fileInfo(path);
++    if (!fileInfo.exists() || !fileInfo.isFile()) {
++        qWarning() << "loadTrackToPlayer: file not found:" << path;
++        return false;
++    }
++    // slotLoadLocationToPlayer only emits a signal; Qt queues it to the
++    // main thread, so calling from the controller thread is safe.
++    s_pPlayerManager->slotLoadLocationToPlayer(
++            fileInfo.absoluteFilePath(), group, /*play=*/false);
++    return true;
++}
++
+ #ifdef MIXXX_USE_QML
+ void ControllerScriptEngineBase::registerTrackCollectionManager(
+         std::shared_ptr<TrackCollectionManager> pTrackCollectionManager) {
+diff --git a/src/controllers/scripting/controllerscriptenginebase.h b/src/controllers/scripting/controllerscriptenginebase.h
+index 2129184..0c47bec 100644
+--- a/src/controllers/scripting/controllerscriptenginebase.h
++++ b/src/controllers/scripting/controllerscriptenginebase.h
+@@ -14,6 +14,7 @@
+ 
+ class Controller;
+ class QJSEngine;
++class PlayerManager;
+ #ifdef MIXXX_USE_QML
+ class TrackCollectionManager;
+ #endif
+@@ -57,6 +58,14 @@ class ControllerScriptEngineBase : public QObject {
+     static void registerTrackCollectionManager(
+             std::shared_ptr<TrackCollectionManager> pTrackCollectionManager);
+ #endif
++    static void registerPlayerManager(std::shared_ptr<PlayerManager> pPlayerManager);
++
++    /// Load an arbitrary file path into the deck/sampler identified by
++    /// `group` (e.g. "[Channel1]", "[Sampler2]"), without starting playback.
++    /// Returns false if the player manager is not registered or the file
++    /// doesn't exist. Loading itself is asynchronous.
++    static bool loadTrackToPlayer(const QString& group, const QString& path);
++
+   signals:
+     void beforeShutdown();
+ 
+@@ -91,6 +100,9 @@ class ControllerScriptEngineBase : public QObject {
+ #endif
+     bool m_bTesting;
+ 
++  private:
++    static inline std::shared_ptr<PlayerManager> s_pPlayerManager;
++
+ #ifdef MIXXX_USE_QML
+   private:
+     static inline std::shared_ptr<TrackCollectionManager> s_pTrackCollectionManager;
+diff --git a/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.cpp b/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.cpp
+index c9343eb..ae445d0 100644
+--- a/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.cpp
++++ b/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.cpp
+@@ -229,6 +229,10 @@ void ControllerScriptInterfaceLegacy::reset(const QString& group, const QString&
+     }
+ }
+ 
++bool ControllerScriptInterfaceLegacy::loadTrack(const QString& group, const QString& path) {
++    return ControllerScriptEngineBase::loadTrackToPlayer(group, path);
++}
++
+ double ControllerScriptInterfaceLegacy::getDefaultValue(const QString& group, const QString& name) {
+     ControlObjectScript* coScript = getControlObjectScript(group, name);
+ 
+diff --git a/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.h b/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.h
+index 3585c36..9a2a3e4 100644
+--- a/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.h
++++ b/src/controllers/scripting/legacy/controllerscriptinterfacelegacy.h
+@@ -63,6 +63,9 @@ class ControllerScriptInterfaceLegacy : public QObject {
+     Q_INVOKABLE double getParameterForValue(
+             const QString& group, const QString& name, double value);
+     Q_INVOKABLE void reset(const QString& group, const QString& name);
++    /// Load an arbitrary file path into the deck/sampler identified by
++    /// `group` (e.g. "[Channel1]").
++    Q_INVOKABLE bool loadTrack(const QString& group, const QString& path);
+     Q_INVOKABLE double getDefaultValue(const QString& group, const QString& name);
+     Q_INVOKABLE double getDefaultParameter(const QString& group, const QString& name);
+     Q_INVOKABLE QJSValue makeConnection(const QString& group,
+diff --git a/src/coreservices.cpp b/src/coreservices.cpp
+index e3b08d7..410e292 100644
+--- a/src/coreservices.cpp
++++ b/src/coreservices.cpp
+@@ -14,6 +14,7 @@
+ #include "control/controlindicatortimer.h"
+ #include "controllers/controllermanager.h"
+ #include "controllers/keyboard/keyboardeventfilter.h"
++#include "controllers/scripting/controllerscriptenginebase.h"
+ #include "database/mixxxdb.h"
+ #include "effects/effectsmanager.h"
+ #include "engine/enginemixer.h"
+@@ -40,7 +41,6 @@
+ #include <QQuickWindow>
+ #include <QSGRendererInterface>
+ 
+-#include "controllers/scripting/controllerscriptenginebase.h"
+ #include "qml/qmlconfigproxy.h"
+ #include "qml/qmlcontrolproxy.h"
+ #include "qml/qmldlgpreferencesproxy.h"
+@@ -637,6 +637,7 @@ void CoreServices::initialize(QApplication* pApp) {
+     // been created. Otherwise Mixxx might hang when accessing
+     // the uninitialized singleton instance!
+     m_pPlayerManager->bindToLibrary(m_pLibrary.get());
++    ControllerScriptEngineBase::registerPlayerManager(m_pPlayerManager);
+ 
+     bool musicDirAdded = false;
+ 
+@@ -934,6 +935,8 @@ void CoreServices::finalize() {
+     // ControllerManager depends on Config
+     qDebug() << t.elapsed(false).debugMillisWithUnit() << "deleting ControllerManager";
+     CLEAR_AND_CHECK_DELETED(m_pControllerManager);
++    // The controller thread is gone, drop the script engine's reference
++    ControllerScriptEngineBase::registerPlayerManager(nullptr);
+ 
+ #ifdef __VINYLCONTROL__
+     // VinylControlManager depends on a CO the engine owns

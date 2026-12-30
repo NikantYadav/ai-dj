@@ -1,0 +1,85 @@
+# Every numeric threshold of the scoring engine. None of these is a published standard.
+
+[phase]  # ms bands
+tight_ms = 10.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+fine_tune_ms = 20.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+flam_ms = 40.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+correct_now_ms = 60.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B] above this = trainwreck
+held_ms = 20.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5]
+held_fraction = 0.9  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5]
+min_coverage = 0.8  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5] valid frames needed in a held window
+
+[beatmatch]
+covered_screen_s = 30.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5] duration is stated by VirtualDJ
+one_minute_hold_s = 60.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5] duration is stated by VirtualDJ
+tempo_match_pct = 0.1  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+drift_window_bars = 4  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+drift_flag_ms_per_s = 2.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+jog_burst_gap_s = 0.3  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+pitch_burst_gap_s = 0.5  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B]
+recovery_stable_s = 2.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5 recovery]
+phrase_launch_beats = 16  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5 phrase-launch]
+phrase_launch_tolerance_beats = 0.125  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B D5 phrase-launch]
+
+[timeline]
+post_seek_discard_s = 0.3  # teacher's design choice, UNCALIBRATED — adjust after blind listening [validity rules]
+seek_tolerance_s = 0.15  # teacher's design choice, UNCALIBRATED — adjust after blind listening [validity rules] must exceed receipt jitter and jog nudges
+audible_level = 0.05  # teacher's design choice, UNCALIBRATED — adjust after blind listening [all] volume x crossfader-side gain above this = audible
+midi_match_s = 0.3  # teacher's design choice, UNCALIBRATED — adjust after blind listening [all] raw MIDI searched this far before the Mixxx state change
+octave_ratio_high = 1.5  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L9 half-time] bpm ratio above this is treated as a double-tempo pair
+octave_ratio_low = 0.75  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L9 half-time] bpm ratio below this is treated as a half-tempo pair
+jog_pitch_overlap_s = 0.3  # teacher's design choice, UNCALIBRATED — adjust after blind listening [Strand B] jog burst this close to a pitch move is not counted as a nudge
+
+[levels]
+vu_jump = 0.15  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L0] vu_meter units, NOT LU
+vu_window_s = 4.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L0]
+loudness_flag_lu = 2.5  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L0] cannot be measured from vu_meter; recorded only
+
+[cue_play]
+press_tolerance_beats = 0.125  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L1 D3]
+
+[song_map]
+bar_line_tolerance_beats = 0.5  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L1 D2]
+
+[fade]
+on_phrase_beats = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6/D7]
+segment_tolerance_bars = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6/D7]
+default_fade_bars = 8  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6/D7]
+full_fraction = 0.98  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6/D7] fraction of peak level counted as fully up
+ramp_end_fraction = 0.02  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6/D7] fraction of peak level counted as the silent end of a fade ramp
+order_slack_s = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L2 D6] A may start falling this long before B is fully up
+
+[cut]
+fade_silence_level = 0.01  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L3 D14 fade-out] level at or below this = faded to silence
+move_tolerance_beats = 0.125  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L3 D9/B1/B2/D14]
+
+[bass_swap]
+low_midpoint = 0.5  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4] EQ parameter1
+boundary_beats = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4]
+max_overlap_bars = 0.25  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4]
+boost_above = 1.02  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4] centre is 1.0; small margin for knob noise
+meter_variance_ratio = 2.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4]
+meter_variance_floor = 0.002  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4]
+meter_baseline_bars = 4  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4]
+meter_window_bars = 1  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L4] each side of the swap
+
+[filter_fade]
+sweep_bars = 8.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L5 D10]
+sweep_tolerance_bars = 2.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L5 D10]
+centre_tolerance = 0.03  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L5 D10]
+extreme_margin = 0.02  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L5 D10]
+bass_reduced_below = 0.98  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L5 D10] EQ parameter1, 1.0 = centre
+
+[echo_out]
+downbeat_tolerance_beats = 0.125  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L6 D11]
+echo_off_max_beats = 4.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L6 D11]
+
+[loop_blend]
+exit_tolerance_beats = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L7 D12]
+intro_bars = 16.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L7 D12]
+intro_tolerance_bars = 1.0  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L7 D12]
+length_tolerance_beats = 0.02  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L7 D12]
+
+[spinback]
+trigger_tolerance_beats = 0.125  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L8 D13]
+a_close_grace_s = 0.1  # teacher's design choice, UNCALIBRATED — adjust after blind listening [L8 D13] A may close this long after B starts

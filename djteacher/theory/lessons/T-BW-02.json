@@ -1,0 +1,364 @@
+{
+ "id": "T-BW-02",
+ "track": "bollywood",
+ "title": "Keherwa, dadra, teentaal and rupak: counting them as a DJ",
+ "level": 2,
+ "prerequisites": [
+  "T-BW-01",
+  "T-CORE-01"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_genre_bollywood"
+ ],
+ "summary": "Keherwa has 8 matras and dadra has 6; both turn up in light and film music. Teentaal has 16 and rupak 7. You learn their shapes and a way of counting them next to a Mixxx beatgrid.",
+ "sections": [
+  {
+   "heading": "Keherwa: 4 + 4",
+   "body": "Keherwa (kaharva) is an 8-beat tala of Hindustani music [s1]. It has two equal divisions, with the sam on beat 1 and the khali on beat 5 [s1]. A theka given for it is 'dha ge na ti | na ka dhi na' [s1]. It has many variations [s1]. Most variants described in one study of semi-classical singing stress the sam by putting an accented upbeat on matra 7 before it [s2]. The film song 'Rang Barse Bhige Chunar Wali' from Silsila (1981) is set in keherwa [s1].",
+   "claims": [
+    {
+     "text": "Keherwa (kaharva) is an 8-beat tala of Hindustani music",
+     "source": "s1",
+     "quote": "Keharwa or Kaharva is an 8 beat tala of Hindustani music."
+    },
+    {
+     "text": "It has two equal divisions, with the sam on beat 1 and the khali on beat 5",
+     "source": "s1",
+     "quote": "The first beat out of 8 beats is called \"sam\" and it denotes the start of the first division. The fifth beat out of 8 beats is called \"khali\" and denotes the start of the second division."
+    },
+    {
+     "text": "A theka given for it is 'dha ge na ti | na ka dhi na'",
+     "source": "s1",
+     "quote": "dhagenati | nakadhina"
+    },
+    {
+     "text": "It has many variations",
+     "source": "s1",
+     "quote": "Keherwa has many variations including dhumaali, \"bhajani\", and qawwali."
+    },
+    {
+     "text": "Most variants described in one study of semi-classical singing stress the sam by putting an accented upbeat on matra 7 before it",
+     "source": "s2",
+     "quote": "of these iambically stress the sam (first matra of the tala) by preceding it with an accented upbeat on the penultimate matra (seven)"
+    },
+    {
+     "text": "The film song 'Rang Barse Bhige Chunar Wali' from Silsila (1981) is set in keherwa",
+     "source": "s1",
+     "quote": "Rang Barse Bhige Chunar Wali from Silsila (1981), is also set in Keherwa"
+    }
+   ]
+  },
+  {
+   "heading": "Dadra: 3 + 3",
+   "body": "The six matras of dadra fall into two equal vibhags of three [s3]. Its roots are in folk music [s3]. Madan Mohan's 'Lag Jaa Gale' from Woh Kaun Thi is cited as a film song based on it [s4].",
+   "claims": [
+    {
+     "text": "The six matras of dadra fall into two equal vibhags of three",
+     "source": "s3",
+     "quote": "the six matras of Dadra are distributed into two equal vibhags or bars of three matras each."
+    },
+    {
+     "text": "Its roots are in folk music",
+     "source": "s3",
+     "quote": "Dadra taal is firmly rooted in the folk music tradition of the Indian subcontinent."
+    },
+    {
+     "text": "Madan Mohan's 'Lag Jaa Gale' from Woh Kaun Thi is cited as a film song based on it",
+     "source": "s4",
+     "quote": "Lag Jaa Gale, a song from the movie Woh Kaun Thi"
+    }
+   ]
+  },
+  {
+   "heading": "Teentaal and rupak",
+   "body": "Teentaal is the most common taal of Hindustani music [s5]. It has 16 beats in four divisions of four [s5]. Rupak has seven matras in three unequal divisions, 3 + 2 + 2 [s6]. Rupak is described as common in bhajans and geets [s6].",
+   "claims": [
+    {
+     "text": "Teentaal is the most common taal of Hindustani music",
+     "source": "s5",
+     "quote": "is the most common taal of Hindustani music"
+    },
+    {
+     "text": "It has 16 beats in four divisions of four",
+     "source": "s5",
+     "quote": "Teentaal has sixteen (16) beats[1] in four equal divisions (Vibhag)."
+    },
+    {
+     "text": "Rupak has seven matras in three unequal divisions, 3 + 2 + 2",
+     "source": "s6",
+     "quote": "The first vibhag has three matras and both the second and third vibhags have two matras."
+    },
+    {
+     "text": "Rupak is described as common in bhajans and geets",
+     "source": "s6",
+     "quote": "is a popular tala in Hindustani music that is common in Bhajans and Geets."
+    }
+   ]
+  },
+  {
+   "heading": "The groupings at a glance",
+   "body": "A university ear-training anthology summarises three of them. How to count them against Mixxx is in the DJ notes below. Dadra is 3 + 3, rupak 3 + 2 + 2 and keherwa 4 + 4 [s7].",
+   "claims": [
+    {
+     "text": "Dadra is 3 + 3, rupak 3 + 2 + 2 and keherwa 4 + 4",
+     "source": "s7",
+     "quote": "Dadra: 3 + 3 (Youtube Video on Dadra) 2) Rupak: 3 + 2 + 2 (Youtube Video on Rupak) 3) Keherwa: 4 + 4"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Keherwa's two halves of four fit inside 4/4 counting: either the 8 matras are quick half-beats filling one bar, or each matra is a grid beat and a cycle covers two bars. Which applies depends on the track and on how Mixxx read its tempo, so test it by ear.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Dadra's two groups of three can be heard as 3/4 or 6/8, but that is an approximation.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: For mixing with 4/4 EDM, start with songs whose cycle divides cleanly into the grid: keherwa-type (4 + 4) patterns. Teentaal's 4 x 4 also divides evenly.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Treat dadra (3 + 3) and rupak (3 + 2 + 2) songs as cut or echo-out material next to 4/4 EDM rather than long blends, because their cycles do not line up with four-beat bars.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: The accent on matra 7 of keherwa can sound like a new start. Before setting a cue, listen for where the pattern actually resolves.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Keherwa",
+   "title": "Keherwa",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf",
+   "title": "The Concept of Tala in Semi-Classical Music",
+   "publisher": "Sahapedia",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://scroll.in/article/886463/listen-how-the-folk-music-of-various-regions-uses-dadra-taal",
+   "title": "Listen: How the folk music of various regions uses Dadra taal (Aneesh Pradhan, tabla player)",
+   "publisher": "Scroll.in",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://en.wikipedia.org/wiki/Dadra",
+   "title": "Dadra",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://en.wikipedia.org/wiki/Teental",
+   "title": "Teental",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://en.wikipedia.org/wiki/Rupak_Tala",
+   "title": "Rupak Tala",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s7",
+   "url": "https://sites.google.com/nyu.edu/nyu-aural-anthology/rhythmmeter/rhythm-cycles",
+   "title": "Aural Skills Anthology: Rhythm Cycles",
+   "publisher": "NYU Steinhardt Music Theory",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "How is keherwa divided?",
+   "options": [
+    "3 + 3",
+    "4 + 4",
+    "4 + 4 + 4 + 4",
+    "3 + 2 + 2"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Eight beats in two equal divisions, sam on 1 and khali on 5 [s1].",
+   "source": "s1",
+   "quote": "It has eight beats in two equal divisions (vibhag). The period between every two beats is equal. The first beat out of 8 beats is called \"sam\" and it denotes the start of the first division. The fifth beat out of 8 beats is called \"khali\""
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "How many matras does dadra have, and how are they grouped?",
+   "options": [
+    "6 as 2 + 2 + 2",
+    "8 as 4 + 4",
+    "6 as 3 + 3",
+    "7 as 3 + 2 + 2"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Six matras in two vibhags of three [s3].",
+   "source": "s3",
+   "quote": "the six matras of Dadra are distributed into two equal vibhags or bars of three matras each."
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "Where is the khali in keherwa?",
+   "options": [
+    "Beat 8",
+    "Beat 3",
+    "Beat 5",
+    "Beat 1"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The fifth beat is the khali [s1].",
+   "source": "s1",
+   "quote": "The fifth beat out of 8 beats is called \"khali\" and denotes the start of the second division."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "Rupak has three divisions of equal length.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The first has three matras, the others two [s6].",
+   "source": "s6",
+   "quote": "The first vibhag has three matras and both the second and third vibhags have two matras."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "Why might matra 7 of keherwa mislead you when you look for the one?",
+   "options": [
+    "It is silent",
+    "It is the khali",
+    "It is where the tempo doubles",
+    "Many variants accent it as an upbeat leading into the sam"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Most variants in the study stress the sam by accenting the matra two places before it [s2].",
+   "source": "s2",
+   "quote": "preceding it with an accented upbeat on the penultimate matra (seven)"
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "question": "Which taal is described as the most common in Hindustani music?",
+   "options": [
+    "Teentaal",
+    "Rupak",
+    "Dadra",
+    "Jhaptaal"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Teentaal is described as the most common [s5].",
+   "source": "s5",
+   "quote": "is the most common taal of Hindustani music"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "count",
+   "instructions": "Play 'Kangna Tera Ni' and clap the keherwa theka shape: count 1-8, clap on 1, wave on 5. Try one count per grid beat, then two counts per grid beat. Mark the sam of each cycle with hot cues for four cycles. Is the dhol or drum pattern really 8 matras long?",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "One of the two counting speeds makes your 1 land on the same drum event every cycle. If neither does, write that down; this lesson does not claim the song is in keherwa."
+  },
+  {
+   "id": "p2",
+   "type": "analyse",
+   "instructions": "For 'Kala Chashma', 'Abhi Toh Party Shuru Hui Hai' and 'Oh Ho Ho Ho (remix)', write down whether the pattern groups as 4s, 3s or something else, and how many grid beats make one cycle.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L9.GRID",
+   "self_check": "Each answer is backed by hot cues that keep landing on the same point of the pattern. Replay them another day and see whether you agree with yourself."
+  },
+  {
+   "id": "p3",
+   "type": "listen",
+   "instructions": "Find a recording of 'Lag Jaa Gale' (cited as dadra-based) and count 1-2-3 4-5-6 over it. Then switch to 'Aahun Aahun' and try the same count.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": null,
+   "self_check": "You notice whether the six-count stays aligned or drifts after a few cycles. 'Lag Jaa Gale' is not in your folders."
+  }
+ ],
+ "caveats": [
+  "The dadra theka differs between sources: NIOS prints bols beginning 'Dha Dhi Na', while the Wikipedia article on Dadra gives 'dha tin tin, ta dhin dhin' in prose and a different line in its theka box. Learn the 3 + 3 shape first.",
+  "Sources differ on rupak's first matra: NIOS treats it as sam but says it is shown as khali when recited; Wikipedia says both fall there.",
+  "Mapping taals to 3/4, 4/4 or 6/8 is this course's approximation. A taal has its own accent and clap structure that a time signature does not carry.",
+  "No source was found that says which taal any song in your folders uses."
+ ],
+ "glossary": [
+  {
+   "term": "keherwa / kaharva",
+   "definition": "8-matra taal, 4 + 4",
+   "source": "s1"
+  },
+  {
+   "term": "dadra",
+   "definition": "6-matra taal, 3 + 3",
+   "source": "s3"
+  },
+  {
+   "term": "teentaal / trital",
+   "definition": "16-matra taal, 4 x 4",
+   "source": "s5"
+  },
+  {
+   "term": "rupak",
+   "definition": "7-matra taal, 3 + 2 + 2",
+   "source": "s6"
+  }
+ ]
+}

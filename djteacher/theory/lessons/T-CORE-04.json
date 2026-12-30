@@ -1,0 +1,309 @@
+{
+ "id": "T-CORE-04",
+ "track": "core",
+ "title": "Pitch, scales and keys: major and minor",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-01"
+ ],
+ "skills": [
+  "theory_harmony"
+ ],
+ "summary": "Keys explain why two songs can sound sweet or sour together. This lesson covers pitch, half steps, scales and relative major and minor.",
+ "sections": [
+  {
+   "heading": "Pitch and steps",
+   "body": "Pitch is the relative highness or lowness of a sound [s1]. A half step (semitone) is considered the smallest distance between two notes in Western notation [s2]. A whole step is two half steps [s2].",
+   "claims": [
+    {
+     "text": "Pitch is the relative highness or lowness of a sound.",
+     "source": "s1",
+     "quote": "pitch, which is the relative \"highness\" or \"lowness\" of sound."
+    },
+    {
+     "text": "A half step (semitone) is considered the smallest distance between two notes in Western notation.",
+     "source": "s2",
+     "quote": "A half step is considered to be the smallest interval, or distance between two notes, in Western musical notation."
+    },
+    {
+     "text": "A whole step is two half steps.",
+     "source": "s2",
+     "quote": "A whole step is two half steps."
+    }
+   ]
+  },
+  {
+   "heading": "Scales and keys",
+   "body": "A scale is a collection of notes in order from low to high [s3]. If a song is in the key of C, then C sounds like the most stable home note, called the tonic [s3]. A major scale follows the step pattern W-W-H-W-W-W-H (W is a whole step, H a half step) [s4]. The natural minor scale follows W-H-W-W-H-W-W [s5]. Most people tend to hear major scales as happy or bright [s3]. Most people tend to hear minor scales as sad or dark [s6].",
+   "claims": [
+    {
+     "text": "A scale is a collection of notes in order from low to high.",
+     "source": "s3",
+     "quote": "a collection of notes in order from low to high."
+    },
+    {
+     "text": "If a song is in the key of C, then C sounds like the most stable home note, called the tonic.",
+     "source": "s3",
+     "quote": "If we say that a song is \"in the key of C,\" this means that the pitch C sounds like the most stable “home note” (or tonic) for the song."
+    },
+    {
+     "text": "A major scale follows the step pattern W-W-H-W-W-W-H (W is a whole step, H a half step).",
+     "source": "s4",
+     "quote": "A major scale is an ordered collection of half (H) and whole (W) steps with the ascending succession W‑W‑H‑W‑W‑W‑H."
+    },
+    {
+     "text": "The natural minor scale follows W-H-W-W-H-W-W.",
+     "source": "s5",
+     "quote": "consists of an ordered collection of half and whole steps with the ascending succession W‑H‑W‑W‑H‑W‑W"
+    },
+    {
+     "text": "Most people tend to hear major scales as happy or bright.",
+     "source": "s3",
+     "quote": "Most people tend to hear major scales as \"happy\" or \"bright.\""
+    },
+    {
+     "text": "Most people tend to hear minor scales as sad or dark.",
+     "source": "s6",
+     "quote": "Most people tend to hear minor scales as \"sad\" or \"dark.\""
+    }
+   ]
+  },
+  {
+   "heading": "Relative and parallel",
+   "body": "Relative major and minor keys share a key signature; parallel keys share a tonic [s5]. The relative minor's tonic is three half steps below the relative major's tonic [s5]. For example, A minor is the relative minor of C major [s7].",
+   "claims": [
+    {
+     "text": "Relative major and minor keys share a key signature; parallel keys share a tonic.",
+     "source": "s5",
+     "quote": "The parallel relationship is when a major and minor key share a tonic note, while the relative relationship is when a major and minor key share a key signature."
+    },
+    {
+     "text": "The relative minor's tonic is three half steps below the relative major's tonic.",
+     "source": "s5",
+     "quote": "relative minor key signature whose tonic is three half steps below the relative major's tonic."
+    },
+    {
+     "text": "For example, A minor is the relative minor of C major.",
+     "source": "s7",
+     "quote": "This moves between relative minor and major keys: 8A is A minor, and 8B is C major."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Mixxx can detect each track's key and show it in the library and on the decks; turn that column on. [s8]",
+   "source": "s8",
+   "quote": "automatically detect the key of a track and will display it in the library and the decks.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: When two keys clash, try a transition where only drums overlap, so the clashing notes are never heard together.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://learningmusic.ableton.com/notes-and-scales/notes-and-scales.html",
+   "title": "Explore pitch (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/half-and-whole-steps/",
+   "title": "Half Steps, Whole Steps, and Accidentals (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://learningmusic.ableton.com/notes-and-scales/keys-and-scales.html",
+   "title": "Keys and scales (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/major-scales/",
+   "title": "Major Scales, Scale Degrees, and Key Signatures (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/minor-scales/",
+   "title": "Minor Scales, Scale Degrees, and Key Signatures (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://learningmusic.ableton.com/notes-and-scales/minor-scales.html",
+   "title": "Minor scales (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s7",
+   "url": "https://mixedinkey.com/camelot-wheel/",
+   "title": "Interactive Camelot Wheel: Compatible Keys",
+   "publisher": "Mixed In Key",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s8",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is the tonic?",
+   "options": [
+    "The loudest drum",
+    "The most stable home note of a key",
+    "The tempo",
+    "The second beat"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The tonic is the home note. [s3]",
+   "source": "s3",
+   "quote": "If we say that a song is \"in the key of C,\" this means that the pitch C sounds like the most stable “home note” (or tonic) for the song."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "A whole step equals how many half steps?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Twelve"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A whole step is two half steps. [s2]",
+   "source": "s2",
+   "quote": "A whole step is two half steps."
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "What do relative major and minor keys share?",
+   "options": [
+    "A tonic",
+    "A key signature",
+    "A tempo",
+    "A time signature"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Relatives share a key signature; parallels share a tonic. [s5]",
+   "source": "s5",
+   "quote": "the relative relationship is when a major and minor key share a key signature."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Where is the relative minor's tonic compared with the major tonic?",
+   "options": [
+    "Three half steps below",
+    "Three half steps above",
+    "One half step below",
+    "The same note"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It is three half steps below. [s5]",
+   "source": "s5",
+   "quote": "tonic is three half steps below the relative major's tonic."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "Most people tend to hear minor scales as sad or dark.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "That is the common association Ableton describes. [s6]",
+   "source": "s6",
+   "quote": "Most people tend to hear minor scales as \"sad\" or \"dark.\""
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "Play ten seconds of the chorus of five tracks from any folders and write \"major-ish\" or \"minor-ish\" for each before looking at the key Mixxx shows.",
+   "folders": [
+    "electronic",
+    "romantic pop",
+    "bollywood"
+   ],
+   "drill_id": null,
+   "self_check": "Compare with the Mixxx key column. Disagreement is normal: detection and ears can both be wrong, so listen again."
+  },
+  {
+   "id": "p2",
+   "type": "analyse",
+   "instructions": "Run Mixxx analysis on your electronic folder and list each track with its detected key. Next to each, write its relative key.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L10.HARMONIC",
+   "self_check": "For a minor key, the relative major is three half steps above its tonic; count on a piano keyboard picture or app."
+  }
+ ],
+ "caveats": [
+  "\"Happy\" and \"sad\" are tendencies in how listeners hear scales, not rules.",
+  "This lesson covers Western major and minor keys only; see the Bollywood track for Indian melodic ideas before trusting a detected key there.",
+  "Key detection is a complex operation and can be wrong."
+ ],
+ "glossary": [
+  {
+   "term": "Pitch",
+   "definition": "The relative highness or lowness of sound.",
+   "source": "s1"
+  },
+  {
+   "term": "Half step",
+   "definition": "The smallest distance between two notes in Western notation.",
+   "source": "s2"
+  },
+  {
+   "term": "Tonic",
+   "definition": "The home note of a key.",
+   "source": "s3"
+  },
+  {
+   "term": "Relative keys",
+   "definition": "A major and a minor key sharing a key signature.",
+   "source": "s5"
+  }
+ ]
+}

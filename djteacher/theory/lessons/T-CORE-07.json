@@ -1,0 +1,302 @@
+{
+ "id": "T-CORE-07",
+ "track": "core",
+ "title": "Gain staging, clipping and loudness",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-06"
+ ],
+ "skills": [
+  "theory_sound"
+ ],
+ "summary": "Loud is not the same as good. This lesson explains headroom, clipping, dBFS and LUFS, and how to match two tracks before you blend them.",
+ "sections": [
+  {
+   "heading": "Clipping and headroom",
+   "body": "Clipping means the peaks of the waveform are flattened because the equipment has reached the most it can amplify [s1]. It distorts the sound and can damage equipment [s1]. In digital audio the ceiling is 0 dBFS (decibels full scale) [s2]. Headroom is the buffer you leave so loud moments do not distort [s2].",
+   "claims": [
+    {
+     "text": "Clipping means the peaks of the waveform are flattened because the equipment has reached the most it can amplify.",
+     "source": "s1",
+     "quote": "Clipping means that the peaks of the waveform are flattened because the equipment has reached the maximum level that it can amplify the signal to."
+    },
+    {
+     "text": "It distorts the sound and can damage equipment.",
+     "source": "s1",
+     "quote": "This distorts sound in an unpleasant way and can damage equipment"
+    },
+    {
+     "text": "In digital audio the ceiling is 0 dBFS (decibels full scale).",
+     "source": "s2",
+     "quote": "that 0 dBFS we referenced before. dBFS means “decibels full scale,” and it describes the highest possible level in the digital world you can achieve without harsh digital clipping"
+    },
+    {
+     "text": "Headroom is the buffer you leave so loud moments do not distort.",
+     "source": "s2",
+     "quote": "You need a buffer or safety zone that can accommodate transient spikes or loud moments without causing horrible distortion. This is headroom."
+    }
+   ]
+  },
+  {
+   "heading": "Reading Mixxx meters",
+   "body": "Mixxx's meters should mostly sit around the top of the green region [s1]. The loudest parts of the music (the transients) should briefly go into the yellow region [s1]. If a meter is in the red, the signal is clipping and you should turn the gain down [s1]. By default Mixxx applies ReplayGain so analysed tracks play at about equal loudness [s3].",
+   "claims": [
+    {
+     "text": "Mixxx's meters should mostly sit around the top of the green region.",
+     "source": "s1",
+     "quote": "The level meters should mostly be around the top of their green region."
+    },
+    {
+     "text": "The loudest parts of the music (the transients) should briefly go into the yellow region.",
+     "source": "s1",
+     "quote": "The loudest parts of the music (the transients) should briefly go into the yellow region."
+    },
+    {
+     "text": "If a meter is in the red, the signal is clipping and you should turn the gain down.",
+     "source": "s1",
+     "quote": "If a level meter is in its red region, the signal is clipping and the gain should be turned down."
+    },
+    {
+     "text": "By default Mixxx applies ReplayGain so analysed tracks play at about equal loudness.",
+     "source": "s3",
+     "quote": "By default, Mixxx automatically applies an additional ReplayGain so tracks have approximately equal loudness at unity gain."
+    }
+   ]
+  },
+  {
+   "heading": "Perceived loudness: LUFS",
+   "body": "LUFS stands for loudness units full scale [s4]. Loudness units try to account for how our ears judge loudness from the tonal balance of a sound [s4]. Two songs with the same LUFS reading will likely sound very close in loudness, but not always identical [s4]. EBU R 128 recommends a target of -23 LUFS, and it primarily targets TV and radio programmes [s5].",
+   "claims": [
+    {
+     "text": "LUFS stands for loudness units full scale.",
+     "source": "s4",
+     "quote": "LUFS stands for loudness units full scale."
+    },
+    {
+     "text": "Loudness units try to account for how our ears judge loudness from the tonal balance of a sound.",
+     "source": "s4",
+     "quote": "they attempt to factor in the ways in which our ear-brain system interprets loudness based on the tonal balance of a sound."
+    },
+    {
+     "text": "Two songs with the same LUFS reading will likely sound very close in loudness, but not always identical.",
+     "source": "s4",
+     "quote": "They will likely be very close, but differences in arrangement, mixing, and mastering can result in small but noticeable differences in perceived loudness."
+    },
+    {
+     "text": "EBU R 128 recommends a target of -23 LUFS, and it primarily targets TV and radio programmes.",
+     "source": "s5",
+     "quote": "It primarily targets audio mixing of television and radio programmes … R 128 recommends normalising audio at the target level of −23 LUFS."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Match the incoming track's level with its gain knob before you blend it. [s3]",
+   "source": "s3",
+   "quote": "Use this to compensate for the differences in recording levels between tracks.",
+   "course_inference": false
+  },
+  {
+   "text": "If your meters are in the red, turn down. [s6]",
+   "source": "s6",
+   "quote": "if your levels are in the red, turn down.",
+   "course_inference": false
+  },
+  {
+   "text": "Change the listening volume at the last stage before the speakers, not by pushing the deck gain. [s1]",
+   "source": "s1",
+   "quote": "the gain should be adjusted as close to the speakers as possible.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Match gain while the track's EQ is flat, before you cut its bass, because cutting bass makes the channel look quieter.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.izotope.com/en/learn/gain-staging.html",
+   "title": "Gain staging: what it is and how to do it",
+   "publisher": "iZotope",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+   "title": "The Mixxx User Interface",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.izotope.com/en/learn/what-are-lufs.html",
+   "title": "What are LUFS?",
+   "publisher": "iZotope",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+   "title": "EBU R 128",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.digitaldjtips.com/2021/09/10-things-beginner-djs-do-that-pros-dont/",
+   "title": "10 Mistakes Beginner DJs Make",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is clipping?",
+   "options": [
+    "A short edit of a song",
+    "Waveform peaks flattened at the maximum level",
+    "A cue point",
+    "A tempo jump"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Peaks are flattened. [s1]",
+   "source": "s1",
+   "quote": "Clipping means that the peaks of the waveform are flattened"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Where should Mixxx meters mostly sit?",
+   "options": [
+    "In red",
+    "Around the top of green",
+    "At the very bottom",
+    "In yellow"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Top of green, with transients briefly yellow. [s1]",
+   "source": "s1",
+   "quote": "The level meters should mostly be around the top of their green region."
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "What is headroom?",
+   "options": [
+    "Space above the average level before clipping",
+    "The length of the intro",
+    "The bass band",
+    "The headphone volume"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It is the safety buffer. [s1]",
+   "source": "s1",
+   "quote": "headroom, or available level above the average before the signal clips"
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "Two tracks with identical LUFS always sound exactly as loud.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They are usually close but can differ. [s4]",
+   "source": "s4",
+   "quote": "They will likely be very close, but differences in arrangement, mixing, and mastering can result in small but noticeable differences in perceived loudness."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "The -23 LUFS EBU R 128 target is meant for club DJ sets.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "R 128 primarily targets TV and radio programmes. [s5]",
+   "source": "s5",
+   "quote": "It primarily targets audio mixing of television and radio programmes"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "mixxx_drill",
+   "instructions": "Analyse your practice folder, then load two tracks and set each gain (the on-screen gain knob in Mixxx) so both average at the top of green on the on-screen level meters at their loudest sections.",
+   "folders": [
+    "practice"
+   ],
+   "drill_id": "L0.levels",
+   "self_check": "Play them one after the other in headphones: neither should feel like a jump. Then check the meters never showed red."
+  },
+  {
+   "id": "p2",
+   "type": "listen",
+   "instructions": "Record a transition with the incoming gain deliberately too high, then one matched. Compare.",
+   "folders": [
+    "practice",
+    "electronic"
+   ],
+   "drill_id": "L0.levels",
+   "self_check": "You should hear (and see in the recording) a jump in the first, and none in the second."
+  }
+ ],
+ "caveats": [
+  "LUFS targets for broadcast and streaming are not DJ targets; club level is set by ear, meters and the venue.",
+  "Internal software processing can exceed 0 dBFS without harm, but output and exported files must not.",
+  "ReplayGain can be wrong for a track; Mixxx lets you correct it."
+ ],
+ "glossary": [
+  {
+   "term": "Clipping",
+   "definition": "Flattened peaks from exceeding the maximum level.",
+   "source": "s1"
+  },
+  {
+   "term": "Headroom",
+   "definition": "Safety space below the point of distortion.",
+   "source": "s2"
+  },
+  {
+   "term": "dBFS",
+   "definition": "Decibels full scale, the digital level scale with 0 as ceiling.",
+   "source": "s2"
+  },
+  {
+   "term": "LUFS",
+   "definition": "Loudness units full scale, a perceived-loudness measure.",
+   "source": "s4"
+  }
+ ]
+}

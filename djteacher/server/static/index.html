@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Teacher</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23a594ff'/%3E%3Ccircle cx='8' cy='8' r='4.5' fill='none' stroke='%23120a33' stroke-width='1.6'/%3E%3Ccircle cx='8' cy='8' r='1.3' fill='%23120a33'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="practice.css">
+<link rel="stylesheet" href="learn.css">
+<link rel="stylesheet" href="theory.css">
+<link rel="stylesheet" href="ask.css">
+<link rel="stylesheet" href="tracks.css">
+<link rel="stylesheet" href="progress.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Sections">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg></span>
+    <span>DJ Teacher<small>Mixxx · Inpulse 200 MK3</small></span>
+  </div>
+  <div class="nav-group">Train</div>
+  <a href="#practice" data-route="practice"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3"/></svg></span>Practice</a>
+  <a href="#learn" data-route="learn"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h12"/><path d="M9 8h5"/></svg></span>Drills</a>
+  <a href="#theory" data-route="theory"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>Theory</a>
+  <div class="nav-group">Coach</div>
+  <a href="#ask" data-route="ask"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span>Ask the coach</a>
+  <a href="#progress" data-route="progress"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Progress</a>
+  <div class="nav-group">Setup</div>
+  <a href="#tracks" data-route="tracks"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13M3 12h13M3 18h8"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M21 17.5V6l-3 1"/></svg></span>Tracks</a>
+  <a href="#settings" data-route="settings"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>Settings</a>
+  <div class="nav-foot" id="conn" aria-label="Connection status"></div>
+</nav>
+<div class="page">
+  <div class="statusbar" id="statusbar" role="status"></div>
+  <main id="main" tabindex="-1">
+    <section id="screen-practice" class="screen" hidden></section>
+    <section id="screen-learn" class="screen" hidden></section>
+    <section id="screen-theory" class="screen" hidden></section>
+    <section id="screen-ask" class="screen" hidden></section>
+    <section id="screen-tracks" class="screen" hidden></section>
+    <section id="screen-progress" class="screen" hidden></section>
+    <section id="screen-settings" class="screen" hidden></section>
+  </main>
+</div>
+<div id="drawer-root"></div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<noscript>DJ Teacher needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

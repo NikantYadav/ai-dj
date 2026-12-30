@@ -1,0 +1,314 @@
+{
+ "id": "T-BW-05",
+ "track": "bollywood",
+ "title": "Raga, swaras, Sa and what a key label can tell you",
+ "level": 3,
+ "prerequisites": [
+  "T-CORE-04",
+  "T-CORE-05"
+ ],
+ "skills": [
+  "theory_harmony",
+  "theory_genre_bollywood"
+ ],
+ "summary": "Indian melody is often organised by raga and measured from a tonic called Sa. A raga is more than a scale, so a major/minor key label describes it only partly. Use the label as a hint and your ears as the judge.",
+ "sections": [
+  {
+   "heading": "Swaras and Sa",
+   "body": "The sapta svara are the seven notes of the octave, sung as sargam [s1]. Sa is the tonic of a piece or scale, as with movable Do [s1]. In Indian classical practice the performer chooses the tonic and melodies are defined relative to it [s2]. A drone keeps the tonic sounding as the reference [s2].",
+   "claims": [
+    {
+     "text": "The sapta svara are the seven notes of the octave, sung as sargam",
+     "source": "s1",
+     "quote": "Sapta svara, also called sapta swara or sapta sur, refers to the seven distinct notes of the octave or the seven successive svaras of a saptak. The sapta svara can be collectively referred to as the sargam"
+    },
+    {
+     "text": "Sa is the tonic of a piece or scale, as with movable Do",
+     "source": "s1",
+     "quote": "As in Western moveable-Do solfège, the svara Sa is the tonic of a piece or scale."
+    },
+    {
+     "text": "In Indian classical practice the performer chooses the tonic and melodies are defined relative to it",
+     "source": "s2",
+     "quote": "The tonic is the base pitch chosen by a performer, used as a reference throughout a performance. Melodies are defined relative to the tonic."
+    },
+    {
+     "text": "A drone keeps the tonic sounding as the reference",
+     "source": "s2",
+     "quote": "The tonic is ubiquitously present in Indian Classical music. The drone is played by either the Tanpura"
+    }
+   ]
+  },
+  {
+   "heading": "Raga is not a key",
+   "body": "The raga concept has no direct Western translation [s3]. A raga is not a scale, because many ragas can use the same scale [s3]. Characteristic phrases and the treatment of notes separate ragas that share a scale [s3]. Some popular Indian film songs use ragas [s3]. That is 'some', not all.",
+   "claims": [
+    {
+     "text": "The raga concept has no direct Western translation",
+     "source": "s3",
+     "quote": "the concept has no direct Western translation."
+    },
+    {
+     "text": "A raga is not a scale, because many ragas can use the same scale",
+     "source": "s3",
+     "quote": "A raga is not a scale, because many ragas can be based on the same scale."
+    },
+    {
+     "text": "Characteristic phrases and the treatment of notes separate ragas that share a scale",
+     "source": "s3",
+     "quote": "differences in their characteristic phrases and treatment of notes enable experienced listeners to distinguish between them."
+    },
+    {
+     "text": "Some popular Indian film songs use ragas",
+     "source": "s3",
+     "quote": "Some popular Indian film songs and ghazals use ragas in their composition."
+    }
+   ]
+  },
+  {
+   "heading": "Using key labels sensibly",
+   "body": "A practitioner warns not to treat one software label as a complete description of a film song [s4]. Harmony can change later in an arrangement, so listen to the section you will actually mix [s4]. Mixxx can detect a key, and key lock stops tempo changes from altering it [s5].",
+   "claims": [
+    {
+     "text": "A practitioner warns not to treat one software label as a complete description of a film song",
+     "source": "s4",
+     "quote": "Key analysis can help, but do not treat one software label as a complete description of a film song."
+    },
+    {
+     "text": "Harmony can change later in an arrangement, so listen to the section you will actually mix",
+     "source": "s4",
+     "quote": "If the harmony changes later in the arrangement, listen to the section you will actually mix."
+    },
+    {
+     "text": "Mixxx can detect a key, and key lock stops tempo changes from altering it",
+     "source": "s5",
+     "quote": "When it is active changing the speed of a track won’t affect the key. To enable key lock, click the key lock button in the Deck Options Button Grid. The second is that Mixxx can automatically detect the key of a track"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Camelot matching is built from major and minor keys, so for raga-flavoured melodies read it as a shortlist, not a verdict. The tonic often tells you more than the major/minor part of the label.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Before blending two Indian melodies, loop a few bars of each and listen together in headphones. If they sour, cut or echo out instead.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Find Sa by ear: hum the note where the tune feels at rest and compare it with the root of the Mixxx key label.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Keep the overlap on drum-only or instrumental passages when you are unsure about pitch.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Turn key lock on before moving tempo so the pitch you checked stays the pitch you play.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Swara",
+   "title": "Svara",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://repositori.upf.edu/server/api/core/bitstreams/3d6f3d43-f018-40cc-9eba-5a2736f71755/content",
+   "title": "A knowledge based signal processing approach to tonic identification in Indian classical music",
+   "publisher": "Universitat Pompeu Fabra repository",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://en.wikipedia.org/wiki/Raga",
+   "title": "Raga",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://lunarkal.com/bollywood-dj-edits-desi-weddings/",
+   "title": "Bollywood DJ Edits: A Practical Desi Wedding Set Plan",
+   "publisher": "Lunarkal",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx (user manual 2.5)",
+   "publisher": "Mixxx",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is Sa?",
+   "options": [
+    "The tonic of a piece or scale",
+    "A fixed pitch of 440 Hz",
+    "A rhythm cycle",
+    "A drum stroke"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Sa is the tonic, movable like Do [s1].",
+   "source": "s1",
+   "quote": "the svara Sa is the tonic of a piece or scale."
+  },
+  {
+   "id": "q2",
+   "type": "truefalse",
+   "question": "Many ragas can be based on the same scale.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Many ragas can share one scale [s3].",
+   "source": "s3",
+   "quote": "A raga is not a scale, because many ragas can be based on the same scale."
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "Who fixes the tonic in an Indian classical performance?",
+   "options": [
+    "The audience",
+    "The DJ software",
+    "The performer",
+    "An international standard"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The performer chooses the base pitch [s2].",
+   "source": "s2",
+   "quote": "The tonic is the base pitch chosen by a performer"
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "How should you treat a software key label on a film song?",
+   "options": [
+    "As help that does not describe the whole song",
+    "As final",
+    "Only use it for drums",
+    "Ignore all listening"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Listen to the section you will mix [s4].",
+   "source": "s4",
+   "quote": "do not treat one software label as a complete description of a film song."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "What can tell apart two ragas with the same notes?",
+   "options": [
+    "Nothing",
+    "Their file format",
+    "Their characteristic phrases and treatment of notes",
+    "Their BPM only"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Phrases and note treatment distinguish them [s3].",
+   "source": "s3",
+   "quote": "differences in their characteristic phrases and treatment of notes"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "For 'Kangna Tera Ni' and 'Aahun Aahun', hum the resting note of the refrain before looking at Mixxx's key. Then compare.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L10.HARMONIC",
+   "self_check": "Your hummed note matches the root of the label, or you can say why you doubt the label after replaying the section."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Loop 4 bars of the refrain of 'Kala Chashma' and 4 bars of 'Hookah Bar', tempo-matched with key lock on. Bring them together in headphones and rate clash, neutral or good. Repeat with instrumental loops.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L10.HARMONIC",
+   "self_check": "Your rating is the same on a second listen the next day, and you note it beside the key labels whether or not they agree."
+  },
+  {
+   "id": "p3",
+   "type": "analyse",
+   "instructions": "Analyse the two 'romantic pop' tracks (English-language songs) as a contrast: compare how confidently you find their resting note with your Indian tracks.",
+   "folders": [
+    "romantic pop"
+   ],
+   "drill_id": null,
+   "self_check": "Write down which was easier and why. There is no sourced answer."
+  }
+ ],
+ "caveats": [
+  "No key-detection benchmark for Bollywood or Punjabi music was found, so the accuracy of Mixxx's labels on your library is unknown.",
+  "Camelot fitting raga melodies loosely is this course's inference from the raga sources, not a measured result.",
+  "The tonic sources concern Indian classical performance, with a drone. Film and pop productions need not have one.",
+  "Which raga (if any) your tracks use was not researched and is not claimed."
+ ],
+ "glossary": [
+  {
+   "term": "swara (svara)",
+   "definition": "A note",
+   "source": "s1"
+  },
+  {
+   "term": "sargam",
+   "definition": "Note syllables, like solfege",
+   "source": "s1"
+  },
+  {
+   "term": "Sa (shadja)",
+   "definition": "The tonic",
+   "source": "s1"
+  },
+  {
+   "term": "raga",
+   "definition": "Melodic framework with its own notes and phrases",
+   "source": "s3"
+  },
+  {
+   "term": "tanpura",
+   "definition": "Instrument that supplies a drone",
+   "source": "s2"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": "T-EDM-04",
+ "track": "edm",
+ "title": "Tension and release: risers, snare rolls, filters and drops",
+ "level": 3,
+ "prerequisites": [
+  "T-EDM-01"
+ ],
+ "skills": [
+  "theory_energy",
+  "theory_genre_edm",
+  "theory_structure"
+ ],
+ "summary": "Build-ups promise something and drops deliver it. Recognising the tools lets you time your own transitions around them.",
+ "sections": [
+  {
+   "heading": "Why it works",
+   "body": "Build-ups create tension and excitement [s1]. The drop is preceded by a build-up and a break with contrasting elements [s2]. A good build-up makes the drop seem bigger and better [s1].",
+   "claims": [
+    {
+     "text": "Build-ups create tension and excitement.",
+     "source": "s1",
+     "quote": "Build-ups are the number one way to create tension and excitement in music."
+    },
+    {
+     "text": "The drop is preceded by a build-up and a break with contrasting elements.",
+     "source": "s2",
+     "quote": "The drop is preceded by a build-up section and break that has contrasting elements to create tension."
+    },
+    {
+     "text": "A good build-up makes the drop seem bigger and better.",
+     "source": "s1",
+     "quote": "Reason #1 why build-ups are important: they make the drop seem bigger and better."
+    }
+   ]
+  },
+  {
+   "heading": "The tools you hear",
+   "body": "Snare rolls wind up anticipation before the drop [s3]. Risers rise in pitch [s1]. Raising a high-pass filter removes low frequencies, which helps the drop hit harder when they return [s1]. A high-pass filter removes lows and a low-pass filter removes highs [s4]. Some build-ups stop short and leave a gap before the drop [s3].",
+   "claims": [
+    {
+     "text": "Snare rolls wind up anticipation before the drop.",
+     "source": "s3",
+     "quote": "The rolling, insistent snares wind up anticipation for the drop, which provides an almost cathartic release."
+    },
+    {
+     "text": "Risers rise in pitch.",
+     "source": "s1",
+     "quote": "They rise… in pitch."
+    },
+    {
+     "text": "Raising a high-pass filter removes low frequencies, which helps the drop hit harder when they return.",
+     "source": "s1",
+     "quote": "Bringing up a high-pass removes the low-frequencies and causes your drop to have more impact."
+    },
+    {
+     "text": "A high-pass filter removes lows and a low-pass filter removes highs.",
+     "source": "s4",
+     "quote": "a HPF filters out low frequencies and a LPF filters out high frequencies."
+    },
+    {
+     "text": "Some build-ups stop short and leave a gap before the drop.",
+     "source": "s3",
+     "quote": "build up to a certain point with a snare roll and then stop short"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Why this works: a build-up creates tension and the drop releases it, so if the incoming track takes over at the drop, the listener gets the release they expect from the new track. Mixing out right after a drop lets the old track deliver its payoff before you leave; cutting away during a build-up leaves that tension unresolved, so only do it if the incoming track resolves it.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "A drop landing at the end of a build-up is a classic way to line two tracks up. [s5]",
+   "source": "s5",
+   "quote": "a drop landing at the end of a build-up, and so on.",
+   "course_inference": false
+  },
+  {
+   "text": "A DJ can cut the bass for a bar or two at the end of sixteen bars to lift the room. [s6]",
+   "source": "s6",
+   "quote": "A one or two-bar bass cut at the end of sixteen bars (a bar is four beats: count four consecutive kick drums in a house track, that’s a bar) can provide a nice little lift for the room",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: To \"drop\" your next track on the one, cue its drop and press play exactly on the first downbeat after the outgoing build-up.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "For a filter build, loop the incoming intro, apply the low-pass filter in headphones until it sounds muffled, then open it gradually. [s6]",
+   "source": "s6",
+   "quote": "Super simple and super effective, you simply loop the intro of the track you’re bringing in – or, if it’s got a lengthy intro, you might not even need to do that – then in your headphones before you mix it in, apply the low pass filter and turn it down till it sounds muffled",
+   "course_inference": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://www.edmprod.com/ultimate-guide-build-ups/",
+   "title": "How to Create an EDM Build-Up",
+   "publisher": "EDMProd",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.musicradar.com/how-to/make-a-killer-drop",
+   "title": "How to use tension and release to make a killer drop",
+   "publisher": "MusicRadar",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.attackmagazine.com/technique/tutorials/10-snare-rolls-for-the-drop/",
+   "title": "10 Snare Rolls For The Drop",
+   "publisher": "Attack Magazine",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://pirate.com/en/blog/dj-tips/how-to-mix-using-eq/",
+   "title": "What Is EQ? How To Use It When Mixing Music",
+   "publisher": "Pirate Studios",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+   "title": "The Only Five DJ Transitions You'll Ever Need",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.musicradar.com/news/eq-and-filter-tricks-for-djs",
+   "title": "5 essential EQ & filter tricks for DJs",
+   "publisher": "MusicRadar",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What usually comes immediately before a drop?",
+   "options": [
+    "The outro",
+    "A build-up and break",
+    "A fade-out",
+    "Silence for a whole verse"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Build-up and break create tension. [s2]",
+   "source": "s2",
+   "quote": "The drop is preceded by a build-up section and break"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What does a high-pass filter remove?",
+   "options": [
+    "High frequencies",
+    "Low frequencies",
+    "The tempo",
+    "Stereo width"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "It passes highs and removes lows. [s4]",
+   "source": "s4",
+   "quote": "The most basic explanation is, a HPF filters out low frequencies and a LPF filters out high frequencies."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A riser is a sound that rises in pitch.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Risers rise in pitch. [s1]",
+   "source": "s1",
+   "quote": "They rise… in pitch."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Why do snare rolls sit before the drop?",
+   "options": [
+    "To lower energy",
+    "To build anticipation",
+    "To end the song",
+    "To change key"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They wind up anticipation. [s3]",
+   "source": "s3",
+   "quote": "The rolling, insistent snares wind up anticipation for the drop, which provides an almost cathartic release."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "According to DJ teaching, which is a good place for a drop to land?",
+   "options": [
+    "At the end of a build-up",
+    "Halfway through a bar",
+    "During the outro only",
+    "Anywhere"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Line it up with the end of the build. [s5]",
+   "source": "s5",
+   "quote": "a drop landing at the end of a build-up"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "In \"Memoris david guetta\" and \"Capital Cities - Safe And Sound\", look for a build-up and, if you find one, write every tension tool you hear (roll, riser, filter, gap).",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "Replay the eight bars before the drop; each tool you listed should be audible there."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Practise dropping a new track on the \"1\" after a build-up.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L3.B1",
+   "self_check": "The two tracks should change on the same downbeat."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Repeat with a drop on the \"4\" and compare.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L3.B2",
+   "self_check": "Record both; say which felt planned."
+  },
+  {
+   "id": "p4",
+   "type": "mixxx_drill",
+   "instructions": "Do a filter fade: close the filter on the outgoing track while the incoming one comes in.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L5.D10",
+   "self_check": "Lows should not double up, and the change should finish on a phrase line."
+  }
+ ],
+ "caveats": [
+  "The descriptions of risers and rolls come from production tutorials; not every genre uses them.",
+  "A drop can be small: a stripped-down drop can be as strong as a big one."
+ ],
+ "glossary": [
+  {
+   "term": "Build-up",
+   "definition": "Section that creates tension before the drop.",
+   "source": "s2"
+  },
+  {
+   "term": "Riser",
+   "definition": "A sound that rises in pitch.",
+   "source": "s1"
+  },
+  {
+   "term": "High-pass filter",
+   "definition": "Removes low frequencies.",
+   "source": "s4"
+  },
+  {
+   "term": "Low-pass filter",
+   "definition": "Removes high frequencies.",
+   "source": "s4"
+  }
+ ]
+}

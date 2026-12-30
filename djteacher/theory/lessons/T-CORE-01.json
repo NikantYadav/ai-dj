@@ -1,0 +1,331 @@
+{
+ "id": "T-CORE-01",
+ "track": "core",
+ "title": "Pulse, tempo and metre: finding the \"1\"",
+ "level": 1,
+ "prerequisites": [],
+ "skills": [
+  "theory_rhythm"
+ ],
+ "summary": "Every mix starts with finding the steady pulse. This lesson covers beats, BPM, bars, time signatures (4/4, 3/4, 6/8), the downbeat and the offbeat.",
+ "sections": [
+  {
+   "heading": "Beat and tempo",
+   "body": "A beat is a pulse in music that regularly recurs [s1]. People tap their foot along with the beat [s2]. Tempo is the speed of the music, measured in beats per minute, or BPM [s2]. At 120 BPM there are 120 beats every minute [s2].",
+   "claims": [
+    {
+     "text": "A beat is a pulse in music that regularly recurs.",
+     "source": "s1",
+     "quote": "A beat is a pulse in music that regularly recurs."
+    },
+    {
+     "text": "People tap their foot along with the beat.",
+     "source": "s2",
+     "quote": "a regular, repeating pulse that underlies a musical pattern.\" People tap their foot along with \"the beat\" in this context."
+    },
+    {
+     "text": "Tempo is the speed of the music, measured in beats per minute, or BPM.",
+     "source": "s2",
+     "quote": "The speed at which your patterns play back is called the tempo. Tempo is measured in beats per minute or BPM."
+    },
+    {
+     "text": "At 120 BPM there are 120 beats every minute.",
+     "source": "s2",
+     "quote": "So if we talk about a piece of music being \"at 120 BPM,\" we mean that there are 120 beats (pulses) every minute."
+    }
+   ]
+  },
+  {
+   "heading": "Bars and metre",
+   "body": "A bar (also called a measure) is one group of beats, and the group can hold two, three or four beats [s1]. Most popular songs are in a quadruple metre, with four beats to a bar [s3]. In 4/4 time there are four beats in a bar [s4]. In simple metres each beat divides into two, and the top number of the time signature tells you how many beats are in each bar [s1]. A practical way to count 3/4 is therefore \"1 2 3\". In compound metres each beat divides into three instead of two [s5]. A top number of 6 means two main beats per bar, each split into three [s5]. A practical way to count 6/8 is therefore \"ONE and a TWO and a\". In 6/8 the main beat is a dotted quarter note, equal to three eighth notes [s5].",
+   "claims": [
+    {
+     "text": "A bar (also called a measure) is one group of beats, and the group can hold two, three or four beats.",
+     "source": "s1",
+     "quote": "A measure is equivalent to one group of beats (duple, triple, or quadruple)."
+    },
+    {
+     "text": "Most popular songs are in a quadruple metre, with four beats to a bar.",
+     "source": "s3",
+     "quote": "Most popular songs are in a simple quadruple meter"
+    },
+    {
+     "text": "In 4/4 time there are four beats in a bar.",
+     "source": "s4",
+     "quote": "If a track is in 4/4 time, this means there are four beats in a bar"
+    },
+    {
+     "text": "In simple metres each beat divides into two, and the top number of the time signature tells you how many beats are in each bar.",
+     "source": "s1",
+     "quote": "Simple meters are meters in which the beat divides into two, and then further subdivides into four. … Time signatures in simple meters express two things: how many beats are contained in each measure (the top number)"
+    },
+    {
+     "text": "In compound metres each beat divides into three instead of two.",
+     "source": "s5",
+     "quote": "The difference is that each beat divides into three divisions instead of two"
+    },
+    {
+     "text": "A top number of 6 means two main beats per bar, each split into three.",
+     "source": "s5",
+     "quote": "Compound meters are meters in which the beat divides into three … top numbers of 6, 9, and 12 correspond to duple, triple, and quadruple meters respectively."
+    },
+    {
+     "text": "In 6/8 the main beat is a dotted quarter note, equal to three eighth notes.",
+     "source": "s5",
+     "quote": "If 8 is the bottom number, the beat is a dotted quarter note (equivalent to three eighth notes)."
+    }
+   ]
+  },
+  {
+   "heading": "Downbeat and offbeat",
+   "body": "The first beat of a bar is called the downbeat, and it is taken to be the strongest beat of the bar [s6]. Digital DJ Tips speaks of starting a new track on the “one” [s7]. Sounds that land between the counted pulses are off-beat, and accents there create syncopation [s8].",
+   "claims": [
+    {
+     "text": "The first beat of a bar is called the downbeat, and it is taken to be the strongest beat of the bar.",
+     "source": "s6",
+     "quote": "The first beat of the measure—the downbeat—is taken to be the strongest beat of the measure."
+    },
+    {
+     "text": "Digital DJ Tips speaks of starting a new track on the “one”.",
+     "source": "s7",
+     "quote": "the new track starts on the “one” once it has faded to nothing."
+    },
+    {
+     "text": "Sounds that land between the counted pulses are off-beat, and accents there create syncopation.",
+     "source": "s8",
+     "quote": "you may notice several notes in a row that are articulated between these pulses, with no notes articulated right on a pulse—this indicates syncopation."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Count \"1 2 3 4\" over every track you prepare, and put your first hot cue on a downbeat you have confirmed by ear.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Press play on the first beat of a phrase in the playing track and bring the new one in slowly. [s7]",
+   "source": "s7",
+   "quote": "Press play at the start of a phrase in the old track, and slowly bring the new one in.",
+   "course_inference": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter/",
+   "title": "Simple Meter and Time Signatures (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://learningmusic.ableton.com/make-beats/beat-and-tempo.html",
+   "title": "Beat and tempo (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/",
+   "title": "Drumbeats (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.native-instruments.com/blogs/blog/phrase-mixing",
+   "title": "Phrase mixing in DJing",
+   "publisher": "Native Instruments",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/compound-meter/",
+   "title": "Compound Meter and Time Signatures (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/hypermeter/",
+   "title": "Hypermeter (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s7",
+   "url": "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+   "title": "The Only Five DJ Transitions You'll Ever Need",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s8",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter/",
+   "title": "Rhythm and Meter in Pop Music (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What does \"128 BPM\" tell you?",
+   "options": [
+    "128 bars per song",
+    "128 beats every minute",
+    "128 seconds per bar",
+    "The track is in 4/4"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "BPM means beats per minute, so 128 BPM is 128 beats each minute. [s2]",
+   "source": "s2",
+   "quote": "Tempo is measured in beats per minute or BPM."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "In a simple metre, what does the top number of the time signature tell you?",
+   "options": [
+    "Beats per minute",
+    "How many beats are in each bar",
+    "The key",
+    "Which drum plays"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The top number is the number of beats per bar. [s1]",
+   "source": "s1",
+   "quote": "how many beats are contained in each measure (the top number)"
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "In compound metre, each beat divides into two.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Compound beats divide into three; simple beats divide into two. [s5]",
+   "source": "s5",
+   "quote": "Compound meters are meters in which the beat divides into three"
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "How is 6/8 best felt?",
+   "options": [
+    "Six equal main beats",
+    "Two main beats, each split into three",
+    "Three main beats, each split into two",
+    "Four beats"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A top number of 6 corresponds to duple metre: two beats. [s5]",
+   "source": "s5",
+   "quote": "Compound meters are meters in which the beat divides into three … top numbers of 6, 9, and 12 correspond to duple, triple, and quadruple meters respectively."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "Which beat of the bar is the downbeat?",
+   "options": [
+    "The first",
+    "The second",
+    "The last",
+    "The offbeat between 2 and 3"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "The downbeat is the first beat of the bar. [s6]",
+   "source": "s6",
+   "quote": "The first beat of the measure—the downbeat—is taken to be the strongest beat of the measure.[1] Notating the same music in different time signatures makes a big difference: if you shift the music to put the downbeat at a different point in the cycle, you can expect the performance to sound different."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "tap",
+   "instructions": "Play \"The Black Eyed Peas - I Gotta Feeling\" and tap along for 60 seconds, counting the taps. Then load it in Mixxx and compare your count with the BPM Mixxx shows.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "Your taps per minute should be close to the Mixxx BPM; if it is about half or double, you were tapping at a different level of the pulse."
+  },
+  {
+   "id": "p2",
+   "type": "count",
+   "instructions": "Load \"Memoris david guetta\" from your electronic folder. Count \"1 2 3 4\" out loud from the first clear drum hit for 16 bars, then set hot cue 1 on the downbeat you counted from.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L1.D3",
+   "self_check": "Jump to hot cue 1: it should sound like the start of a count, and it should sit on a beatgrid line in the waveform."
+  },
+  {
+   "id": "p3",
+   "type": "listen",
+   "instructions": "Pick three songs from your bollywood or romantic pop folders and, for each, decide by tapping whether the main beats group in 2, 3 or 4, and whether each beat splits in 2 or 3.",
+   "folders": [
+    "bollywood",
+    "romantic pop"
+   ],
+   "drill_id": null,
+   "self_check": "Write your answer down before you continue to the Bollywood track; recheck by counting \"1 and 2 and\" versus \"1 and a 2 and a\" and keep whichever fits without stumbling."
+  }
+ ],
+ "caveats": [
+  "A tempo can be felt at more than one level (half or double), so your tapped BPM and the software BPM can differ by a factor of two.",
+  "Telling 2-beat from 4-beat metre by ear alone is not always possible; Open Music Theory notes the two can feel similar.",
+  "Software BPM detection is a starting point. The Mixxx manual notes there can be cases where detection does not give a proper result, so check by ear."
+ ],
+ "glossary": [
+  {
+   "term": "Beat",
+   "definition": "A pulse in music that regularly recurs.",
+   "source": "s1"
+  },
+  {
+   "term": "BPM",
+   "definition": "Beats per minute, the unit of tempo.",
+   "source": "s2"
+  },
+  {
+   "term": "Bar (measure)",
+   "definition": "One group of beats.",
+   "source": "s1"
+  },
+  {
+   "term": "Downbeat",
+   "definition": "The first beat of the bar.",
+   "source": "s6"
+  },
+  {
+   "term": "Compound metre",
+   "definition": "A metre whose beats divide into three.",
+   "source": "s5"
+  }
+ ]
+}

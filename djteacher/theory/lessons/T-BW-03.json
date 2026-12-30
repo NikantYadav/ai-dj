@@ -1,0 +1,350 @@
+{
+ "id": "T-BW-03",
+ "track": "bollywood",
+ "title": "Bhangra and the dhol",
+ "level": 2,
+ "prerequisites": [
+  "T-BW-02",
+  "T-CORE-01"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_sound",
+  "theory_genre_bollywood"
+ ],
+ "summary": "Bhangra is a Punjabi dance and music tradition built around the dhol drum. It grew from harvest and festival celebration into diaspora pop mixed with hip hop, reggae and electronic music.",
+ "sections": [
+  {
+   "heading": "The drum",
+   "body": "The dhol is a double-sided barrel drum [s1]. One skin is thicker and gives a deep sound; the thinner one sounds higher [s1]. The bass stick is called dagga [s2]. In bhangra it typically repeats a four-beat syncopated pattern that dancers follow [s3].",
+   "claims": [
+    {
+     "text": "The dhol is a double-sided barrel drum",
+     "source": "s1",
+     "quote": "The dhol is a double-sided barrel drum"
+    },
+    {
+     "text": "One skin is thicker and gives a deep sound; the thinner one sounds higher",
+     "source": "s1",
+     "quote": "The stretched skin on one of the ends is thicker and produces a deep, low-frequency (higher bass) sound and the other thinner one produces a higher-frequency sound."
+    },
+    {
+     "text": "The bass stick is called dagga",
+     "source": "s2",
+     "quote": "The thicker stick, called the dagga, is used to play the bass side. The thinner tilli is used to play the treble side."
+    },
+    {
+     "text": "In bhangra it typically repeats a four-beat syncopated pattern that dancers follow",
+     "source": "s3",
+     "quote": "It typically repeats a 4-beat syncopated pattern that the dancers follow."
+    }
+   ]
+  },
+  {
+   "heading": "Folk roots",
+   "body": "Bhangra originates in the Punjab region and in its folk form is typically performed at harvest celebrations, and later also weddings and festivals [s3]. It is especially associated with the spring Vaisakhi festival [s4]. The dhol gives the dance a syncopated, swinging rhythm that has generally stayed its hallmark [s4]. Dhol rhythms once numbered in the dozens, each tied to a function [s1].",
+   "claims": [
+    {
+     "text": "Bhangra originates in the Punjab region and in its folk form is typically performed at harvest celebrations, and later also weddings and festivals",
+     "source": "s3",
+     "quote": "A music and dance style originating in the Punjab region of northwest India, Bhangra has influenced, and been combined with, contemporary forms in the Punjabi Indian diaspora. As a traditional/folk style, it is typically performed as part of harvest celebrations and was eventually used during other occasions, such as weddings and festivals."
+    },
+    {
+     "text": "It is especially associated with the spring Vaisakhi festival",
+     "source": "s4",
+     "quote": "Bhangra is especially associated with the vernal Vaisakhi festival"
+    },
+    {
+     "text": "The dhol gives the dance a syncopated, swinging rhythm that has generally stayed its hallmark",
+     "source": "s4",
+     "quote": "the dhol imbues the music with a syncopated (accents on the weak beats), swinging rhythmic character that has generally remained the hallmark of bhangra music."
+    },
+    {
+     "text": "Dhol rhythms once numbered in the dozens, each tied to a function",
+     "source": "s1",
+     "quote": "In the pre-Partition era, dozens of rhythms were played on the Punjabi dhol, which corresponded to specific functions."
+    }
+   ]
+  },
+  {
+   "heading": "Chaal, kaharva and luddi",
+   "body": "Common dhol rhythms include bhangra, dhamaal and kaharva [s1]. When 1990s Punjabi pop songs evoked bhangra dance, they used the kaharva rhythm [s1]. The same rhythm goes by several names: kaharva, luddi, and in UK dhol playing, chaal [s1].",
+   "claims": [
+    {
+     "text": "Common dhol rhythms include bhangra, dhamaal and kaharva",
+     "source": "s1",
+     "quote": "Some of the most common dhol rhythms are bhangra (originating with the old, community bhangra dance), dhamaal (associated with Sufi devotional dance), and kaharva, a dance and song rhythm."
+    },
+    {
+     "text": "When 1990s Punjabi pop songs evoked bhangra dance, they used the kaharva rhythm",
+     "source": "s1",
+     "quote": "So when, in the 1990s, Punjabi pop songs began to evoke bhangra dance, they used the kaharva rhythm."
+    },
+    {
+     "text": "The same rhythm goes by several names: kaharva, luddi, and in UK dhol playing, chaal",
+     "source": "s1",
+     "quote": "It is known now by various names. Some dhol players call it kaharva, its technical name, while other players call it luddi to refer to the dance of that name.[8] With the style of dhol-playing that developed in the U.K., the name chaal was adopted"
+    }
+   ]
+  },
+  {
+   "heading": "Diaspora pop: UK bhangra to hip hop",
+   "body": "A modern commercial bhangra rose in Britain among Punjabi immigrants [s2]. A style emerging in the mid-1980s mixed folk elements with hip hop, reggae and electronic dance music [s3]. In the early to mid 1990s house and hip hop influence brought sampling, synthesisers and remixing [s2]. Panjabi MC's 'Mundian To Bach Ke' combines dhol, tumbi and bhangra beat patterns with Western samples, and was remixed in 2002 with Jay-Z [s3].",
+   "claims": [
+    {
+     "text": "A modern commercial bhangra rose in Britain among Punjabi immigrants",
+     "source": "s2",
+     "quote": "A modern and commercial form of bhangra music rose in Britain in the 1970s by Punjabi immigrants"
+    },
+    {
+     "text": "A style emerging in the mid-1980s mixed folk elements with hip hop, reggae and electronic dance music",
+     "source": "s3",
+     "quote": "A new style emerged during the mid-1980s that mixed elements of the folk tradition with contemporary popular styles and techniques, especially from hip hop, reggae, and electronic dance music."
+    },
+    {
+     "text": "In the early to mid 1990s house and hip hop influence brought sampling, synthesisers and remixing",
+     "source": "s2",
+     "quote": "influenced by house music, and hip hop, bhangra increasingly fused traditional instruments and vocals with sampling, synthesisers, and remixing."
+    },
+    {
+     "text": "Panjabi MC's 'Mundian To Bach Ke' combines dhol, tumbi and bhangra beat patterns with Western samples, and was remixed in 2002 with Jay-Z",
+     "source": "s3",
+     "quote": "This mixture of styles is demonstrated in “Mundian To Bach Ke” with traditional Punjabi elements including instruments like the dhol and tumbi, traditional bhangra beat patterns, and the Punjabi language combined with Western-derived samples and a rap-like vocal approach. The hip hop influences in the song were further accentuated in a 2002 remix of the song that featured additional vocals by American rapper Jay-Z."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Treat this dhol kaharva as related to the 4 + 4 keherwa you counted in the previous lesson; the sources do not spell out that link stroke by stroke.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: The dhol's bass side and an EDM kick and bassline compete for the low end. Swap bass between decks rather than playing both lows at once.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Because the dhol pattern swings and syncopates, a long blend over a straight EDM kick can sound cluttered. Try a short blend or a cut first and judge by ear.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "A practitioner guide suggests marking the first beat of a dhol section and looping an instrumental bar to stretch a transition [s5].",
+   "source": "s5",
+   "quote": "You can mark the first beat of a dhol section, jump to a hook, or loop an instrumental bar to stretch a transition.",
+   "course_inference": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Dhol",
+   "title": "Dhol",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Bhangra_(music)",
+   "title": "Bhangra (music)",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_in_World_Cultures/05%3A_Dance/5.03%3A_Bhangra",
+   "title": "5.3: Bhangra (Music in World Cultures, Hunter and Mihalka)",
+   "publisher": "LibreTexts",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+   "title": "Bhangra (dance)",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://www.dancemaniadubai.com/post/bollywood-dj-remix-setup-guide-for-beginners",
+   "title": "Bollywood DJ Remix Setup Guide for Beginners",
+   "publisher": "Dance Mania Dubai",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What gives bhangra its hallmark rhythmic feel according to the folk-dance article?",
+   "options": [
+    "A straight kick on every beat",
+    "A syncopated, swinging dhol",
+    "No drums",
+    "Seven-beat cycles"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The dhol brings a syncopated, swinging character [s4].",
+   "source": "s4",
+   "quote": "syncopated (accents on the weak beats), swinging rhythmic character"
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "question": "Which names are given for the same rhythm used in Punjabi pop?",
+   "options": [
+    "Rupak",
+    "Kaharva",
+    "Chaal (UK)",
+    "Luddi"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": "Players call it kaharva or luddi, and UK playing adopted chaal [s1].",
+   "source": "s1",
+   "quote": "It is known now by various names. Some dhol players call it kaharva, its technical name, while other players call it luddi to refer to the dance of that name.[8] With the style of dhol-playing that developed in the U.K., the name chaal was adopted"
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "What is the dagga?",
+   "options": [
+    "A dance move",
+    "The treble skin",
+    "A festival",
+    "The bass-side stick"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "The thicker stick plays the bass side [s2].",
+   "source": "s2",
+   "quote": "The thicker stick, called the dagga, is used to play the bass side."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "The newer diaspora style of bhangra drew on hip hop, reggae and electronic dance music.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "The newer style drew especially on hip hop, reggae and EDM [s3].",
+   "source": "s3",
+   "quote": "especially from hip hop, reggae, and electronic dance music."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "In the folk tradition, bhangra is especially associated with which occasion?",
+   "options": [
+    "Mehndi only",
+    "New Year in January",
+    "The Vaisakhi harvest festival",
+    "Film premieres"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "It is tied to Vaisakhi and harvest [s4].",
+   "source": "s4",
+   "quote": "Bhangra is especially associated with the vernal Vaisakhi festival"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "In 'Dil Luteya', separate by ear the low dhol-like strokes from the high ones (use the Mixxx high and low EQ to help). Clap only the low strokes for eight cycles. If the track uses programmed drums instead of dhol, note that.",
+   "folders": [
+    "punjabi"
+   ],
+   "drill_id": null,
+   "self_check": "Your low-stroke pattern repeats the same way each cycle."
+  },
+  {
+   "id": "p2",
+   "type": "count",
+   "instructions": "In 'Oh Ho Ho Ho (remix)' and 'Aahun Aahun', count 1-2-3-4 over the drum pattern and mark where the accents fall off the beat.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "You can clap the off-beat accents along with the track twice through without drifting."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Set an 8-beat loop on a drum-heavy part of 'Dil Luteya', then halve it to 4 beats. Listen to whether the shorter loop still sounds like a whole pattern.",
+   "folders": [
+    "punjabi"
+   ],
+   "drill_id": "L7.D12",
+   "self_check": "The loop that keeps the pattern intact comes round with no audible stumble."
+  }
+ ],
+ "caveats": [
+  "Sources disagree on when the new UK style began (1970s for commercial UK bhangra in one; mid-1980s for the hip hop and reggae mix in another).",
+  "The dhol pattern is described as a 4-beat syncopated pattern by LibreTexts, while a practitioner guide calls it a 2/4 rhythm. They may be counting at different levels.",
+  "The kaharva/chaal account comes from a Wikipedia article that itself flags a page number as missing for one citation.",
+  "Labels blur: one article lists Jazzy B (the artist of 'Dil Luteya') as a non-bhangra folk artist, while a wedding DJ guide lists him under bhangra.",
+  "The dhol is used in many regions besides Punjab. Gujarati garba and raas are different dances with their own rhythms.",
+  "No bhangra BPM range is given: the figures found earlier described loop packs, not songs."
+ ],
+ "glossary": [
+  {
+   "term": "dhol",
+   "definition": "Double-headed barrel drum",
+   "source": "s1"
+  },
+  {
+   "term": "dholi",
+   "definition": "Dhol player",
+   "source": "s1"
+  },
+  {
+   "term": "dagga",
+   "definition": "Bass-side stick",
+   "source": "s2"
+  },
+  {
+   "term": "tilli",
+   "definition": "Treble-side stick",
+   "source": "s2"
+  },
+  {
+   "term": "chaal",
+   "definition": "UK name for the kaharva dhol rhythm",
+   "source": "s1"
+  },
+  {
+   "term": "luddi",
+   "definition": "A dance, and a name players use for the rhythm",
+   "source": "s1"
+  },
+  {
+   "term": "tumbi",
+   "definition": "High-toned single-string instrument",
+   "source": "s2"
+  }
+ ]
+}

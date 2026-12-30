@@ -1,0 +1,298 @@
+{
+ "id": "T-EDM-05",
+ "track": "edm",
+ "title": "Sound design for DJs: synths, basslines, sidechain and sampling",
+ "level": 3,
+ "prerequisites": [
+  "T-CORE-06"
+ ],
+ "skills": [
+  "theory_sound",
+  "theory_genre_edm"
+ ],
+ "summary": "You do not need to produce music to mix it, but recognising synths, pumping and samples helps you predict clashes.",
+ "sections": [
+  {
+   "heading": "Synths and basslines",
+   "body": "A synthesizer is an electronic instrument that generates audio signals [s1]. Its sound can be shaped by filters, envelopes and low-frequency oscillators [s1]. Basslines are patterns of low notes that often support the chords and play against the drum rhythm [s2]. Some dubstep uses a \"wobble\" bass, a long note changed rhythmically [s3].",
+   "claims": [
+    {
+     "text": "A synthesizer is an electronic instrument that generates audio signals.",
+     "source": "s1",
+     "quote": "A synthesizer (also synthesiser or synth) is an electronic musical instrument that generates audio signals."
+    },
+    {
+     "text": "Its sound can be shaped by filters, envelopes and low-frequency oscillators.",
+     "source": "s1",
+     "quote": "These sounds may be altered by components such as filters, which cut or boost frequencies; envelopes, which control articulation, or how notes begin and end; and low-frequency oscillators"
+    },
+    {
+     "text": "Basslines are patterns of low notes that often support the chords and play against the drum rhythm.",
+     "source": "s2",
+     "quote": "Basslines are patterns of low-pitched notes. They often serve to reinforce a song's chords, while also using interesting rhythmic patterns that relate to or contrast with the drums."
+    },
+    {
+     "text": "Some dubstep uses a \"wobble\" bass, a long note changed rhythmically.",
+     "source": "s3",
+     "quote": "One characteristic of certain strands of dubstep is the wobble bass, often referred to as the \"wub\", where an extended bass note is manipulated rhythmically."
+    }
+   ]
+  },
+  {
+   "heading": "Sidechain pumping",
+   "body": "Sidechaining makes the \"pumping\" you hear when the kick hits and everything else makes way [s4]. Sidechain compression uses a trigger signal, often the kick, to lower another signal's volume [s5]. It can keep kick and bass from clashing [s5]. Some producers also call other ducking effects \"sidechain\" [s5].",
+   "claims": [
+    {
+     "text": "Sidechaining makes the \"pumping\" you hear when the kick hits and everything else makes way.",
+     "source": "s4",
+     "quote": "it’s that pumping sound when the kick drum hits and everything else makes way."
+    },
+    {
+     "text": "Sidechain compression uses a trigger signal, often the kick, to lower another signal's volume.",
+     "source": "s5",
+     "quote": "uses an external trigger input – often, but not exclusively a kick drum – to lower the volume of another audio signal."
+    },
+    {
+     "text": "It can keep kick and bass from clashing.",
+     "source": "s5",
+     "quote": "it’s also handy for keeping potentially clashing elements out of the way of one another, typically a kick and bass."
+    },
+    {
+     "text": "Some producers also call other ducking effects \"sidechain\".",
+     "source": "s5",
+     "quote": "Confusingly, among some electronic producers, the phrase ‘sidechain’ has become synonymous with the pumping or ducking effect"
+    }
+   ]
+  },
+  {
+   "heading": "Sampling",
+   "body": "Sampling is using a piece of recorded audio in a new recording [s6]. A sample can be sped up or slowed down, looped or processed [s6].",
+   "claims": [
+    {
+     "text": "Sampling is using a piece of recorded audio in a new recording.",
+     "source": "s6",
+     "quote": "Sampling is the use of a piece of recorded audio in a new audio recording."
+    },
+    {
+     "text": "A sample can be sped up or slowed down, looped or processed.",
+     "source": "s6",
+     "quote": "it might be sped up or slowed down, shortened, or processed using effects. It might be looped repeatedly"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Because kick and bass tend to mask each other, hand the bass over cleanly instead of letting two bass parts pump against each other.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Before you blend two sidechain-heavy tracks, check that both pumps follow the same beat; if the grid is off, the pumping will sound doubled.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Treat a deck loop as a small live exercise in reuse: listen to how a looped piece changes once it repeats.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Synthesizer",
+   "title": "Synthesizer",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://learningmusic.ableton.com/make-basslines/make-basslines.html",
+   "title": "Make basslines (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://en.wikipedia.org/wiki/Dubstep",
+   "title": "Dubstep",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.ableton.com/en/blog/sidechain-compression-part-1/",
+   "title": "Sidechain Compression: Part 1",
+   "publisher": "Ableton",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://www.musicradar.com/news/sidechaining-explained",
+   "title": "Sidechaining, explained",
+   "publisher": "MusicRadar",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.native-instruments.com/blogs/blog/what-is-sampling-in-music",
+   "title": "What is sampling in music?",
+   "publisher": "Native Instruments",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is sampling?",
+   "options": [
+    "Using recorded audio in a new recording",
+    "Raising the gain",
+    "Changing the BPM grid",
+    "A filter type"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "That is the definition. [s6]",
+   "source": "s6",
+   "quote": "Sampling is the use of a piece of recorded audio in a new audio recording."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What causes the classic \"pumping\" sound?",
+   "options": [
+    "The kick triggering other sounds to make way",
+    "A wrong key",
+    "A broken speaker",
+    "Using two hi-hats"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Sidechaining ducks around the kick. [s4]",
+   "source": "s4",
+   "quote": "pumping sound when the kick drum hits and everything else makes way."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A bassline is a pattern of low-pitched notes.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It is. [s2]",
+   "source": "s2",
+   "quote": "Basslines are patterns of low-pitched notes."
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "question": "Which can shape a synth sound?",
+   "options": [
+    "Filters",
+    "Envelopes",
+    "Low-frequency oscillators",
+    "Crossfader curve on your mixer"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "These are synth components. [s1]",
+   "source": "s1",
+   "quote": "filters, which cut or boost frequencies; envelopes, which control articulation, or how notes begin and end; and low-frequency oscillators"
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "A sampled sound can never be sped up.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "It can be sped up or slowed down. [s6]",
+   "source": "s6",
+   "quote": "In the process of sampling, it can be manipulated in all kinds of ways: it might be sped up or slowed down, shortened, or processed using effects."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "In each electronic track, decide whether the pads or bass pump with the kick.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "Listen for the level dipping each time the kick hits; compare a breakdown (no kick) with the drop."
+  },
+  {
+   "id": "p2",
+   "type": "analyse",
+   "instructions": "On \"Flo Rida - Right Round\", listen for any part that sounds like it was borrowed from an older record and then look up the credits to check.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "Compare with published credits; do not rely on your ear alone to claim a sample."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Loop four beats of a kick-and-bass section and listen to how the bass moves between kicks.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L7.D12",
+   "self_check": "The loop should repeat without a skip or a double kick."
+  }
+ ],
+ "caveats": [
+  "\"Sidechain\" is used loosely; you cannot always tell from listening how a pumping effect was made.",
+  "Sample credits are a legal and factual matter; check official credits."
+ ],
+ "glossary": [
+  {
+   "term": "Synthesizer",
+   "definition": "Electronic instrument that generates audio signals.",
+   "source": "s1"
+  },
+  {
+   "term": "Sidechain compression",
+   "definition": "Compression triggered by another signal.",
+   "source": "s5"
+  },
+  {
+   "term": "Sampling",
+   "definition": "Using recorded audio in a new recording.",
+   "source": "s6"
+  },
+  {
+   "term": "Bassline",
+   "definition": "A pattern of low-pitched notes.",
+   "source": "s2"
+  }
+ ]
+}

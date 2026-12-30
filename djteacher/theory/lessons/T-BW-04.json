@@ -1,0 +1,294 @@
+{
+ "id": "T-BW-04",
+ "track": "bollywood",
+ "title": "Film song form: prelude, mukhda, interlude, antara",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-03",
+  "T-BW-01"
+ ],
+ "skills": [
+  "theory_structure",
+  "theory_genre_bollywood"
+ ],
+ "summary": "Many Hindi film songs are built from a returning refrain (mukhda), instrumental interludes and verses (antara). Knowing the pattern tells you where a DJ can enter and leave without cutting a thought in half.",
+ "sections": [
+  {
+   "heading": "The classic pattern",
+   "body": "A scholarly article says most Hindi film songs have a mukhada-antara structure [s1]. The mukhada is the main thought of the song, and may be one, two or more lines [s1]. It usually returns after each antara [s1]. The antara is the verse that expands on the mukhada [s1]. Most film songs have at least two antaras [s1]. A common order is prelude, mukhda, interludes and antara [s2].",
+   "claims": [
+    {
+     "text": "A scholarly article says most Hindi film songs have a mukhada-antara structure",
+     "source": "s1",
+     "quote": "The overwhelming majority of Hindi film songs have a classic mukhada-antara structure"
+    },
+    {
+     "text": "The mukhada is the main thought of the song, and may be one, two or more lines",
+     "source": "s1",
+     "quote": "The mukhada is the main thought of a song, encapsulating the essence of what is being conveyed. It may be one, two or more lines long."
+    },
+    {
+     "text": "It usually returns after each antara",
+     "source": "s1",
+     "quote": "It is generally repeated at intervals after each antara"
+    },
+    {
+     "text": "The antara is the verse that expands on the mukhada",
+     "source": "s1",
+     "quote": "The antara is the body of the lyric, the stanza that expounds on the thought in the mukhada."
+    },
+    {
+     "text": "Most film songs have at least two antaras",
+     "source": "s1",
+     "quote": "Most film songs have at least two antaras"
+    },
+    {
+     "text": "A common order is prelude, mukhda, interludes and antara",
+     "source": "s2",
+     "quote": "The songs generally follow the structure as – the prelude, mukhda, interludes and the antara."
+    }
+   ]
+  },
+  {
+   "heading": "The join back to the refrain",
+   "body": "In the classic form, interlude music follows the refrain, then two or three antaras [s3]. Each antara typically ends with a connector line that leads back into the mukhada [s3]. Compared with verse and chorus pop: think of the mukhada as the part people sing back and the antara as a verse, with its own instrumental run-up. This comparison is a teaching aid.",
+   "claims": [
+    {
+     "text": "In the classic form, interlude music follows the refrain, then two or three antaras",
+     "source": "s3",
+     "quote": "The classic structure of our songs was a mukhada with a catchy tune and refrain. This was followed by interlude music and two or three antaras with different tunes from the mukhada."
+    },
+    {
+     "text": "Each antara typically ends with a connector line that leads back into the mukhada",
+     "source": "s3",
+     "quote": "Each antara would end with a connector line which would neatly segue into the mukhada/refrain."
+    }
+   ]
+  },
+  {
+   "heading": "Songs that break the pattern",
+   "body": "Some songs start with the antara [s3]. Some Hindi film songs have preludes and interludes but no usual antara-mukhda pattern [s2]. So map every song you plan to play; do not rely on the template.",
+   "claims": [
+    {
+     "text": "Some songs start with the antara",
+     "source": "s3",
+     "quote": "The song starts with the antara"
+    },
+    {
+     "text": "Some Hindi film songs have preludes and interludes but no usual antara-mukhda pattern",
+     "source": "s2",
+     "quote": "there are some songs in Hindi films which do not follow this usual antara-mukhda pattern. Though they have prelude and the interludes, there are some songs where neither the lyrics are written in this fashion nor the music is composed in that way."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Do not cut out on the connector line: it is pulling toward the mukhada. Let the refrain arrive, or finish it, then leave.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Interludes are usually the least crowded places for a blend or loop because there is less singing; confirm in each song.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "A practitioner recommends marking the first dependable downbeat, vocal entry, hook, performance start and safe exit [s4].",
+   "source": "s4",
+   "quote": "Mark the first dependable downbeat, vocal entry, hook, performance start, and safe exit where relevant.",
+   "course_inference": false
+  },
+  {
+   "text": "For two vocal-heavy tracks, a direct cut at the end of a phrase can be cleaner than a long blend [s4].",
+   "source": "s4",
+   "quote": "A direct cut can sound cleaner than a long blend when both tracks have dense vocals or percussion.",
+   "course_inference": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://www.southasianist.ed.ac.uk/southasianist/article/download/167/1005",
+   "title": "The role of a song in a Hindi film (Rajiv Vijayakar)",
+   "publisher": "The South Asianist, University of Edinburgh",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://thesongpedia.com/?p=17493",
+   "title": "No Mukhda No Antara: Songs With A Difference",
+   "publisher": "TheSongPedia",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.songsofyore.com/where-is-the-mukhada-gone-where-is-antara-gone/",
+   "title": "Where is the mukhada gone, where is antara gone?",
+   "publisher": "Songs of Yore",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://lunarkal.com/bollywood-dj-edits-desi-weddings/",
+   "title": "Bollywood DJ Edits: A Practical Desi Wedding Set Plan",
+   "publisher": "Lunarkal",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is the mukhada?",
+   "options": [
+    "The main thought or refrain that returns",
+    "The final fade",
+    "An instrumental solo",
+    "The drum pattern"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It holds the main thought of the song [s1].",
+   "source": "s1",
+   "quote": "The mukhada is the main thought of a song"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What usually happens after an antara?",
+   "options": [
+    "The song ends",
+    "The tempo doubles",
+    "The mukhada returns",
+    "A new taal starts"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The mukhada is repeated after each antara [s1].",
+   "source": "s1",
+   "quote": "It is generally repeated at intervals after each antara"
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "What does the connector line at the end of an antara do?",
+   "options": [
+    "Introduces a rap",
+    "Ends the song",
+    "Starts the prelude",
+    "Leads back into the mukhada"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "It segues into the refrain [s3].",
+   "source": "s3",
+   "quote": "Each antara would end with a connector line which would neatly segue into the mukhada/refrain."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "Every Hindi film song follows the mukhada-antara pattern.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Some songs do not [s2].",
+   "source": "s2",
+   "quote": "there are some songs where neither the lyrics are written in this fashion nor the music is composed in that way."
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "Which order is described as common?",
+   "options": [
+    "Chorus, bridge, solo only",
+    "Prelude, mukhda, interludes and antara",
+    "Drop, breakdown, build",
+    "Antara, outro, prelude"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "This is the general structure described [s2].",
+   "source": "s2",
+   "quote": "the prelude, mukhda, interludes and the antara."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Song-map 'Kangna Tera Ni': set hot cues at prelude/intro, first mukhda, first interlude, first antara and the return of the mukhda. Modern songs may not fit; label what you actually hear.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Jumping between cues, each one starts a section you can name, and the two mukhda cues sound like the same lyric and tune."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Set a cue on the refrain of 'Hookah Bar' and one on the refrain of 'Abhi Toh Party Shuru Hui Hai'. Cut from the end of a phrase of the first into the refrain of the second on the one.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L3.D9",
+   "self_check": "The outgoing line finishes completely and the incoming downbeat lands in time."
+  },
+  {
+   "id": "p3",
+   "type": "analyse",
+   "instructions": "In 'Abhi Toh Party Shuru Hui Hai', list every stretch with no lead vocal and its length in bars. Choose one as your safe exit.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L6.D11.DDJP",
+   "self_check": "Echo out from your chosen point; no word is chopped."
+  }
+ ],
+ "caveats": [
+  "These sources describe the classic film song. Current party songs and remixes often use pop or EDM forms, which you should map by ear.",
+  "Phrase length is not fixed: your course report found a 4-bar convention for Bollywood from one DJ school that conflicts with the 8-bar convention used elsewhere. Count each song.",
+  "Spellings vary: mukhda/mukhada/mukhra, antara/antra. 'Sthayi' is a related term from Hindustani classical composition and is not treated here as a synonym."
+ ],
+ "glossary": [
+  {
+   "term": "mukhda (mukhada)",
+   "definition": "Returning refrain with the main thought; literally connected with face or countenance",
+   "source": "s1"
+  },
+  {
+   "term": "antara",
+   "definition": "Verse stanza expanding the mukhda",
+   "source": "s1"
+  },
+  {
+   "term": "interlude",
+   "definition": "Instrumental music between mukhda and antara",
+   "source": "s2"
+  },
+  {
+   "term": "prelude",
+   "definition": "Opening music before the mukhda",
+   "source": "s2"
+  },
+  {
+   "term": "cross-line / connector line",
+   "definition": "Line that leads from antara back to mukhda",
+   "source": "s1"
+  }
+ ]
+}

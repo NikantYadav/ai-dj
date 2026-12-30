@@ -1,0 +1,306 @@
+{
+ "id": "T-EDM-01",
+ "track": "edm",
+ "title": "Anatomy of an EDM track: intro, build-up, drop, breakdown, outro",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-03"
+ ],
+ "skills": [
+  "theory_structure",
+  "theory_genre_edm"
+ ],
+ "summary": "EDM tracks are arranged so DJs can mix them. Learn the main sections and why radio edits are harder to mix than extended or club versions.",
+ "sections": [
+  {
+   "heading": "The building blocks",
+   "body": "Most EDM tracks are built around intro, verse, breakdown, build-up, drop and outro [s1]. They are usually in 4/4, with sections built in groups of 4, 8, 16 or 32 bars [s1]. The intro is usually the simplest part, sometimes just a kick and some percussion [s1].",
+   "claims": [
+    {
+     "text": "Most EDM tracks are built around intro, verse, breakdown, build-up, drop and outro.",
+     "source": "s1",
+     "quote": "most EDM tracks are built around the same basic sections: intro, verse, breakdown, build-up, drop and outro."
+    },
+    {
+     "text": "They are usually in 4/4, with sections built in groups of 4, 8, 16 or 32 bars.",
+     "source": "s1",
+     "quote": "Usually, an EDM song is in 4/4 (four beats per bar), with sections built around groups of 4, 8, 16 or 32 bars."
+    },
+    {
+     "text": "The intro is usually the simplest part, sometimes just a kick and some percussion.",
+     "source": "s1",
+     "quote": "The intro is how a song opens and is usually the simplest part of an EDM track. It can be super simple, like a kick and some percussion"
+    }
+   ]
+  },
+  {
+   "heading": "Breakdown, build-up, drop",
+   "body": "The breakdown brings the energy down [s1]. The build-up creates tension before the drop [s1]. The drop is the energy peak, where the main hook appears most clearly [s1]. A drop can be a big synth melody or, in genres like techno, just a minimal groove [s1]. The outro removes elements and brings the energy back down [s1].",
+   "claims": [
+    {
+     "text": "The breakdown brings the energy down.",
+     "source": "s1",
+     "quote": "You can guess this one easily: the breakdown brings the energy down."
+    },
+    {
+     "text": "The build-up creates tension before the drop.",
+     "source": "s1",
+     "quote": "The job of a build-up is simple: to create tension before the drop."
+    },
+    {
+     "text": "The drop is the energy peak, where the main hook appears most clearly.",
+     "source": "s1",
+     "quote": "The drop is when the energy of an EDM track is at its peak, and when the main hook of the song is presented in its clearest form."
+    },
+    {
+     "text": "A drop can be a big synth melody or, in genres like techno, just a minimal groove.",
+     "source": "s1",
+     "quote": "it could be anything from a massive synth melody to just a minimal groove, like in techno or psytrance."
+    },
+    {
+     "text": "The outro removes elements and brings the energy back down.",
+     "source": "s1",
+     "quote": "The outro gradually removes elements and brings the energy back down."
+    }
+   ]
+  },
+  {
+   "heading": "DJ-friendly versions",
+   "body": "Club tracks often have long intros and outros, while radio and streaming edits are usually shorter [s1]. Radio edits commonly have shortened intros and outros [s2]. A \"Radio Edit\" is usually around three minutes or so [s3]. An intro edit adds an instrumental introduction, typically 8, 16 or 32 bars [s4].",
+   "claims": [
+    {
+     "text": "Club tracks often have long intros and outros, while radio and streaming edits are usually shorter.",
+     "source": "s1",
+     "quote": "that's why club tracks often have long intros and outros, whereas radio and streaming edits are usually shorter"
+    },
+    {
+     "text": "Radio edits commonly have shortened intros and outros.",
+     "source": "s2",
+     "quote": "It is common for radio edits to have shortened intros and/or outros."
+    },
+    {
+     "text": "A \"Radio Edit\" is usually around three minutes or so.",
+     "source": "s3",
+     "quote": "A “Radio Edit” is usually a version that is around three or so minutes"
+    },
+    {
+     "text": "An intro edit adds an instrumental introduction, typically 8, 16 or 32 bars.",
+     "source": "s4",
+     "quote": "An intro edit adds an instrumental introduction — typically 8, 16, or 32 bars — to the beginning of a track."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Prefer versions with a DJ-friendly structure for blends; in a DJ-friendly remix the mix-in and mix-out sections contain little harmony to clash. [s5]",
+   "source": "s5",
+   "quote": "The most important aspects are the mix ins and mix outs, which allow DJs to segue between songs. They also contain minimal to no harmonic elements",
+   "course_inference": false
+  },
+  {
+   "text": "With short radio versions, loop a part of the song to get a steady rhythm to mix over. [s6]",
+   "source": "s6",
+   "quote": "Looping a part of a song (could even be a single beat or two) to provide a steady rhythm to mix something else over the top of is a fundamental of DJing, and especially important when DJing with short radio versions of songs",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Mark hot cues at intro, breakdown, build-up, drop and outro for every electronic track.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://samplefocus.com/blog/edm-song-structure-an-essential-guide/",
+   "title": "EDM Song Structure: An Essential Guide",
+   "publisher": "Sample Focus",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Radio_edit",
+   "title": "Radio edit",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.digitaldjtips.com/your-questions-what-do-all-the-names-for-different-versions-of-a-track-mean/",
+   "title": "What Do The Names For Different Versions Of A Track Mean?",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://digitaldjpool.com/blog/dj-edits-explained/",
+   "title": "DJ Edits Explained",
+   "publisher": "Digital DJ Pool",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://online.berklee.edu/takenote/remix-song-structure/",
+   "title": "Why Remix Song Structure Matters for DJs",
+   "publisher": "Berklee Online",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/",
+   "title": "Complete Guide To DJing With Radio Edits",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is the job of a build-up?",
+   "options": [
+    "To create tension before the drop",
+    "To end the song",
+    "To lower the gain",
+    "To change the key"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Build-ups create tension. [s1]",
+   "source": "s1",
+   "quote": "The job of a build-up is simple: to create tension before the drop."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Which section is the energy peak?",
+   "options": [
+    "Intro",
+    "Breakdown",
+    "Drop",
+    "Outro"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The drop is the peak. [s1]",
+   "source": "s1",
+   "quote": "The drop is when the energy of an EDM track is at its peak"
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A drop must always be a huge synth melody.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "It can be a minimal groove. [s1]",
+   "source": "s1",
+   "quote": "it could be anything from a massive synth melody to just a minimal groove"
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Why are long club intros and outros useful?",
+   "options": [
+    "They make files bigger",
+    "They give DJs room to mix without two busy arrangements clashing",
+    "They raise the BPM",
+    "They change the key"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They give room to blend. [s1]",
+   "source": "s1",
+   "quote": "it gives DJs enough room to mix a track with the previous one without having two busy arrangements competing with each other."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "Radio edits often have shorter intros and outros than the longer version.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "That is common. [s2]",
+   "source": "s2",
+   "quote": "It is common for radio edits to have shortened intros and/or outros."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "count",
+   "instructions": "In \"Memoris david guetta\", find the first drop (the first big entrance of the full beat). Count bars from the first kick to it and mark hot cues at each section you hear.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Each hot cue should be on a \"1\". If your counts are not multiples of 4, recount from the previous cue."
+  },
+  {
+   "id": "p2",
+   "type": "analyse",
+   "instructions": "For each of your four electronic files, write whether it has at least 8 bars of beat-only intro and outro.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L9.B3",
+   "self_check": "Play the first and last 8 bars: if a vocal or lead melody is there, mark it \"no\"."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Take a track with a short intro and practise mixing it in using a loop or a cut.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L9.B3",
+   "self_check": "The incoming vocal should not start on top of the outgoing vocal."
+  }
+ ],
+ "caveats": [
+  "Section names and bar lengths differ by producer and by teacher; some tracks have no clear verse.",
+  "Version labels (\"radio edit\", \"extended\", \"club\") are not used consistently, so preview the file.",
+  "Your library's files may be radio edits; check rather than assume."
+ ],
+ "glossary": [
+  {
+   "term": "Build-up",
+   "definition": "Section that raises tension before the drop.",
+   "source": "s1"
+  },
+  {
+   "term": "Drop",
+   "definition": "The energy peak with the main hook.",
+   "source": "s1"
+  },
+  {
+   "term": "Breakdown",
+   "definition": "Section where energy falls.",
+   "source": "s1"
+  },
+  {
+   "term": "Intro edit",
+   "definition": "A version with added instrumental intro.",
+   "source": "s4"
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "id": "T-EDM-03",
+ "track": "edm",
+ "title": "Drums and groove: kicks, hats, claps, swing and breakbeats",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-01"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_genre_edm"
+ ],
+ "summary": "The drums tell you where you are in the bar. Learn to hear kick, snare or clap, hats, syncopation, swing and breakbeats.",
+ "sections": [
+  {
+   "heading": "The sounds",
+   "body": "The kick is also called a bass drum, and electronic kicks can ring much longer than acoustic ones [s1]. Claps, snares and other sharp sounds are often used in similar ways [s1]. Closed and open hats are two sounds from one instrument, the hi-hat [s1].",
+   "claims": [
+    {
+     "text": "The kick is also called a bass drum, and electronic kicks can ring much longer than acoustic ones.",
+     "source": "s1",
+     "quote": "Also called a bass drum, an acoustic kick is struck by a pedal with a beater attached, and is played by the drummer's foot. Electronic versions of this sound are sometimes made to sustain much longer than the relatively short sound produced by a physical drum."
+    },
+    {
+     "text": "Claps, snares and other sharp sounds are often used in similar ways.",
+     "source": "s1",
+     "quote": "Claps, snares, and other \"sharp\" or \"bright\" sounds are often used in similar ways in drum patterns."
+    },
+    {
+     "text": "Closed and open hats are two sounds from one instrument, the hi-hat.",
+     "source": "s1",
+     "quote": "These are two different sounds created by an instrument called the hihat."
+    }
+   ]
+  },
+  {
+   "heading": "Four on the floor and the backbeat",
+   "body": "A kick on every beat is known as \"four on the floor\" [s2]. A clap or snare on beats two and four is a backbeat [s3]. Four-on-the-floor kicks with backbeat claps or snares are common in techno and house [s3]. In trance an open hi-hat is often placed on the upbeat, between the kicks [s4].",
+   "claims": [
+    {
+     "text": "A kick on every beat is known as \"four on the floor\".",
+     "source": "s2",
+     "quote": "\"Most techno dance music is characterized by a post-disco, house-music-inflected, rhythm that is known as \"four-on-the-floor\": in reference to the pulse that is explicitly emphasized by a kick drum on each beat"
+    },
+    {
+     "text": "A clap or snare on beats two and four is a backbeat.",
+     "source": "s3",
+     "quote": "Many styles of music that are \"in four\" feature a clap or snare on the second and fourth beat, a pattern known as a backbeat."
+    },
+    {
+     "text": "Four-on-the-floor kicks with backbeat claps or snares are common in techno and house.",
+     "source": "s3",
+     "quote": "This combination of four-on-the-floor kicks with backbeat claps or snares is commonly used in many genres such as techno and house."
+    },
+    {
+     "text": "In trance an open hi-hat is often placed on the upbeat, between the kicks.",
+     "source": "s4",
+     "quote": "A kick drum is usually placed on every downbeat and a regular open hi-hat is often placed on the upbeat."
+    }
+   ]
+  },
+  {
+   "heading": "Syncopation, swing and breakbeats",
+   "body": "Syncopation is off-beat rhythmic accent [s5]. In swung eighths the first note is about twice as long as the second [s6]. Breakbeat music uses drum breaks, often sampled from funk, jazz and R&B records [s7].",
+   "claims": [
+    {
+     "text": "Syncopation is off-beat rhythmic accent.",
+     "source": "s5",
+     "quote": "Syncopation happens when there are off-beat rhythmic accents, which can be created by ties, dots, rests, and/or dynamics."
+    },
+    {
+     "text": "In swung eighths the first note is about twice as long as the second.",
+     "source": "s6",
+     "quote": "the first eighth note is about twice as long as the second eighth note."
+    },
+    {
+     "text": "Breakbeat music uses drum breaks, often sampled from funk, jazz and R&B records.",
+     "source": "s7",
+     "quote": "Breakbeat is a broad type of electronic music that uses drum breaks, often sampled from early recordings of funk, jazz, and R&B."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: When aligning two tracks by ear, lock the kicks first and then check the claps land together on 2 and 4.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Two kicks drifting apart make a distinct \"double bass kick\" sound, so nudge until it disappears. [s8]",
+   "source": "s8",
+   "quote": "This has a distinct “double bass kick” sound which is often preceded by the kick weakening in intensity as the two kicks drift out of phase.",
+   "course_inference": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://learningmusic.ableton.com/make-beats/what-are-these-sounds.html",
+   "title": "What are these sounds? (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Techno",
+   "title": "Techno",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://learningmusic.ableton.com/make-beats/backbeats.html",
+   "title": "Backbeats (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://en.wikipedia.org/wiki/Trance_music",
+   "title": "Trance music",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/other-rhythmic-essentials/",
+   "title": "Other Rhythmic Essentials (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/swing-rhythms/",
+   "title": "Swing Rhythms (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s7",
+   "url": "https://en.wikipedia.org/wiki/Breakbeat",
+   "title": "Breakbeat",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s8",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "\"Four on the floor\" means a kick on...",
+   "options": [
+    "Beats 2 and 4",
+    "Every beat",
+    "Only beat 1",
+    "Every offbeat"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A kick on every beat. [s2]",
+   "source": "s2",
+   "quote": "\"Most techno dance music is characterized by a post-disco, house-music-inflected, rhythm that is known as \"four-on-the-floor\": in reference to the pulse that is explicitly emphasized by a kick drum on each beat"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Where does the backbeat fall in a four-beat bar?",
+   "options": [
+    "Beats 1 and 3",
+    "Beats 2 and 4",
+    "Every eighth",
+    "Only beat 4"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Claps or snares on 2 and 4. [s3]",
+   "source": "s3",
+   "quote": "a clap or snare on the second and fourth beat"
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "In swing, how do two eighth notes compare?",
+   "options": [
+    "Equal",
+    "The first about twice as long",
+    "The second about twice as long",
+    "Both silent"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Long-short. [s6]",
+   "source": "s6",
+   "quote": "the first eighth note is about twice as long as the second eighth note."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Where do breakbeats often come from?",
+   "options": [
+    "Sampled drum breaks from funk, jazz and R&B",
+    "Click tracks",
+    "Only vocal samples",
+    "Orchestral strings"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Drum breaks. [s7]",
+   "source": "s7",
+   "quote": "uses drum breaks, often sampled from early recordings of funk, jazz, and R&B."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "Two beatmatched kicks drifting out of phase can sound like a double kick.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "That is the warning sound. [s8]",
+   "source": "s8",
+   "quote": "This has a distinct “double bass kick” sound"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "tap",
+   "instructions": "Play \"The Black Eyed Peas - I Gotta Feeling\". Tap the kick with one hand and the clap or snare with the other.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "The clap or snare should fall on every second kick if the backbeat is on 2 and 4; if not, write what you hear."
+  },
+  {
+   "id": "p2",
+   "type": "listen",
+   "instructions": "Compare \"Say What - Rampa\" and \"Baddadan\": which has a kick on every beat? Which has offbeat hats or a broken pattern?",
+   "folders": [
+    "practice"
+   ],
+   "drill_id": null,
+   "self_check": "Count \"1 2 3 4\" against the kick: a steady kick matches every count."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Beatmatch two electronic tracks by ear and hold them for one minute.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "SB.D5.hold",
+   "self_check": "No \"double kick\" for the whole minute."
+  }
+ ],
+ "caveats": [
+  "Real grooves often layer more than these basic patterns.",
+  "Swing is described here from a jazz source; how much swing a given dance track has is something to hear for yourself."
+ ],
+ "glossary": [
+  {
+   "term": "Backbeat",
+   "definition": "Clap or snare on beats 2 and 4.",
+   "source": "s3"
+  },
+  {
+   "term": "Four on the floor",
+   "definition": "Kick on every beat.",
+   "source": "s2"
+  },
+  {
+   "term": "Syncopation",
+   "definition": "Accents off the counted pulse.",
+   "source": "s5"
+  },
+  {
+   "term": "Breakbeat",
+   "definition": "Music using sampled drum breaks.",
+   "source": "s7"
+  }
+ ]
+}

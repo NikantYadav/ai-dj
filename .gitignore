@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+.venv-*/
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Music and media (large, copyrighted)
+/songs/
+*.mp3
+*.wav
+*.flac
+*.aiff
+*.m4a
+*.ogg
+*.mp4
+*.zip
+
+# Runtime data: session logs, lock files, analysis caches
+/data/
+*.log
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Editor and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+__MACOSX/

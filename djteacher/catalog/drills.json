@@ -1,0 +1,802 @@
+{
+ "cards": [
+  {
+   "id": "L0.levels",
+   "lesson": "L0",
+   "title": "Keep the meters green and match loudness",
+   "evidence_label": "reference",
+   "source_urls": [
+    "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+    "https://www.digitaldjtips.com/2021/09/10-things-beginner-djs-do-that-pros-dont/",
+    "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/"
+   ],
+   "source_steps": "No published drill exists, so this is a standing check inside every later lesson, not a separate exercise. Keep meters mostly near the top of the green. The average should not sit in yellow, though transients may briefly enter it. Red means clipping, so turn gain down. Change listening volume as close to the speakers as possible. Level-match the incoming track in the headphones with trim/gain: \"The new song has to be as loud as the old one!\" DDJT mistake #5: \"Get in the habit of keeping things 'green' early on.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "Meters average in the green and never sit in the red. The new track is as loud as the old one.",
+   "teacher_design_choice": "Uncalibrated (calibrate): count clip events and their duration in each attempt; flag a per-deck VU jump at the handoff; flag a loudness jump of more than about 2–3 LU between outgoing and incoming sections. That figure is a starting value from the notes, not a standard.",
+   "scorer": "levels",
+   "reps": {},
+   "required_settings": [],
+   "skills": [
+    "levels"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "L1.D2",
+   "lesson": "L1",
+   "title": "Song map: beats, bars and phrases",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/",
+    "https://www.youtube.com/watch?v=-0_8zeA8VXA",
+    "https://lunarkal.com/bollywood-dj-edits-desi-weddings/"
+   ],
+   "source_steps": "\"Songs have beats, beats are grouped into bars of four, and bars are grouped into phrases of eight.\" Count out loud while learning. \"We get our students to scribble down song maps showing where everything comes and goes.\" \"The rule is to line up phrases, not just beats and bars\". Digital DJ Pool adds: \"Phrases commonly run for 4, 8, or 16 bars\"; put a hot cue on the first beat of a useful intro; count the outgoing track in groups of four bars.",
+   "verbatim_drill": null,
+   "source_success_criterion": "\"Count along with the video and you'll hear the changes land exactly where you expect them\" (qualitative).",
+   "teacher_design_choice": "Calibrate: set hot cue 1 on the first dependable downbeat and confirm it by ear; bars and phrases are numbered from it using the phrase length stored for that track. No verified anchor means no phrase score. Compare song-map cues with an automatic section analysis tolerantly.",
+   "scorer": "song_map",
+   "reps": {
+    "edm": "A song map of two electronic tracks, with hot cues at each section start.",
+    "bollywood": "Practitioner guidance applied by this plan: a song map of one bollywood, one punjabi and one romantic pop track, marking Lunarkal's five points (first dependable downbeat, vocal entry, hook, performance start, safe exit) as hot cues. The 4-bar (Destiny) and 8-bar (DDJT) phrase rules conflict, so the learner decides the phrase length for each track by ear."
+   },
+   "required_settings": [],
+   "skills": [
+    "counting",
+    "cue_prep"
+   ],
+   "prerequisites": [
+    "L0"
+   ]
+  },
+  {
+   "id": "L1.D3",
+   "lesson": "L1",
+   "title": "Cue-play on the count",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/"
+   ],
+   "source_steps": "Count \"1, 2, 3, 4\", pressing CUE on each count, then press PLAY on the fifth. Quantize corrects small errors.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): run it twice, first as published with quantize on, then with quantize off so the press timing is visible. Score press offset in ms after a latency calibration.",
+   "scorer": "cue_play",
+   "reps": {},
+   "required_settings": [
+    "Second pass: quantize off."
+   ],
+   "skills": [
+    "counting"
+   ],
+   "prerequisites": [
+    "L0"
+   ]
+  },
+  {
+   "id": "L2.D6",
+   "lesson": "L2",
+   "title": "Ten fades",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/",
+    "https://www.digitaldjtips.com/how-pro-djs-know-where-to-transition-plus-a-big-cheat/"
+   ],
+   "source_steps": "Setup: choose two tracks within a few BPM; find a clean 16- or 32-bar intro on the incoming track; mark an outro on the outgoing track; match tempo and check beatgrids; preview in headphones. Then: play A with its fader fully up; cue B and match tempo; start B on the first beat of a new phrase; raise B over 8 or 16 bars, then lower A over the next 8 or 16. Use instrumentals or sparse intros at first.",
+   "verbatim_drill": "Record ten fades using the same two tracks. Make five over 8 bars and five over 16. Listen back without looking at the waveforms.",
+   "source_success_criterion": "Qualitative: \"Which length sounds like the songs intended it?\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): Sync is allowed and beatmatching is marked not observed. A start within ±1 beat of a phrase line counts as on phrase. B's rise and A's fall are scored as two separate segments, each within ±1 bar of the intended length, so a correct 16-bar fade spans 32 bars in total. Play the recording back without waveforms before showing any plot.",
+   "scorer": "fade",
+   "reps": {
+    "edm": "The D6 drill as written, using two electronic tracks with beat-only intros.",
+    "bollywood": "Published drill applied to Bollywood by this plan, not a published Bollywood drill. Use DJ edits or remixes with an intro from the bollywood and punjabi folders, because DDJT notes that \"hip-hop, pop, rock and funk… often have no long sections to beat mix over\"."
+   },
+   "required_settings": [],
+   "skills": [
+    "fade",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "L2.D7",
+   "lesson": "L2",
+   "title": "Basic beatmix fade",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/"
+   ],
+   "source_steps": "\"Set a cue point on the first beat of the new track (which is also the first beat of its first phrase). Press play at the start of a phrase in the old track, and slowly bring the new one in. Leave everything else on the mixer at 12 o'clock and the crossfader in the middle\".",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): Sync is allowed and beatmatching is marked not observed. A start within ±1 beat of a phrase line counts as on phrase.",
+   "scorer": "fade",
+   "reps": {},
+   "required_settings": [],
+   "skills": [
+    "fade",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "L3.D9",
+   "lesson": "L3",
+   "title": "Cut on the one",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/",
+    "https://www.native-instruments.com/blogs/blog/dj-transitions",
+    "https://lunarkal.com/bollywood-dj-edits-desi-weddings/"
+   ],
+   "source_steps": "Put B at the first beat of a recognisable section. Match gain in the headphones. Count A's final phrase. On the next \"one\", close A and open B together. Keep hands off the effects.",
+   "verbatim_drill": "Load two songs with very different tempos. Cut between them at random points, then at phrase boundaries.",
+   "source_success_criterion": "\"The second version will usually feel intentional even without beatmatching\"; \"A clean cut preserves the rhythm\".",
+   "teacher_design_choice": "Uncalibrated (calibrate): quantize off on B, so the timing of B's Play press is yours; the target is within about 1/8 beat (about 59 ms at 128 BPM). A closes and B opens on the downbeat that starts A's next phrase. Cuts at random points are recorded without scoring.",
+   "scorer": "cut",
+   "reps": {
+    "edm": "D9 with an electronic track into a punjabi track (a very different tempo, as the drill requires).",
+    "bollywood": "Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill. D9 within bollywood, punjabi and romantic pop. Lunarkal (practitioner guidance): \"A direct cut can sound cleaner than a long blend when both tracks have dense vocals or percussion. Set a hot cue on the first strong downbeat of the incoming track, then make the switch at the end of a phrase in the outgoing song.\""
+   },
+   "required_settings": [
+    "Quantize off on deck B (teacher setting)."
+   ],
+   "skills": [
+    "cut",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L2"
+   ]
+  },
+  {
+   "id": "L3.B1",
+   "lesson": "L3",
+   "title": "Dropmix: drop on the one",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/dropmix-like-a-pro-hip-hop-dj/"
+   ],
+   "source_steps": "Cue the incoming track at a phrase start. Raise both channel faders. Set the crossfader to the side away from the incoming deck. At the end of the outgoing phrase, \"at the beginning of the next bar you will hit play on the deck you are transitioning to and quickly move the crossfader to that side.\" It does not work \"if the vocals start before the beginning of the bar\".",
+   "verbatim_drill": null,
+   "source_success_criterion": "\"If timed correctly the transition, while being very fast, should sound pretty seamless.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): quantize off on B, so the timing of B's Play press is yours; the target is within about 1/8 beat (about 59 ms at 128 BPM). A closes and B opens on the downbeat that starts A's next phrase.",
+   "scorer": "cut",
+   "reps": {
+    "bollywood": "Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill. B1 into tracks whose vocals start on the 1."
+   },
+   "required_settings": [
+    "Quantize off on deck B (teacher setting)."
+   ],
+   "skills": [
+    "cut",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L2"
+   ]
+  },
+  {
+   "id": "L3.B2",
+   "lesson": "L3",
+   "title": "Dropmix: drop on the four",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/dropmix-like-a-pro-hip-hop-dj/"
+   ],
+   "source_steps": "Find the 2 and 4 snares. Cue on the \"four\", one beat before the next 1. Press play on the four and move the crossfader more slowly so the songs briefly overlap. Use it when vocals start just before the 1. The source says it feels awkward to beginners.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): quantize off on B, so the timing of B's Play press is yours; the target is within about 1/8 beat (about 59 ms at 128 BPM). B's Play lands on beat 4 of A's last bar, and the crossfader reaches B by the following one.",
+   "scorer": "cut",
+   "reps": {
+    "bollywood": "Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill. B2 into tracks whose vocals start just before the 1."
+   },
+   "required_settings": [
+    "Quantize off on deck B (teacher setting)."
+   ],
+   "skills": [
+    "cut",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L2"
+   ]
+  },
+  {
+   "id": "L3.D14",
+   "lesson": "L3",
+   "title": "End-to-end, fade-out and stop/start",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/"
+   ],
+   "source_steps": "End-to-end: let A finish, then start B on the first beat of the next phrase. Fade-out: fade A to silence just as B starts on the 1 of a phrase. Stop/start: stop A dead; B should open with something recognisable or dramatic. DDJT's pop fade variant drops A by about \"two-thirds\" over a few seconds, starts B, then finishes the fade.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): quantize off on B, so the timing of B's Play press is yours; the target is within about 1/8 beat (about 59 ms at 128 BPM). End-to-end and fade-out: B starts on the 1 of a phrase, with A finished or faded to silence at that moment. Stop/start: A stops and B starts at a phrase change.",
+   "scorer": "cut",
+   "reps": {},
+   "required_settings": [
+    "Quantize off on deck B (teacher setting)."
+   ],
+   "skills": [
+    "cut",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L2"
+   ]
+  },
+  {
+   "id": "L4.D8.DDJT",
+   "lesson": "L4",
+   "title": "Bass swap, DDJT variant",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+    "https://www.digitaldjtips.com/why-your-dj-mixes-sound-muddy/"
+   ],
+   "source_steps": "\"The same mix, but with the new track's bass EQ turned down as it comes in. Four bars into the eight-bar transition, swap them over: bass down on the old track, bass up on the new one.\" Alternative: \"after a couple of musical phrases, swap the bass over: down on the old track and up on the new one, on the start of a phrase.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): the swap time is the moment each low knob passes a midpoint (for example parameter1 ≈ 0.5); on boundary means both decks pass it within one beat of the chosen bar line; overlap of both lows should be close to zero; flag either low above 1.0 (centre) while both decks are audible; compare main VU variance across the swap with the 4 bars before it. Score against whichever variant you are practising.",
+   "scorer": "bass_swap",
+   "reps": {},
+   "required_settings": [],
+   "skills": [
+    "bass_swap",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L3"
+   ]
+  },
+  {
+   "id": "L4.D8.DDJP",
+   "lesson": "L4",
+   "title": "Bass swap, Digital DJ Pool variant",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/"
+   ],
+   "source_steps": "Match B's tempo and phrase to A. Turn B's low EQ down before opening its fader. Bring B in over 8 or 16 bars. At the next phrase, swap the low EQs. Fade A out. \"Don't boost both bass controls past their center position.\"",
+   "verbatim_drill": "Use two drum-forward tracks at the same BPM. Record five swaps at different phrase changes.",
+   "source_success_criterion": "\"Your channel meters should remain stable through the swap.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): the swap time is the moment each low knob passes a midpoint (for example parameter1 ≈ 0.5); on boundary means both decks pass it within one beat of the chosen bar line; overlap of both lows should be close to zero; flag either low above 1.0 (centre) while both decks are audible; compare main VU variance across the swap with the 4 bars before it. Score against whichever variant you are practising.",
+   "scorer": "bass_swap",
+   "reps": {
+    "edm": "The drill as written, with two drum-forward electronic tracks.",
+    "bollywood": "Practitioner guidance, not a drill: only with remixes or edits that have a rhythmic intro. Lunarkal: \"When an edit has a usable rhythmic intro, bring it in under the current track and control the low end.\""
+   },
+   "required_settings": [],
+   "skills": [
+    "bass_swap",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L3"
+   ]
+  },
+  {
+   "id": "SB.D4",
+   "lesson": "SB",
+   "title": "Learn to beatmatch in eight steps",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://www.digitaldjtips.com/learn-to-beatmatch/"
+   ],
+   "source_steps": "Eight steps. 1) Pick \"two electronic songs that are a similar BPM and a 4/4 time signature\" that you know. 2) Cue B on the first beat of a bar at a phrase start, where the beat runs at least 30 s without a breakdown. 3) A goes to the speakers, B to the headphones, one ear on. 4) Choose one easy sound in B that plays once or twice a bar. 5) Start A, then start B so the first beats of the bars align. 6) Listen for B's sound getting ahead or falling behind. 7) When it gets confusing, stop B, go back to the cue and retry. Slow B if it got ahead, speed it up if it fell behind; \"If you're not sure, try adjusting the pitch either way by 10% – now can you tell a difference?\" 8) \"Using your controller's pitch bend or jog wheel, give track B a tiny nudge forward or back until the sound is back in line, and then alter the pitch to get closer to the correct setting. Always remember that when adjusting you always need to make these two steps, and in that order.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. Guide arrows may be used in early reps.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "tempo_match",
+    "phase_lock"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "SB.D5.covered",
+   "lesson": "SB",
+   "title": "Covered-screen drill",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+   ],
+   "source_steps": "Source rules: \"Think of the pitch fader as the long-term correction and the jog wheel as the short-term correction.\" If you cannot tell fast from slow: \"Make the tempo difference bigger on purpose, identify the direction, then reduce the difference.\"",
+   "verbatim_drill": "The covered-screen drill: Hide BPM values and waveforms, then match two steady tracks for 30 seconds using only headphones. Check the display afterward, not during the attempt.",
+   "source_success_criterion": "Two steady tracks matched by ear for 30 seconds.",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. All live help is off: guide arrows, headphone voice and on-screen overlay.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "tempo_match",
+    "phase_lock"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "SB.D5.hold",
+   "lesson": "SB",
+   "title": "One-minute hold",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+   ],
+   "source_steps": "Source rules: \"Think of the pitch fader as the long-term correction and the jog wheel as the short-term correction.\" If you cannot tell fast from slow: \"Make the tempo difference bigger on purpose, identify the direction, then reduce the difference.\"",
+   "verbatim_drill": "The one-minute hold: Get two tracks aligned and keep them together for a full minute. If you need frequent nudges, focus on finer pitch-fader adjustments.",
+   "source_success_criterion": "Held for \"a full minute\".",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. Guide arrows removed. A dark guide arrow at the mapping's default tolerance does not mean the track will hold.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "tempo_match",
+    "phase_lock"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "SB.D5.launch",
+   "lesson": "SB",
+   "title": "Phrase-launch drill",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+   ],
+   "source_steps": "Source rules: \"Think of the pitch fader as the long-term correction and the jog wheel as the short-term correction.\" If you cannot tell fast from slow: \"Make the tempo difference bigger on purpose, identify the direction, then reduce the difference.\"",
+   "verbatim_drill": "The phrase-launch drill: Start the incoming track on the first beat of a 16- or 32-beat phrase. Practice until your launch timing feels automatic.",
+   "source_success_criterion": "Launch timing \"feels automatic\".",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. Guide arrows removed.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "phase_lock"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "SB.D5.recovery",
+   "lesson": "SB",
+   "title": "Recovery drill",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+   ],
+   "source_steps": "Source rules: \"Think of the pitch fader as the long-term correction and the jog wheel as the short-term correction.\" If you cannot tell fast from slow: \"Make the tempo difference bigger on purpose, identify the direction, then reduce the difference.\"",
+   "verbatim_drill": "The recovery drill: Intentionally knock the incoming track out of time, then correct it without stopping.",
+   "source_success_criterion": "Recovery \"before the crowd notices.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. Guide arrows removed.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "tempo_match",
+    "phase_lock"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "SB.D5.home",
+   "lesson": "SB",
+   "title": "Home exercise: which deck is faster",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+   ],
+   "source_steps": "Source rules: \"Think of the pitch fader as the long-term correction and the jog wheel as the short-term correction.\" If you cannot tell fast from slow: \"Make the tempo difference bigger on purpose, identify the direction, then reduce the difference.\"",
+   "verbatim_drill": "deliberately set Deck B a little too fast. Listen until you can confidently say which track is pulling ahead before looking at the display.",
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate) phase bands: under 10 ms tight; 10–20 ms fine-tune; 20–40 ms audible flam; 40–60 ms correct now; over 60 ms trainwreck. Held means under 20 ms for 90% of the window. Guide arrows removed.",
+   "scorer": "beatmatch",
+   "reps": {
+    "edm": "The strand starts in electronic.",
+    "bollywood": "No Bollywood beatmatching drill was found. Later reps may use punjabi or bollywood remixes only after they pass the Lesson 9 grid check; that is this plan's choice."
+   },
+   "required_settings": [
+    "Sync off and quantize off on deck B.",
+    "Widen the pitch range in Mixxx preferences."
+   ],
+   "skills": [
+    "tempo_match"
+   ],
+   "prerequisites": [
+    "L1"
+   ]
+  },
+  {
+   "id": "L5.D10",
+   "lesson": "L5",
+   "title": "Filter fade",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/"
+   ],
+   "source_steps": "Bring B in quietly on the phrase, with its bass reduced. Over 8 bars, turn A's filter slowly toward high-pass. Swap the basslines as A thins. Lower A's fader before the filter sounds harsh. Return the filter to centre before loading the next track.",
+   "verbatim_drill": "Repeat the same transition with a high-pass and a low-pass exit.",
+   "source_success_criterion": "None numeric. The source notes that high-pass \"usually preserves energy\" and low-pass \"often feels like the room is moving away.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): sweep length within ±2 bars of 8; A's fader down before the filter knob reaches its extreme; filter back at 0.5 before the next load.",
+   "scorer": "filter_fade",
+   "reps": {
+    "bollywood": "Published drill applied to Bollywood by this plan, not a published Bollywood drill. The same drill applied to punjabi → bollywood pairs with rhythmic intros."
+   },
+   "required_settings": [],
+   "skills": [
+    "filter",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L4"
+   ]
+  },
+  {
+   "id": "L6.D11.DDJP",
+   "lesson": "L6",
+   "title": "Echo out, Digital DJ Pool variant",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/",
+    "https://www.digitaldjtips.com/stop-using-echo-out/"
+   ],
+   "source_steps": "Prepare B at the start of a strong phrase. On the final word or drum hit in A, activate a 1/2- or 1-beat echo. Close A's fader while the tail continues. Start B on the next downbeat. Switch the echo off before it crowds B. DDJT's caveat: \"The moment you trigger that echo, you've lost control of it…\"",
+   "verbatim_drill": "Try the echo on a vocal, a snare, and a melodic stab.",
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): this is the default variant. B starts on the next downbeat after A closes, within 1/8 beat, and the echo is off before it crowds B. The final-word step has no Mixxx signal, so without a vocal-activity map only the bar position is scored.",
+   "scorer": "echo_out",
+   "reps": {
+    "bollywood": "The source recommends echo out for \"tempo changes and tracks without a clean outro\", which this plan treats as a primary Bollywood technique, for example romantic pop → punjabi. Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill."
+   },
+   "required_settings": [
+    "Verify which effects the FX pads trigger, or enable the echo unit from the screen."
+   ],
+   "skills": [
+    "echo"
+   ],
+   "prerequisites": [
+    "L5"
+   ]
+  },
+  {
+   "id": "L6.D11.DDJT",
+   "lesson": "L6",
+   "title": "Echo out at any BPM, DDJT variant",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/echo-out-any-bpm/",
+    "https://www.digitaldjtips.com/how-pro-djs-know-where-to-transition-plus-a-big-cheat/",
+    "https://www.digitaldjtips.com/stop-using-echo-out/"
+   ],
+   "source_steps": "Set the echo to 1 beat with high feedback. Tap the incoming track's BPM into the FX unit so the repeats match the new tempo. Trigger the echo and cut the old track. Let 4 repeats play and start the new track on the 5th; with a faster echo, wait 8 repeats and come in on the 9th. Their example goes from about 149 to 117 BPM. DDJT's caveat: \"The moment you trigger that echo, you've lost control of it…\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): B starts on repeat 5 (or 9), within 1/8 beat. Whether Mixxx's Echo can run at the incoming track's tempo is unverified, so this variant waits on a hardware test.",
+   "scorer": "echo_out",
+   "reps": {
+    "bollywood": "The source recommends echo out for \"tempo changes and tracks without a clean outro\", which this plan treats as a primary Bollywood technique, for example romantic pop → punjabi. Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill."
+   },
+   "required_settings": [
+    "Waits on a hardware test of Mixxx's Echo tempo."
+   ],
+   "skills": [
+    "echo"
+   ],
+   "prerequisites": [
+    "L5"
+   ]
+  },
+  {
+   "id": "L7.D12",
+   "lesson": "L7",
+   "title": "Loop blend",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/",
+    "https://www.dancemaniadubai.com/post/bollywood-dj-remix-setup-guide-for-beginners"
+   ],
+   "source_steps": "Find a clean 4- or 8-beat section without vocals. Set and test the loop before the live transition. Start the incoming track on the phrase. Blend or bass-swap while the loop repeats. Exit the loop on a phrase boundary, or fade that deck out.",
+   "verbatim_drill": "Turn a four-bar intro into a 16-bar mixing section.",
+   "source_success_criterion": "\"If the loop becomes obvious after the second repeat, choose a less melodic passage.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): the loop must be an exact power-of-two beat length; the exit within one beat of a phrase line; the intro extended to 16 bars ±1.",
+   "scorer": "loop_blend",
+   "reps": {
+    "bollywood": "Practitioner guidance (Dance Mania Dubai): \"many songs have non-standard intros, live-feeling percussion, tempo changes, or dramatic breakdowns. You can mark the first beat of a dhol section, jump to a hook, or loop an instrumental bar to stretch a transition.\""
+   },
+   "required_settings": [],
+   "skills": [
+    "loop",
+    "phrase_entry"
+   ],
+   "prerequisites": [
+    "L6"
+   ]
+  },
+  {
+   "id": "L8.D13",
+   "lesson": "L8",
+   "title": "Spinback and brake",
+   "evidence_label": "published exercise",
+   "source_urls": [
+    "https://digitaldjpool.com/blog/dj-transitions-for-beginners/"
+   ],
+   "source_steps": "Prepare B at a recognisable first beat. Count to the end of A's phrase. Trigger the spinback or brake on the final beat. Close A before the effect becomes noise. Drop B on the next \"one\".",
+   "verbatim_drill": "Record three versions with different effect lengths.",
+   "source_success_criterion": "\"The shortest version that communicates the move is usually the strongest.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): trigger on A's final beat, ±1/8 beat; B starts on the next one; log the three effect lengths and compare them blind.",
+   "scorer": "spinback",
+   "reps": {
+    "bollywood": "Published open-format drill applied to Bollywood by this plan, not a published Bollywood drill. The source lists it for \"high-energy open-format changes, throwbacks, and large BPM jumps\"; use it for bollywood → punjabi peak changes."
+   },
+   "required_settings": [
+    "On Mixxx below 2.6 Brake/Spinback are on the Stems buttons; on 2.6 the lesson needs a remap."
+   ],
+   "skills": [
+    "fx_spinback"
+   ],
+   "prerequisites": [
+    "L7"
+   ]
+  },
+  {
+   "id": "L9.GRID",
+   "lesson": "L9",
+   "title": "Grid check for variable-tempo tracks",
+   "evidence_label": "practitioner guidance",
+   "source_urls": [
+    "https://lunarkal.com/bollywood-dj-edits-desi-weddings/"
+   ],
+   "source_steps": "No published drill exists for this lesson. Lunarkal: \"Check the beginning and ending of older or variable-tempo tracks instead of trusting the first analyzed grid. If the markers move away from the drums, correct the grid or prepare a shorter section that you know is dependable.\" For tempo-changing edits, \"mark where the tempo begins to move, because the displayed BPM may describe only part of the file.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): a track is grid-reliable if the beat-tracker residual stays within about ±20 ms; unreliable tracks are blocked from beatmatch scoring and allowed only in cut, echo and loop lessons; a 2:1 tempo ratio is treated as compatible.",
+   "scorer": null,
+   "reps": {
+    "bollywood": "These are published drills applied to these tempo gaps by this plan: Lesson 3's D9 drill across your largest BPM gaps; Lesson 6's echo out from about 100 to about 128; Lesson 7's loop as the drum-loop bridge."
+   },
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": [
+    "L3",
+    "L6",
+    "L7"
+   ]
+  },
+  {
+   "id": "L9.HALFTIME",
+   "lesson": "L9",
+   "title": "Half-time thinking",
+   "evidence_label": "practitioner guidance",
+   "source_urls": [
+    "https://lunarkal.com/bollywood-dj-edits-desi-weddings/"
+   ],
+   "source_steps": "No published drill exists for this lesson. Lunarkal: \"Tracks at 64 and 128 BPM can share the same underlying pulse. Thinking in half-time can help connect slower and faster sections without applying a large pitch change to either song. Confirm the phrasing by ear rather than relying only on the numbers.\" Also: \"Pitching every song toward a single BPM can make the music sound strained.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Uncalibrated (calibrate): a track is grid-reliable if the beat-tracker residual stays within about ±20 ms; unreliable tracks are blocked from beatmatch scoring and allowed only in cut, echo and loop lessons; a 2:1 tempo ratio is treated as compatible.",
+   "scorer": null,
+   "reps": {
+    "bollywood": "These are published drills applied to these tempo gaps by this plan: Lesson 3's D9 drill across your largest BPM gaps; Lesson 6's echo out from about 100 to about 128; Lesson 7's loop as the drum-loop bridge."
+   },
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": [
+    "L3",
+    "L6",
+    "L7"
+   ]
+  },
+  {
+   "id": "L9.B3",
+   "lesson": "L9",
+   "title": "Radio-edit workflow",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/"
+   ],
+   "source_steps": "No published drill exists for this lesson. Prep grids, hot cues, mixloops, key and \"minisets\". Count and map sections, then mix at section boundaries into a recognisable \"big\" part. If the new track is faster or slower \"by some margin, you can't beatmix it – and so you need to use one of the many techniques that don't require beatmixing, or execute an obvious, synced, BPM shift.\"",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Not scored; uses the drills from Lessons 3, 6 and 7. Thresholds are uncalibrated.",
+   "scorer": null,
+   "reps": {
+    "bollywood": "These are published drills applied to these tempo gaps by this plan: Lesson 3's D9 drill across your largest BPM gaps; Lesson 6's echo out from about 100 to about 128; Lesson 7's loop as the drum-loop bridge."
+   },
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": [
+    "L3",
+    "L6",
+    "L7"
+   ]
+  },
+  {
+   "id": "L9.GAP",
+   "lesson": "L9",
+   "title": "BPM-gap techniques",
+   "evidence_label": "practitioner guidance",
+   "source_urls": [
+    "https://djnajade.com/how-to-mix-different-bpms/"
+   ],
+   "source_steps": "No published drill exists for this lesson. NaJade, by size of the BPM gap: 0–6 BPM: normal blend. 6–12: gradual pitch ride over 8–16 bars in a breakdown or percussion-only outro. 12–20: drum-loop bridge (loop 4 bars of kick and percussion, run it solo 4 bars while nudging tempo, then bring in B), or an acapella or stem bridge. Over 20: halftime or double-time switch, or a hard cut on beat 1.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Not scored. Calibrate by measuring the BPM gaps in your own folders; no authoritative song BPM ranges for Bollywood or bhangra were found.",
+   "scorer": null,
+   "reps": {
+    "bollywood": "These are published drills applied to these tempo gaps by this plan: Lesson 3's D9 drill across your largest BPM gaps; Lesson 6's echo out from about 100 to about 128; Lesson 7's loop as the drum-loop bridge."
+   },
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": [
+    "L3",
+    "L6",
+    "L7"
+   ]
+  },
+  {
+   "id": "L9.D15",
+   "lesson": "L9",
+   "title": "Sync Lock with half and double tempo",
+   "evidence_label": "reference",
+   "source_urls": [
+    "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx"
+   ],
+   "source_steps": "No published drill exists for this lesson. Mixxx's Sync Lock handles half and double tempo.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Not scored. Beatmatching is not observed while Sync is on (uncalibrated plan setting).",
+   "scorer": null,
+   "reps": {},
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": [
+    "L3",
+    "L6",
+    "L7"
+   ]
+  },
+  {
+   "id": "L10.HARMONIC",
+   "lesson": "L10",
+   "title": "Harmonic choices",
+   "evidence_label": "reference",
+   "source_urls": [
+    "https://mixedinkey.com/workflows/how-to-use-the-camelot-wheel/",
+    "https://www.digitaldjtips.com/2021/09/10-things-beginner-djs-do-that-pros-dont/"
+   ],
+   "source_steps": "No published drill exists: no harmonic drill was found, so there is no exercise card. Mixed In Key: \"If your current track is 8A, try mixing into 8A, 7A, 9A, or 8B. Those are the safest starting points for harmonic mixing.\" These moves \"do not guarantee every pair will blend\". Digital DJ Tips' mistake #3 is mixing vocal over vocal.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Every transition report shows the Camelot relation from the key after any pitch shift. Track suggestions favour compatible keys. No numeric thresholds; uncalibrated.",
+   "scorer": null,
+   "reps": {
+    "bollywood": "Western key labels fit raga-derived melodies only loosely, so a clash flag on a Bollywood pair is a prompt to listen, not a verdict."
+   },
+   "required_settings": [],
+   "skills": [
+    "harmonic"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "L11.D18",
+   "lesson": "L11",
+   "title": "Full run-through, record and review",
+   "evidence_label": "published practice method",
+   "source_urls": [
+    "https://www.digitaldjtips.com/how-pro-djs-know-where-to-transition-plus-a-big-cheat/",
+    "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+    "https://wearecrossfader.co.uk/"
+   ],
+   "source_steps": "Full-set run-throughs \"mistakes and all\", recorded and listened back.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None numeric. DDJT also warns: \"You simply cannot learn the right place to transition in your tracks at home.\"",
+   "teacher_design_choice": "Uncalibrated (calibrate): a 30-minute open-format run-through, bollywood → punjabi → electronic → romantic pop; the block order is this plan's choice. Each transition is scored with the matching lesson scorer; the review ends with one thing to work on next.",
+   "scorer": null,
+   "reps": {},
+   "required_settings": [],
+   "skills": [
+    "selection"
+   ],
+   "prerequisites": [
+    "L8"
+   ]
+  },
+  {
+   "id": "L11.D19",
+   "lesson": "L11",
+   "title": "Selection and energy rules",
+   "evidence_label": "reference",
+   "source_urls": [
+    "https://www.digitaldjtips.com/2021/09/10-things-beginner-djs-do-that-pros-dont/",
+    "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/",
+    "https://lunarkal.com/bollywood-dj-edits-desi-weddings/"
+   ],
+   "source_steps": "\"You ALWAYS choose the song first, then decide how to mix\". Avoid peak tracks at warm-up, overusing FX, rigid playlists, and back-to-back pre-mixed edits. Let the key moment play before leaving.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated.",
+   "teacher_design_choice": "Not scored. No thresholds (nothing to calibrate).",
+   "scorer": null,
+   "reps": {
+    "bollywood": "Practitioner guidance (Lunarkal): event-moment playlists, 1–5 energy ratings, dhol-led Baraat blocks, and must-play and do-not-play lists."
+   },
+   "required_settings": [],
+   "skills": [
+    "selection"
+   ],
+   "prerequisites": [
+    "L8"
+   ]
+  },
+  {
+   "id": "OPT.D17",
+   "lesson": "OPT",
+   "title": "Scratching basics",
+   "evidence_label": "published technique",
+   "source_urls": [
+    "https://wearecrossfader.co.uk/blog/scratching-for-beginners/",
+    "https://djclass.net/learn/scratching-for-beginners"
+   ],
+   "source_steps": "The report labels this published technique with practice advice. 1. Calibrate jog and crossfader sensitivity, and set the tightest crossfader cut-in. 2. Baby scratch: hand on the jog with the crossfader open, move forward and back to a beat or metronome, then vary to half and double speed. 3. Transformer: a baby scratch plus a quick crossfader open and close. 4. Practise slow before fast, use a metronome, and record and listen back. DJ Class teaches the baby scratch one-handed with no crossfader, so follow one source per session.",
+   "verbatim_drill": null,
+   "source_success_criterion": "None stated. The source gives no formal criteria.",
+   "teacher_design_choice": "Stroke timing against a metronome could be scored; that is a design choice with no published threshold (uncalibrated).",
+   "scorer": null,
+   "reps": {},
+   "required_settings": [],
+   "skills": [],
+   "prerequisites": []
+  }
+ ]
+}

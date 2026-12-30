@@ -1,0 +1,150 @@
+{
+ "id": "T-CORE-01",
+ "track": "core",
+ "title": "Counting beats, bars and phrases",
+ "level": 1,
+ "prerequisites": [],
+ "skills": [
+  "theory_rhythm",
+  "theory_structure"
+ ],
+ "summary": "Test fixture: placeholder text, not sourced teaching. A fixture lesson about counting beats, bars and phrases.",
+ "sections": [
+  {
+   "heading": "Beats and bars",
+   "body": "A **fixture bar** is made of four beats [s1]. A fixture phrase groups *several bars* [s1][s2].\n\n- Count one, two, three, four.\n- Start again on the next bar.\n\n### A closer look\nMany fixture phrases are 32 beats long [s2].",
+   "claims": [
+    {
+     "text": "A fixture bar is made of four beats",
+     "source": "s1",
+     "quote": "a fixture bar is made of four beats"
+    },
+    {
+     "text": "A fixture phrase groups several bars",
+     "source": "s2",
+     "quote": "a fixture phrase groups several bars"
+    },
+    {
+     "text": "Many fixture phrases are 32 beats long",
+     "source": "s2",
+     "quote": "many fixture phrases run for 32 beats"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Fixture: count the bars before you press play. [s1]",
+   "source": "s1",
+   "quote": "a fixture quote about counting bars",
+   "course_inference": false
+  },
+  {
+   "text": "Fixture: try it on two tracks you already know.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://example.org/fixture-one",
+   "title": "Fixture source one",
+   "publisher": "Example Press",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://example.org/fixture-two",
+   "title": "Fixture source two",
+   "publisher": "Example University",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Fixture: how many beats are in a fixture bar?",
+   "options": [
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A fixture bar has four beats. [s1]",
+   "source": "s1",
+   "quote": "a fixture bar is made of four beats"
+  },
+  {
+   "id": "q2",
+   "type": "truefalse",
+   "question": "Fixture: a phrase is longer than a bar.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Phrases group bars. [s2]",
+   "source": "s2",
+   "quote": "a fixture phrase groups several bars"
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "question": "Fixture: which are counted? Pick all.",
+   "options": [
+    "Beats",
+    "Colours",
+    "Bars"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Beats and bars. [s1]",
+   "source": "s1",
+   "quote": "a fixture bar is made of four beats"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "count",
+   "instructions": "Fixture: count along to one song.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": null,
+   "self_check": "Compare with a friend."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Fixture: drop on the one.",
+   "folders": [
+    "edm"
+   ],
+   "drill_id": "L3.D9",
+   "self_check": "The results card says PASS."
+  }
+ ],
+ "caveats": [
+  "Fixture: sources disagree about phrase length. [s2]"
+ ],
+ "glossary": [
+  {
+   "term": "fixture bar",
+   "definition": "A group of beats used in tests.",
+   "source": "s1"
+  }
+ ]
+}

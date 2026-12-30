@@ -1,0 +1,24 @@
+[project]
+name = "djteacher"
+version = "0.1.0"
+description = "Drill-first AI DJ teacher for Mixxx + Hercules Inpulse 200 MK3"
+requires-python = ">=3.10"
+dependencies = ["mido", "python-rtmidi", "numpy", "tomli; python_version < '3.11'",
+                "fastapi", "uvicorn[standard]"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+djteacher = "djteacher.cli:main"
+aidj = "aidj.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["djteacher*", "aidj*"]
+
+[tool.setuptools.package-data]
+aidj = ["mixxx/*", "mixxx/patches/*", "server/static/*", "planner/*.toml"]
+djteacher = ["mixxx/*", "catalog/*.json", "scoring/*.toml", "server/static/*", "server/*.md", "theory/*.md", "theory/lessons/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

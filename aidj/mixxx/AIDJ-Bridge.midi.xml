@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MixxxControllerPreset mixxxVersion="2.5.0" schemaVersion="1">
+  <info>
+    <name>AIDJ Bridge</name>
+    <author>aidj</author>
+    <description>Streams deck state to the AI DJ over a virtual MIDI port and runs its commands.</description>
+  </info>
+  <controller id="AIDJ">
+    <scriptfiles>
+      <file filename="AIDJ-Bridge.js" functionprefix="AIDJ"/>
+    </scriptfiles>
+    <controls>
+      <control><group>[Master]</group><key>AIDJ.dumpState</key><status>0xBF</status><midino>0x02</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.targetHi</key><status>0xBF</status><midino>0x10</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.targetLo</key><status>0xBF</status><midino>0x11</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.valueMsb</key><status>0xBF</status><midino>0x12</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.valueLsb</key><status>0xBF</status><midino>0x13</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.valueFine</key><status>0xBF</status><midino>0x14</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.applySet</key><status>0xBF</status><midino>0x15</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.durHi</key><status>0xBF</status><midino>0x16</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.durMid</key><status>0xBF</status><midino>0x17</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.durLo</key><status>0xBF</status><midino>0x18</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.applyRamp</key><status>0xBF</status><midino>0x19</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathBegin</key><status>0xBF</status><midino>0x20</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathByte</key><status>0xBF</status><midino>0x21</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathLenHi</key><status>0xBF</status><midino>0x22</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathLenLo</key><status>0xBF</status><midino>0x23</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathSumHi</key><status>0xBF</status><midino>0x24</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathSumLo</key><status>0xBF</status><midino>0x25</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>AIDJ.pathCommit</key><status>0xBF</status><midino>0x26</midino><options><script-binding/></options></control>
+      <!-- SysEx input: without this entry Mixxx never calls AIDJ.incomingData. -->
+      <control><group>[Master]</group><key>AIDJ.incomingData</key><status>0xF0</status><midino>0xFF</midino><options><script-binding/></options></control>
+    </controls>
+    <outputs/>
+  </controller>
+</MixxxControllerPreset>

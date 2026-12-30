@@ -1,0 +1,290 @@
+{
+ "id": "T-CORE-05",
+ "track": "core",
+ "title": "Harmonic mixing: circle of fifths, Camelot wheel and keylock",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-04"
+ ],
+ "skills": [
+  "theory_harmony"
+ ],
+ "summary": "Harmonic mixing means blending tracks whose keys get along. The Camelot wheel turns this into simple number-and-letter moves.",
+ "sections": [
+  {
+   "heading": "The circle of fifths",
+   "body": "The circle of fifths places the major key signatures around a circle in order of their number of sharps or flats [s1]. Each key signature is a fifth away from its neighbours [s1]. The DJ wheel in the next section uses the same circular idea.",
+   "claims": [
+    {
+     "text": "The circle of fifths places the major key signatures around a circle in order of their number of sharps or flats.",
+     "source": "s1",
+     "quote": "In the circle of fifths, all of the major key signatures are placed on a circle in order of number of accidentals."
+    },
+    {
+     "text": "Each key signature is a fifth away from its neighbours.",
+     "source": "s1",
+     "quote": "each key signature is a fifth away from the ones on either side of it."
+    }
+   ]
+  },
+  {
+   "heading": "The Camelot wheel",
+   "body": "On the Camelot wheel the inner ring (A) is minor and the outer ring (B) is major [s2]. If the current track is 8A, useful starting points are 8A, 7A, 9A or 8B [s2]. Keeping the number and changing the letter moves between relative minor and major [s2]. The numbers are positions on the wheel, not semitones or energy ratings [s2]. A compatible key helps track selection, but phrasing, groove and what overlaps still decide whether the blend works [s2].",
+   "claims": [
+    {
+     "text": "On the Camelot wheel the inner ring (A) is minor and the outer ring (B) is major.",
+     "source": "s2",
+     "quote": "Inner ring: A = minorOuter ring: B = major"
+    },
+    {
+     "text": "If the current track is 8A, useful starting points are 8A, 7A, 9A or 8B.",
+     "source": "s2",
+     "quote": "If the current track is 8A, start with 8A, 7A, 9A or 8B."
+    },
+    {
+     "text": "Keeping the number and changing the letter moves between relative minor and major.",
+     "source": "s2",
+     "quote": "This moves between relative minor and major keys: 8A is A minor, and 8B is C major."
+    },
+    {
+     "text": "The numbers are positions on the wheel, not semitones or energy ratings.",
+     "source": "s2",
+     "quote": "They represent positions on the wheel, not semitones or energy ratings."
+    },
+    {
+     "text": "A compatible key helps track selection, but phrasing, groove and what overlaps still decide whether the blend works.",
+     "source": "s2",
+     "quote": "Your transition still depends on phrasing, groove and what is playing during the overlap."
+    }
+   ]
+  },
+  {
+   "heading": "When speed changes pitch",
+   "body": "With key lock off, changing playback speed can change pitch [s2]. Key lock in Mixxx holds the pitch while you move the tempo, which avoids the \"chipmunk\" effect [s3]. One semitone is a frequency ratio of about 1.06 [s4].",
+   "claims": [
+    {
+     "text": "With key lock off, changing playback speed can change pitch.",
+     "source": "s2",
+     "quote": "Changing playback speed can change pitch when key lock is off."
+    },
+    {
+     "text": "Key lock in Mixxx holds the pitch while you move the tempo, which avoids the \"chipmunk\" effect.",
+     "source": "s3",
+     "quote": "Key lock locks the track’s pitch so that adjustments to its tempo via the rate slider do not affect its pitch. This is useful if you would like to speed up or slow down a track and avoid the “chipmunk” effect that speeding up vocals has."
+    },
+    {
+     "text": "One semitone is a frequency ratio of about 1.06.",
+     "source": "s4",
+     "quote": "each semitone corresponds to a frequency ratio of \\(2^{(1/12)}\\). What this means is a note a semitone above \\(100 Hz\\) has a frequency of \\(2^{(1/12)} *100 Hz\\), or roughly \\(106 Hz\\). Note: \\(2^{(1/12)}\\) can also be written as \\(\\sqrt[12]{2}\\) and is roughly equal to 1.06."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Turn key lock on before beatmatching tracks you want to mix in key. [s5]",
+   "source": "s5",
+   "quote": "The first is a key lock. When it is active changing the speed of a track won’t affect the key.",
+   "course_inference": false
+  },
+  {
+   "text": "Mixxx's MATCH button on the key display sets a track's pitch to allow a harmonic transition from the other deck. [s3]",
+   "source": "s3",
+   "quote": "Left-clicking the MATCH button sets the key to a pitch that allows harmonic transition from the other track.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: With key lock off, a tempo change of about 6% shifts pitch by about one semitone (from the 1.06 ratio), which moves the track to a very different place on the wheel. So either use key lock or re-check the key.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/major-scales/",
+   "title": "Major Scales, Scale Degrees, and Key Signatures (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://mixedinkey.com/camelot-wheel/",
+   "title": "Interactive Camelot Wheel: Compatible Keys",
+   "publisher": "Mixed In Key",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+   "title": "The Mixxx User Interface",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/Understanding_Sound_(Abbot)/02%3A_Perception_of_sound/2.04%3A_Musical_intervals_and_temperament",
+   "title": "Musical intervals and temperament (Understanding Sound)",
+   "publisher": "Physics LibreTexts",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Which is a basic compatible move from 8A?",
+   "options": [
+    "3A",
+    "9A",
+    "2B",
+    "12B"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "One number up with the same letter. [s2]",
+   "source": "s2",
+   "quote": "If the current track is 8A, start with 8A, 7A, 9A or 8B."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What does switching from 8A to 8B do?",
+   "options": [
+    "Raises the tempo",
+    "Moves between relative minor and major",
+    "Moves up a semitone",
+    "Changes the time signature"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Same number, other letter is the relative key. [s2]",
+   "source": "s2",
+   "quote": "This moves between relative minor and major keys: 8A is A minor, and 8B is C major."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "Camelot numbers are a count of semitones.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They are positions on the wheel. [s2]",
+   "source": "s2",
+   "quote": "They represent positions on the wheel, not semitones or energy ratings."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "What does key lock do?",
+   "options": [
+    "Stops you changing tempo",
+    "Keeps pitch steady while tempo changes",
+    "Detects the key",
+    "Locks the crossfader"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Tempo moves, pitch stays. [s3]",
+   "source": "s3",
+   "quote": "tempo via the rate slider do not affect its pitch."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "If two tracks have compatible keys, the transition is guaranteed to work.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Phrasing, groove and overlap still matter. [s2]",
+   "source": "s2",
+   "quote": "Your transition still depends on phrasing, groove and what is playing during the overlap."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Analyse the electronic and practice folders in Mixxx. Set the key notation so you can read Camelot-style labels (or convert with the Mixed In Key chart) and list two compatible pairs.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L10.HARMONIC",
+   "self_check": "Each pair should be the same code, one number apart with the same letter, or the same number with the other letter."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Overlap one compatible pair and one incompatible pair for 16 bars each with melodies audible, key lock on. Record both.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L10.HARMONIC",
+   "self_check": "Listen back without looking and say which was which. If you cannot tell, the melodic parts may not have overlapped."
+  },
+  {
+   "id": "p3",
+   "type": "listen",
+   "instructions": "On one vocal track, move the tempo slider up about 6% with key lock off, then on. Listen to the voice.",
+   "folders": [
+    "romantic pop"
+   ],
+   "drill_id": null,
+   "self_check": "With key lock off the voice should sound higher; with it on the pitch should stay the same."
+  }
+ ],
+ "caveats": [
+  "Camelot codes are Mixed In Key's labelling convention layered on ordinary keys.",
+  "Key detection can be wrong; Digital DJ Tips' advice is to trust your ears above everything else.",
+  "Key lock can cost sound quality at large tempo changes (see the tempo lesson).",
+  "The 6% to one-semitone rule is arithmetic done by this course from the semitone ratio."
+ ],
+ "glossary": [
+  {
+   "term": "Harmonic mixing",
+   "definition": "Mixing songs with matching melodies and harmonies.",
+   "source": "s5"
+  },
+  {
+   "term": "Camelot wheel",
+   "definition": "A wheel that labels keys with a number and A (minor) or B (major).",
+   "source": "s2"
+  },
+  {
+   "term": "Key lock",
+   "definition": "Keeps pitch fixed while tempo changes.",
+   "source": "s3"
+  },
+  {
+   "term": "Semitone",
+   "definition": "A frequency ratio of about 1.06.",
+   "source": "s4"
+  }
+ ]
+}

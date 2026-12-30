@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MixxxControllerPreset mixxxVersion="2.5.0" schemaVersion="1">
+  <info>
+    <name>DJ Teacher Telemetry</name>
+    <author>dj-teacher</author>
+    <description>Streams deck state to the DJ teacher over a virtual MIDI port and accepts CC commands.</description>
+  </info>
+  <controller id="DJTeacher">
+    <scriptfiles>
+      <file filename="DJ-Teacher-Telemetry.js" functionprefix="DJTeacher"/>
+    </scriptfiles>
+    <controls>
+      <control><group>[Master]</group><key>DJTeacher.toggleRecording</key><status>0xBF</status><midino>0x01</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>DJTeacher.dumpState</key><status>0xBF</status><midino>0x02</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>DJTeacher.setTarget</key><status>0xBF</status><midino>0x60</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>DJTeacher.setMsb</key><status>0xBF</status><midino>0x61</midino><options><script-binding/></options></control>
+      <control><group>[Master]</group><key>DJTeacher.setLsb</key><status>0xBF</status><midino>0x62</midino><options><script-binding/></options></control>
+    </controls>
+    <outputs/>
+  </controller>
+</MixxxControllerPreset>

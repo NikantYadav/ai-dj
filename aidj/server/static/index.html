@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI DJ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%234cc2ff'/%3E%3Ccircle cx='8' cy='8' r='4.5' fill='none' stroke='%23062033' stroke-width='1.6'/%3E%3Ccircle cx='8' cy='8' r='1.3' fill='%23062033'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="aidj.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Sections">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg></span>
+    <span>AI DJ<small>Mixxx · Claude plans, Mixxx mixes</small></span>
+  </div>
+  <div class="nav-group">Set</div>
+  <a href="#live" data-route="live"></a>
+  <a href="#plan" data-route="plan"></a>
+  <div class="nav-group">Data</div>
+  <a href="#library" data-route="library"></a>
+  <a href="#log" data-route="log"></a>
+  <div class="nav-group">Setup</div>
+  <a href="#settings" data-route="settings"></a>
+  <div class="nav-foot" id="conn" aria-label="Connection status"></div>
+</nav>
+<div class="page">
+  <div class="statusbar" id="statusbar" role="status"></div>
+  <main id="main" tabindex="-1">
+    <section id="screen-live" class="screen" hidden></section>
+    <section id="screen-plan" class="screen" hidden></section>
+    <section id="screen-library" class="screen" hidden></section>
+    <section id="screen-log" class="screen" hidden></section>
+    <section id="screen-settings" class="screen" hidden></section>
+  </main>
+</div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<noscript>AI DJ needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

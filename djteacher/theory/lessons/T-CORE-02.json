@@ -1,0 +1,300 @@
+{
+ "id": "T-CORE-02",
+ "track": "core",
+ "title": "Bars, phrases and hypermeter: counting 4, 8, 16, 32",
+ "level": 1,
+ "prerequisites": [
+  "T-CORE-01"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_structure"
+ ],
+ "summary": "Bars group into bigger blocks called phrases. Hearing where a block starts is what makes a mix sound planned rather than accidental.",
+ "sections": [
+  {
+   "heading": "From beats to bars",
+   "body": "In Ableton's drum patterns, four beats make one bar, or measure [s1]. Songs are made by putting bars together into larger sections, then putting those sections together [s1].",
+   "claims": [
+    {
+     "text": "In Ableton's drum patterns, four beats make one bar, or measure.",
+     "source": "s1",
+     "quote": "This grouping of four beats is called a bar or measure."
+    },
+    {
+     "text": "Songs are made by putting bars together into larger sections, then putting those sections together.",
+     "source": "s1",
+     "quote": "Songs are made by putting multiple bars of music together to form larger sections, and then putting these larger sections together."
+    }
+   ]
+  },
+  {
+   "heading": "Hypermeter: a beat made of bars",
+   "body": "Hypermeter means strong and weak accent patterns at levels bigger than the bar [s2]. In Western classical music this grouping is typically by twos, and so by fours and eights [s2]. Grouping in threes, fives or sevens is also possible [s2]. So counting in fours and eights is a very good habit, but your ears still have the last word.",
+   "claims": [
+    {
+     "text": "Hypermeter means strong and weak accent patterns at levels bigger than the bar.",
+     "source": "s2",
+     "quote": "Hypermeter refers to the use of strong/weak metrical accent patterns at levels beyond the notated meter."
+    },
+    {
+     "text": "In Western classical music this grouping is typically by twos, and so by fours and eights.",
+     "source": "s2",
+     "quote": "Western classical music typically does this grouping by twos (and so then fours, eights, etc.)"
+    },
+    {
+     "text": "Grouping in threes, fives or sevens is also possible.",
+     "source": "s2",
+     "quote": "That said, grouping by threes is also eminently possible, as are fives and sevens."
+    }
+   ]
+  },
+  {
+   "heading": "Phrases, the DJ way",
+   "body": "A DJ-oriented guide from Native Instruments describes a phrase as a short section generally eight to sixteen bars long, though it can be longer or shorter [s3]. Digital DJ Tips teaches bars of four grouped into phrases of eight, with something changing at the end of every phrase [s4]. Listen for a new instrument, a drum fill or a crash as clues that a new phrase is starting [s5].",
+   "claims": [
+    {
+     "text": "A DJ-oriented guide from Native Instruments describes a phrase as a short section generally eight to sixteen bars long, though it can be longer or shorter.",
+     "source": "s3",
+     "quote": "A phrase is a short section of music generally eight to sixteen bars in length, though phrases can be longer or shorter."
+    },
+    {
+     "text": "Digital DJ Tips teaches bars of four grouped into phrases of eight, with something changing at the end of every phrase.",
+     "source": "s4",
+     "quote": "Songs have beats, beats are grouped into bars of four, and bars are grouped into phrases of eight. At the end of every phrase, something changes"
+    },
+    {
+     "text": "Listen for a new instrument, a drum fill or a crash as clues that a new phrase is starting.",
+     "source": "s5",
+     "quote": "Normally these changes would be a new instrument, a drum fill, or crash"
+    }
+   ]
+  },
+  {
+   "heading": "Why DJs mix on phrase boundaries",
+   "body": "Phrase mixing uses the structure of both tracks so the blend makes musical sense [s3]. The rule is to line up phrases, not just beats and bars [s4].",
+   "claims": [
+    {
+     "text": "Phrase mixing uses the structure of both tracks so the blend makes musical sense.",
+     "source": "s3",
+     "quote": "The two tracks are mixed in a way that makes musical sense and allows for seamless and logical transitions from one song to the next."
+    },
+    {
+     "text": "The rule is to line up phrases, not just beats and bars.",
+     "source": "s4",
+     "quote": "The rule is to line up phrases, not just beats and bars"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Start the incoming track on a phrase change in the song that is playing. [s4]",
+   "source": "s4",
+   "quote": "Pick the right song, work out where its phrases are, and start it on a phrase change in the song that’s playing.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Say the bar number on each downbeat (\"ONE 2 3 4, TWO 2 3 4 ... EIGHT 2 3 4\") so you always know where the next boundary is.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://learningmusic.ableton.com/make-beats/bars.html",
+   "title": "Bars (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/hypermeter/",
+   "title": "Hypermeter (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.native-instruments.com/blogs/blog/phrase-mixing",
+   "title": "Phrase mixing in DJing",
+   "publisher": "Native Instruments",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+   "title": "The Only Five DJ Transitions You'll Ever Need",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://djtechtools.com/2014/11/16/how-to-dj-101-why-you-must-understand-phrasing/",
+   "title": "How to DJ 101: Why You Must Understand Phrasing",
+   "publisher": "DJ TechTools",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/",
+   "title": "The Phrase, Archetypes, and Unique Forms (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "How many beats make one bar in Ableton's drum-pattern lessons?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Eight"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "A grouping of four beats is a bar. [s1]",
+   "source": "s1",
+   "quote": "This grouping of four beats is called a bar or measure."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What is hypermeter?",
+   "options": [
+    "A very fast tempo",
+    "Accent patterns at levels bigger than the bar",
+    "A type of EQ",
+    "A time signature with a 16 on the bottom"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "It is metre above the level of the bar. [s2]",
+   "source": "s2",
+   "quote": "strong/weak metrical accent patterns at levels beyond the notated meter"
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "A phrase is always exactly eight bars long.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Phrases are generally eight to sixteen bars but can be longer or shorter. [s3]",
+   "source": "s3",
+   "quote": "A phrase is a short section of music generally eight to sixteen bars in length, though phrases can be longer or shorter."
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "question": "Which of these often signal a new phrase?",
+   "options": [
+    "A new instrument",
+    "A drum fill",
+    "A crash cymbal",
+    "The file name"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Audible changes mark phrase boundaries. [s5]",
+   "source": "s5",
+   "quote": "Normally these changes would be a new instrument, a drum fill, or crash"
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "When should you start the incoming track?",
+   "options": [
+    "Any time the BPM matches",
+    "On a phrase change in the playing song",
+    "Only when the playing song has ended",
+    "Halfway through a bar"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Line up phrases, not only beats. [s4]",
+   "source": "s4",
+   "quote": "start it on a phrase change in the song that’s playing."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "count",
+   "instructions": "Load \"Memoris david guetta\" and count bars from the first kick drum until the biggest entrance of the full beat. Set a hot cue at each point where something new arrives.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Look at the bar numbers you wrote down: note whether the changes came after 4, 8, 16 bars or something else. Jump between hot cues to confirm each one lands on a \"1\"."
+  },
+  {
+   "id": "p2",
+   "type": "analyse",
+   "instructions": "Do the same song map for \"Capital Cities - Safe And Sound\" and \"Flo Rida - Right Round\". Write one line per section with its length in bars.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Where a section is not 4, 8, 16 or 32 bars, recount once from the previous boundary before deciding it is really irregular."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Make short transitions between two tracks, always pressing play on the first beat of a phrase in the playing track.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "SB.D5.launch",
+   "self_check": "Listen back to a recording: the changes in both tracks should happen together."
+  }
+ ],
+ "caveats": [
+  "\"Phrase\" means different things: in music theory it is a relatively complete musical thought heading to a goal, while DJs use it for a block of bars.",
+  "Sources differ on length: eight bars (Digital DJ Tips), eight to sixteen (Native Instruments), and \"16 and 32 counts\" (DJ TechTools, where counts may mean beats). Count the track in front of you.",
+  "Real songs can add or drop bars, so verify every boundary by ear."
+ ],
+ "glossary": [
+  {
+   "term": "Bar",
+   "definition": "A grouping of four beats in these lessons.",
+   "source": "s1"
+  },
+  {
+   "term": "Hypermeter",
+   "definition": "Accent patterns at levels beyond the bar.",
+   "source": "s2"
+  },
+  {
+   "term": "Phrase (DJ)",
+   "definition": "A short section, generally eight to sixteen bars.",
+   "source": "s3"
+  },
+  {
+   "term": "Phrase (theory)",
+   "definition": "A relatively complete thought that moves toward a goal.",
+   "source": "s6"
+  }
+ ]
+}

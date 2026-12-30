@@ -1,0 +1,67 @@
+/* ---------- featured "next step" card (drills + theory) */
+.feature-card { background: linear-gradient(135deg, #17142a 0%, var(--panel) 60%); border: 1px solid var(--accent-line); border-radius: var(--radius); padding: 18px 22px; box-shadow: var(--shadow); margin-bottom: 24px; min-width: 0; }
+.feature-card .eyebrow { margin: 0; }
+.plan-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.plan-refresh { margin-left: auto; }
+.plan-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.plan-body { flex: 1 1 340px; min-width: 0; }
+.plan-main { font-size: 1.45rem; line-height: 1.25; letter-spacing: -.015em; margin: 0 0 6px; }
+.plan-meta { row-gap: 4px; margin-bottom: 10px; }
+.plan-why { margin: 0; color: var(--text-2); max-width: 72ch; }
+.plan-why b { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; margin-right: 6px; }
+.plan-act { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: none; }
+.plan-ears { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line-2); font-size: .9rem; color: var(--muted); }
+.plan-wait { display: flex; align-items: center; gap: 12px; min-height: 76px; color: var(--text-2); flex-wrap: wrap; }
+
+/* ---------- drills path */
+#screen-learn { max-width: 1040px; }
+.drill-id { font: .72rem var(--mono); color: var(--faint); }
+#screen-learn .lessons { list-style: none; padding: 0; margin: 0; }
+#screen-learn .lesson { position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding-bottom: 10px; }
+#screen-learn .lesson::before { content: ""; position: absolute; left: 16px; top: 44px; bottom: -10px; width: 2px; background: var(--line); }
+#screen-learn .lesson:last-child::before { display: none; }
+#screen-learn .lesson.mastered::before { background: var(--ok-line); }
+#screen-learn .node { position: relative; width: 34px; height: 34px; margin-top: 10px; border-radius: 50%; display: grid; place-items: center; font-size: .85rem; font-weight: 800; background: var(--panel-2); border: 2px solid var(--line-2); color: var(--text-2); }
+#screen-learn .glyph { width: 16px; height: 16px; flex: none; }
+#screen-learn .locked > .node { background: var(--bg); border-style: dashed; color: var(--faint); }
+#screen-learn .mastered > .node { background: var(--ok-soft); border-color: var(--ok-line); color: var(--ok); }
+#screen-learn .current > .node { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 5px var(--accent-soft); }
+#screen-learn .lesson-body { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px 12px; background: var(--panel); }
+#screen-learn .locked .lesson-body, #screen-learn .read .lesson-body { background: transparent; }
+#screen-learn .current .lesson-body { background: var(--panel); border-color: var(--accent-line); padding: 16px 18px 18px; box-shadow: var(--shadow); }
+#screen-learn .mastered .lesson-body { border-color: var(--ok-line); }
+#screen-learn .lesson-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 8px; }
+#screen-learn .lesson-name { min-width: 0; flex: 1 1 260px; }
+#screen-learn .lesson-kind { display: flex; align-items: center; gap: 8px; color: var(--faint); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; }
+#screen-learn .here { color: var(--accent-ink); background: var(--accent); border-radius: 5px; padding: 0 7px; letter-spacing: .05em; }
+#screen-learn .lesson h2 { margin: 0; font-size: .98rem; }
+#screen-learn .lesson.current h2 { font-size: 1.35rem; line-height: 1.25; letter-spacing: -.015em; margin-top: 4px; }
+#screen-learn .lesson.locked h2, #screen-learn .lesson.read h2 { color: var(--muted); font-weight: 650; }
+#screen-learn .lesson-state { display: flex; align-items: center; gap: 12px; flex: none; }
+#screen-learn .status { display: inline-flex; align-items: center; gap: 5px; color: var(--faint); font-size: .78rem; font-weight: 650; }
+#screen-learn .status .glyph { width: 13px; height: 13px; }
+#screen-learn .mastery { display: flex; align-items: center; gap: 10px; }
+#screen-learn .mastery .bar { width: 150px; }
+#screen-learn .mastery span { width: 2.8em; text-align: right; font-size: .85rem; font-weight: 700; }
+#screen-learn .current .mastery .bar { width: 200px; }
+
+/* drills: compact pills by default, roomy tiles for the current lesson */
+#screen-learn .drills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+#screen-learn .drills li { display: flex; min-width: 0; }
+#screen-learn .drill { font: inherit; color: var(--text-2); text-align: left; background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius-xs); padding: 5px 10px; cursor: pointer; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; max-width: 100%; transition: border-color .12s, background .12s; }
+#screen-learn .drill:hover { border-color: var(--accent-line); background: var(--panel-3); color: var(--text); }
+#screen-learn .drill-title { font-size: .88rem; font-weight: 600; }
+#screen-learn .drill-meta { display: flex; align-items: center; gap: 8px; }
+#screen-learn .drill .badge { font-size: .65rem; padding: 0 7px; }
+#screen-learn .locked .drill .badge, #screen-learn .read .drill .badge { opacity: .75; }
+#screen-learn .current .drills { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-top: 4px; }
+#screen-learn .current .drill { width: 100%; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: var(--radius-sm); color: var(--text); border-color: var(--line-2); }
+#screen-learn .current .drill-title { font-size: 1.02rem; font-weight: 700; line-height: 1.3; }
+#screen-learn .current .drill-meta { width: 100%; justify-content: space-between; }
+
+@media (max-width: 760px) {
+  .plan-act { flex-direction: row; flex-wrap: wrap; }
+  #screen-learn .lesson { grid-template-columns: 28px minmax(0, 1fr); gap: 10px; }
+  #screen-learn .lesson::before { left: 13px; top: 38px; }
+  #screen-learn .node { width: 28px; height: 28px; font-size: .75rem; }
+}

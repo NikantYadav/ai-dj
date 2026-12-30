@@ -1,0 +1,299 @@
+{
+ "id": "T-BW-07",
+ "track": "bollywood",
+ "title": "Desi weddings and events: mehndi, sangeet, baraat, reception",
+ "level": 3,
+ "prerequisites": [
+  "T-BW-03",
+  "T-BW-06",
+  "T-CORE-09"
+ ],
+ "skills": [
+  "theory_sets",
+  "theory_energy",
+  "theory_genre_bollywood"
+ ],
+ "summary": "A South Asian wedding is several events with different jobs for the music. This lesson uses working-DJ and agency guides, so treat it as practitioner advice that each family can overrule.",
+ "sections": [
+  {
+   "heading": "Events and their jobs",
+   "body": "Celebrations can run across several days, with each event having its own energy, tempo and mood [s1]. The mehndi is an intimate henna gathering where music should be warm without overwhelming [s1]. The sangeet mixes family performances, DJ sets and an open dance floor [s1]. The baraat is the groom's procession, led by a live dhol [s1]. The reception is typically the largest gathering and asks the DJ to read the room hour by hour [s1].",
+   "claims": [
+    {
+     "text": "Celebrations can run across several days, with each event having its own energy, tempo and mood",
+     "source": "s1",
+     "quote": "South Asian weddings typically unfold across three to five days, and each event carries distinct musical energy, tempo, and mood."
+    },
+    {
+     "text": "The mehndi is an intimate henna gathering where music should be warm without overwhelming",
+     "source": "s1",
+     "quote": "The mehndi is an intimate, women-forward gathering where the bride gets her hands and feet adorned with henna. The music should feel warm, melodic, and celebratory without being overwhelming."
+    },
+    {
+     "text": "The sangeet mixes family performances, DJ sets and an open dance floor",
+     "source": "s1",
+     "quote": "family performances, DJ sets, and the dance floor opening up to everyone."
+    },
+    {
+     "text": "The baraat is the groom's procession, led by a live dhol",
+     "source": "s1",
+     "quote": "This is the groom's procession to the wedding venue, and it is pure, unfiltered energy. The baraat demands a live dhol player leading the charge"
+    },
+    {
+     "text": "The reception is typically the largest gathering and asks the DJ to read the room hour by hour",
+     "source": "s1",
+     "quote": "The reception is typically the largest gathering, often blending both families, and requires a DJ who can read the room hour by hour"
+    }
+   ]
+  },
+  {
+   "heading": "Energy and lists",
+   "body": "Lunarkal advises mapping music by event moment and intended energy, not one long playlist [s2]. It suggests a one-to-five energy rating [s2]. Must play, play if requested and do not play lists come from the client [s2]. Customs and schedules vary, so plan with the couple or planner [s2].",
+   "claims": [
+    {
+     "text": "Lunarkal advises mapping music by event moment and intended energy, not one long playlist",
+     "source": "s2",
+     "quote": "The most reliable approach is to map music by event moment and intended energy rather than build one long chronological playlist."
+    },
+    {
+     "text": "It suggests a one-to-five energy rating",
+     "source": "s2",
+     "quote": "A simple one-to-five rating is enough"
+    },
+    {
+     "text": "Must play, play if requested and do not play lists come from the client",
+     "source": "s2",
+     "quote": "Those lists come from the client, not from assumptions about what every Desi crowd likes."
+    },
+    {
+     "text": "Customs and schedules vary, so plan with the couple or planner",
+     "source": "s2",
+     "quote": "Customs and schedules vary, so treat this table as a planning framework and adjust it with the couple or planner."
+    }
+   ]
+  },
+  {
+   "heading": "Cues, requests and different communities",
+   "body": "A sangeet performance, grand entrance, dedication or request may need an exact start point [s2]. Guests ask in everyday language, such as 'a Punjabi classic' or 'something for the parents', so tag tracks to match [s2]. Garba and raas have their own rhythms and are not interchangeable with bhangra [s1]. South Indian film music is distinct from Bollywood and bhangra [s1].",
+   "claims": [
+    {
+     "text": "A sangeet performance, grand entrance, dedication or request may need an exact start point",
+     "source": "s2",
+     "quote": "A Sangeet performance, grand entrance, family dedication, or requested song may need an exact start point."
+    },
+    {
+     "text": "Guests ask in everyday language, such as 'a Punjabi classic' or 'something for the parents', so tag tracks to match",
+     "source": "s2",
+     "quote": "A guest may ask for “the one from the performance,” “a Punjabi classic,” or “something for the parents.” A useful crate needs tags that match those requests."
+    },
+    {
+     "text": "Garba and raas have their own rhythms and are not interchangeable with bhangra",
+     "source": "s1",
+     "quote": "the three-step garba pattern is not interchangeable with bhangra"
+    },
+    {
+     "text": "South Indian film music is distinct from Bollywood and bhangra",
+     "source": "s1",
+     "quote": "operates in a completely different sonic universe than Bollywood or bhangra. The rhythms, scales, and cultural references are distinct."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Build one playlist per event moment and rate each track 1-5 for energy.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "A guide names 'Kala Chashma' among crowd-moving dance anthems [s1].",
+   "source": "s1",
+   "quote": "Timeless crowd-movers include dance floor anthems like \"Dilbar Dilbar,\" \"Kala Chashma,\"",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: That makes 'Kala Chashma' a candidate for your high-energy block.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Ask the family before assuming any song is suitable for a ritual moment, and check lyrics and versions for family audiences.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Prepare a safe exit and follow-up track for every fixed cue, so a performance ending early or late does not leave silence.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://weddingdjfinder.com/blog/south-asian-wedding-dj-guide",
+   "title": "South Asian wedding DJ guide",
+   "publisher": "Wedding DJ Finder",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://lunarkal.com/bollywood-dj-edits-desi-weddings/",
+   "title": "Bollywood DJ Edits: A Practical Desi Wedding Set Plan",
+   "publisher": "Lunarkal",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Who should the do-not-play list come from?",
+   "options": [
+    "Streaming charts",
+    "The venue",
+    "The client",
+    "The DJ's favourites"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Lists come from the client [s2].",
+   "source": "s2",
+   "quote": "Those lists come from the client"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "What is the baraat?",
+   "options": [
+    "The groom's procession",
+    "A dinner course",
+    "A drum",
+    "The bride's henna night"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It is the procession, led by dhol [s1].",
+   "source": "s1",
+   "quote": "This is the groom's procession to the wedding venue"
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "Which music fits the mehndi as described?",
+   "options": [
+    "Only techno",
+    "The loudest peak-time set",
+    "Warm, melodic and not overwhelming",
+    "Silence only"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "It is a conversation and connection time [s1].",
+   "source": "s1",
+   "quote": "The music should feel warm, melodic, and celebratory without being overwhelming."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "The three-step garba pattern is not interchangeable with bhangra.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "The garba pattern is not interchangeable with bhangra [s1].",
+   "source": "s1",
+   "quote": "the three-step garba pattern is not interchangeable with bhangra"
+  },
+  {
+   "id": "q5",
+   "type": "mcq",
+   "question": "What do rehearsed performances need from the DJ?",
+   "options": [
+    "Long blends into them",
+    "No preparation",
+    "Exact start points",
+    "Random shuffle"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "These fixed moments need exact starts, so set hot cues [s2].",
+   "source": "s2",
+   "quote": "A Sangeet performance, grand entrance, family dedication, or requested song may need an exact start point."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Sort your library into mehndi/family, sangeet open floor, baraat, dinner and peak playlists, with a 1-5 energy rating per track. The romantic pop folder is a candidate for dinner.",
+   "folders": [
+    "bollywood",
+    "punjabi",
+    "romantic pop"
+   ],
+   "drill_id": "L11.D19",
+   "self_check": "Each rating survives a second listen, and you have noted which playlists still have too few tracks."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Simulate a sangeet cue: set hot cue 1 at the exact start of 'Aahun Aahun', load it paused, and launch it on a spoken count of three. Repeat ten times.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "SB.D5.launch",
+   "self_check": "All ten launches start on the first sound with no clipped or late beginning."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Record a 15-minute mini set in three energy steps ending on 'Kala Chashma'.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L11.D18",
+   "self_check": "On playback the energy rises in steps and there are no unplanned silences."
+  }
+ ],
+ "caveats": [
+  "All wedding sources here are commercial practitioner or agency pages, not research.",
+  "Customs differ by region, religion and family: Punjabi, Gujarati and South Indian weddings are not the same, and many Desi weddings skip or rename events.",
+  "A live dhol player leads their own tempo; playing along with one is a skill these sources mention but do not teach step by step."
+ ],
+ "glossary": [
+  {
+   "term": "mehndi",
+   "definition": "Henna gathering",
+   "source": "s1"
+  },
+  {
+   "term": "sangeet",
+   "definition": "Music-and-dance evening; literally glossed as music together",
+   "source": "s1"
+  },
+  {
+   "term": "baraat",
+   "definition": "Groom's procession",
+   "source": "s1"
+  },
+  {
+   "term": "garba / raas",
+   "definition": "Gujarati dance forms",
+   "source": "s1"
+  }
+ ]
+}

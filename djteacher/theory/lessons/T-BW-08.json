@@ -1,0 +1,323 @@
+{
+ "id": "T-BW-08",
+ "track": "bollywood",
+ "title": "Mixing Bollywood with EDM: half-time, gaps, cuts and grids",
+ "level": 3,
+ "prerequisites": [
+  "T-BW-02",
+  "T-BW-04",
+  "T-CORE-08"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_genre_bollywood",
+  "theory_genre_edm",
+  "theory_sets"
+ ],
+ "summary": "You connect Bollywood and EDM by choosing a method to fit the gap: beatmatch when it is small, use half-time, loops, echo or a clean cut when it is not. First make sure the grid is true.",
+ "sections": [
+  {
+   "heading": "Check the grid first",
+   "body": "Automatic analysis can give a usable BPM while the beat markers drift from the drums, for example with variable-tempo recordings or unusual intros [s1]. Mixxx can re-analyse a track with a variable BPM beat grid [s2]. A research paper says deep-learning beat trackers perform less reliably on under-represented musical traditions [s3]. Its tests used Carnatic (South Indian classical) music, not Bollywood [s3].",
+   "claims": [
+    {
+     "text": "Automatic analysis can give a usable BPM while the beat markers drift from the drums, for example with variable-tempo recordings or unusual intros",
+     "source": "s1",
+     "quote": "Automatic analysis can place a usable BPM value while the beat markers gradually move away from the drums. This can happen with variable-tempo recordings, unusual intros, and tempo-changing edits."
+    },
+    {
+     "text": "Mixxx can re-analyse a track with a variable BPM beat grid",
+     "source": "s2",
+     "quote": "You can create a variable BPM beat grids for single tracks by using the Analyze library context menu and Reanalyze (variable BPM) command."
+    },
+    {
+     "text": "A research paper says deep-learning beat trackers perform less reliably on under-represented musical traditions",
+     "source": "s3",
+     "quote": "These systems, however, perform less reliably on underrepresented musical traditions."
+    },
+    {
+     "text": "Its tests used Carnatic (South Indian classical) music, not Bollywood",
+     "source": "s3",
+     "quote": "In this study, we evaluate two models for meter tracking in Carnatic music"
+    }
+   ]
+  },
+  {
+   "heading": "Half-time and double-time",
+   "body": "Tracks at 64 and 128 BPM can share the same underlying pulse [s1]. Confirm the phrasing by ear, not only by the numbers [s1]. Mixxx Sync Lock notices when one track has double the BPM of another and matches them [s2]. Forcing every song to one BPM can make it sound strained [s1].",
+   "claims": [
+    {
+     "text": "Tracks at 64 and 128 BPM can share the same underlying pulse",
+     "source": "s1",
+     "quote": "Tracks at 64 and 128 BPM can share the same underlying pulse."
+    },
+    {
+     "text": "Confirm the phrasing by ear, not only by the numbers",
+     "source": "s1",
+     "quote": "Confirm the phrasing by ear rather than relying only on the numbers."
+    },
+    {
+     "text": "Mixxx Sync Lock notices when one track has double the BPM of another and matches them",
+     "source": "s2",
+     "quote": "Sync Lock will also notice if one of your tracks is double the BPM of another track and match them correctly."
+    },
+    {
+     "text": "Forcing every song to one BPM can make it sound strained",
+     "source": "s1",
+     "quote": "Pitching every song toward a single BPM can make the music sound strained."
+    }
+   ]
+  },
+  {
+   "heading": "When the gap is too wide or the vocals too busy",
+   "body": "An intro edit, loop, echo-out or direct cut can give a cleaner handoff between vocal-led openings [s1]. For a cut, set a hot cue on the incoming track's first strong downbeat and switch at the end of a phrase [s1]. One DJ's rule of thumb is to use half-time maths or a clean phrase cut beyond a 20 BPM gap [s4]. A transition edit can change tempo inside the track; mark where it starts to move [s1].",
+   "claims": [
+    {
+     "text": "An intro edit, loop, echo-out or direct cut can give a cleaner handoff between vocal-led openings",
+     "source": "s1",
+     "quote": "Vocal-led openings leave little room to blend. If both tracks begin with prominent vocals, melodies, or dialogue, a long overlap can become crowded. A suitable intro edit, loop, echo-out, or direct cut can create a cleaner handoff."
+    },
+    {
+     "text": "For a cut, set a hot cue on the incoming track's first strong downbeat and switch at the end of a phrase",
+     "source": "s1",
+     "quote": "Set a hot cue on the first strong downbeat of the incoming track, then make the switch at the end of a phrase in the outgoing song."
+    },
+    {
+     "text": "One DJ's rule of thumb is to use half-time maths or a clean phrase cut beyond a 20 BPM gap",
+     "source": "s4",
+     "quote": "use halftime math or a clean phrase hard cut beyond 20 BPM."
+    },
+    {
+     "text": "A transition edit can change tempo inside the track; mark where it starts to move",
+     "source": "s1",
+     "quote": "A transition edit can move from the BPM of the outgoing section toward the next block. Preview the full change before the event and mark where the tempo begins to move, because the displayed BPM may describe only part of the file."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Decide per pair: small gap and stable grid, beatmatch; near 2:1, try half-time; otherwise loop, echo out or cut on the one.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: A drum or dhol loop from the outgoing song is a natural bridge into an EDM intro; bring the EDM bass in only after you take the other bass out.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: A spinback or brake is a deliberate break in the flow. Use it rarely, for a big jump into a Punjabi or EDM peak.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: Keherwa-type 4 + 4 sections are the easiest to line up with EDM bars; six- or seven-beat cycles are better left with a cut.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://lunarkal.com/bollywood-dj-edits-desi-weddings/",
+   "title": "Bollywood DJ Edits: A Practical Desi Wedding Set Plan",
+   "publisher": "Lunarkal",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx (user manual 2.5)",
+   "publisher": "Mixxx",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://arxiv.org/html/2509.11241",
+   "title": "Revisiting Meter Tracking in Carnatic Music using Deep Learning Approaches",
+   "publisher": "arXiv",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://djnajade.com/how-to-mix-different-bpms/",
+   "title": "How to Mix Different BPMs (Without Emptying the Floor)",
+   "publisher": "DJ NaJade",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://www.digitaldjtips.com/2022/11/how-to-dj-with-radio-edits/",
+   "title": "Complete Guide To DJing With Radio Edits",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Why check a grid before beatmatching an older or variable-tempo song?",
+   "options": [
+    "Mixxx cannot play it",
+    "Markers can drift away from the drums",
+    "Cues are not allowed",
+    "It changes the file format"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "A usable BPM number can still hide drift [s1].",
+   "source": "s1",
+   "quote": "beat markers gradually move away from the drums."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "An incoming track is 128 BPM and the outgoing one 64 BPM. What is true?",
+   "options": [
+    "One must be pitched by 100 percent",
+    "They can never be mixed",
+    "They can share an underlying pulse",
+    "Only echo works"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Half-time thinking connects them [s1].",
+   "source": "s1",
+   "quote": "Tracks at 64 and 128 BPM can share the same underlying pulse."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "Mixxx Sync Lock can handle a track at double the BPM of another.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "It notices double BPM and matches [s2].",
+   "source": "s2",
+   "quote": "Sync Lock will also notice if one of your tracks is double the BPM of another track and match them correctly."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "Where do you switch in a cut between two vocal-heavy songs?",
+   "options": [
+    "Anywhere",
+    "In the middle of a word",
+    "At the end of a phrase in the outgoing song",
+    "Only at the very end of the file"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Cut at a phrase end into the incoming downbeat [s1].",
+   "source": "s1",
+   "quote": "make the switch at the end of a phrase in the outgoing song."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "Beat trackers have been benchmarked on Bollywood in the study cited here, and did well.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The study was on Carnatic music, and found models less reliable on under-represented traditions [s3].",
+   "source": "s3",
+   "quote": "In this study, we evaluate two models for meter tracking in Carnatic music"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "mixxx_drill",
+   "instructions": "Grid-check 'Kala Chashma' and one track from your electronic folder. Then try half-time or a direct tempo match, whichever the numbers allow, and listen for 16 bars.",
+   "folders": [
+    "bollywood",
+    "electronic"
+   ],
+   "drill_id": "L9.HALFTIME",
+   "self_check": "The kicks or downbeats stay together without you nudging, and vocals do not sound unnatural."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Echo out of 'Kangna Tera Ni' at a phrase end and start an electronic track on its first downbeat.",
+   "folders": [
+    "bollywood",
+    "electronic"
+   ],
+   "drill_id": "L6.D11.DDJP",
+   "self_check": "The last vocal line is complete, the echo tail fades under the new track, and the new downbeat is clear."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Loop a drum-only or instrumental bar of 'Dil Luteya', bring an electronic intro over it, swap the bass, then release the loop.",
+   "folders": [
+    "punjabi",
+    "electronic"
+   ],
+   "drill_id": "L7.D12",
+   "self_check": "Only one bassline is audible at any time and the pattern never stumbles at the loop point."
+  },
+  {
+   "id": "p4",
+   "type": "mixxx_drill",
+   "instructions": "Cut on the one from 'Abhi Toh Party Shuru Hui Hai' into 'Oh Ho Ho Ho (remix)', then dropmix the other way.",
+   "folders": [
+    "bollywood",
+    "punjabi"
+   ],
+   "drill_id": "L3.B1",
+   "self_check": "Record both; the incoming downbeat lands where the outgoing phrase would have restarted."
+  }
+ ],
+ "caveats": [
+  "No graded Bollywood or Punjabi mixing curriculum was found; these are practitioner techniques and catalogue drills applied to this music.",
+  "BPM-gap thresholds differ between DJs and are not measured limits.",
+  "No beat or downbeat benchmark on Bollywood or Punjabi music was found. The Carnatic study is indirect evidence.",
+  "BPMs of your tracks were not measured by this lesson; read them in Mixxx and verify by tapping."
+ ],
+ "glossary": [
+  {
+   "term": "half-time / double-time",
+   "definition": "Feeling a pulse at half or twice the rate",
+   "source": "s1"
+  },
+  {
+   "term": "echo out",
+   "definition": "A handoff method that leaves one track with an echo (drill L6.D11)",
+   "source": "s1"
+  },
+  {
+   "term": "beatgrid",
+   "definition": "Beat and bar lines the DJ software lays over an analysed song",
+   "source": "s5"
+  },
+  {
+   "term": "Sync Lock",
+   "definition": "Mixxx function that keeps decks at matching tempo",
+   "source": "s2"
+  }
+ ]
+}

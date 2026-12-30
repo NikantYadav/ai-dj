@@ -1,0 +1,52 @@
+# Hand-tuned planner weights (M3 starting point; later to be fitted from logged ratings).
+
+[blend]            # component weights when both decks are audible: key and tempo matter
+tempo = 0.25
+key = 0.30
+energy = 0.20
+vocal = 0.15
+cluster = 0.10
+
+[jump]             # cut / echo_out / filter_out: key and tempo barely matter (no setlist-style veto)
+tempo = 0.05
+key = 0.03
+energy = 0.47
+vocal = 0.05
+cluster = 0.40
+
+[technique_prior]  # multiplies the weighted score
+bass_swap_blend = 1.00
+short_blend = 0.95
+cut = 0.90
+filter_out = 0.82
+echo_out = 0.80
+
+[thresholds]
+stretch_max_pct = 8.0          # above this: echo_out / cut only, no sync
+stretch_ride_pct = 5.0         # 5-8 %: cut only (no tempo ride yet)
+stretch_vocal_pct = 4.0        # same limit when the incoming track has vocals
+vocal_track_fraction = 0.10    # share of vocal bars that makes a "vocal track"
+halftime_tol_pct = 8.0         # how close to 2:1 counts as a halftime pair
+key_min_confidence = 0.40      # below this the key is treated as unknown
+vocal_active = 0.35            # bar_vocal above this = vocals present
+vocal_collision_s = 2.0        # Mosaikbox 2 s rule
+low_energy = 0.30              # energy-hole threshold (cut-type transitions)
+low_energy_blend = 0.15        # beat-only outro over intro is naturally quiet
+intro_stuck_bars = 16          # cut-type: max bars from b_in to B's first vocal / chorus
+intro_stuck_blend_bars = 32    # blends: measured from the anchor, not from B's start
+beat_only_min_bars = 4         # shortest intro that counts as "beat-only intro"
+energy_high = 0.60             # bar energy that counts as the hook when there are no labels
+repair_rounds = 4
+
+[set]
+energy_weight = 1.0            # cost per 3 levels of distance from the target curve
+artist_spacing = 3             # same artist may not return within this many slots
+artist_penalty = 2.0
+repeat_penalty = 20.0
+min_repeat_gap = 8             # only with allow_repeats (capped at half the library)
+min_play_s = 60.0              # a track plays at least this long before the next exit
+default_play_fraction = 0.80
+anneal_iterations = 2500
+anneal_t_start = 0.5
+anneal_t_end = 0.01
+seed = 7

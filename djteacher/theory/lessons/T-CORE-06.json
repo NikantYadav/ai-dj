@@ -1,0 +1,293 @@
+{
+ "id": "T-CORE-06",
+ "track": "core",
+ "title": "The frequency spectrum and the 3-band EQ",
+ "level": 2,
+ "prerequisites": [
+  "T-CORE-02"
+ ],
+ "skills": [
+  "theory_sound"
+ ],
+ "summary": "Every sound lives somewhere between low and high. Knowing where the kick, bass, vocals and hats sit tells you which EQ knob to turn, and why two basslines sound muddy.",
+ "sections": [
+  {
+   "heading": "The audible range",
+   "body": "The audible frequency spectrum runs from about 20 Hz to 20 kHz [s1]. The very bottom, 20-50 Hz, is more felt than heard [s1]. Kick drums often have their fundamental (main) frequency in the bass region around 50-125 Hz [s1]. A vocal's intelligibility and presence can be brought out around 1.5-4 kHz, where our ears are most sensitive [s1].",
+   "claims": [
+    {
+     "text": "The audible frequency spectrum runs from about 20 Hz to 20 kHz.",
+     "source": "s1",
+     "quote": "There are many ways to categorize the sounds which make up our audible frequency spectrum (20Hz-20kHz)."
+    },
+    {
+     "text": "The very bottom, 20-50 Hz, is more felt than heard.",
+     "source": "s1",
+     "quote": "20-50 Hz This area is more felt than heard."
+    },
+    {
+     "text": "Kick drums often have their fundamental (main) frequency in the bass region around 50-125 Hz.",
+     "source": "s1",
+     "quote": "50-125 Hz\nGenerally, the first fundamentals of the bass region are generated in this area, e.g an open A string on a bass guitar has a fundamental frequency of 55 Hz. Kick drums often also have their fundamental frequency in this range."
+    },
+    {
+     "text": "A vocal's intelligibility and presence can be brought out around 1.5-4 kHz, where our ears are most sensitive.",
+     "source": "s1",
+     "quote": "1.5 kHz - 4 kHz This is an exceptionally present range as our ears are most sensitive to these frequencies, in part due to the resonance of our auditory canal. This frequency range can be particularly useful to bring out presence and intelligibility in a vocal or snare drum."
+    }
+   ]
+  },
+  {
+   "heading": "The three DJ bands",
+   "body": "DJ mixers split the spectrum into three bands: low, mid and high [s2]. Broadly, low affects basslines and kicks; high affects hi-hats, claps and cymbals; mid holds most acoustic instruments, keys, lead synths and vocals [s2]. One guide, citing Yamaha, puts lows around 20-250 Hz, mids around 250 Hz-4 kHz and highs above 4 kHz, but hardware EQ points vary [s3]. The knobs boost or cut overlapping bands; they do not isolate instruments perfectly [s3].",
+   "claims": [
+    {
+     "text": "DJ mixers split the spectrum into three bands: low, mid and high.",
+     "source": "s2",
+     "quote": "DJ mixers split the sound spectrum up into three bands, low, mid and high"
+    },
+    {
+     "text": "Broadly, low affects basslines and kicks; high affects hi-hats, claps and cymbals; mid holds most acoustic instruments, keys, lead synths and vocals.",
+     "source": "s2",
+     "quote": "the low EQ can cut or boost basslines and kick drums, the high EQ can do the same to hi-hats, claps, and cymbals, while the midrange EQ cuts or boosts the range where most of the frequency information for acoustic instruments like guitars, keys, lead synths, brass and vocals will be."
+    },
+    {
+     "text": "One guide, citing Yamaha, puts lows around 20-250 Hz, mids around 250 Hz-4 kHz and highs above 4 kHz, but hardware EQ points vary.",
+     "source": "s3",
+     "quote": "Yamaha groups lows around 20-250 Hz, mids around 250 Hz-4 kHz, and highs above 4 kHz, but hardware EQ points vary."
+    },
+    {
+     "text": "The knobs boost or cut overlapping bands; they do not isolate instruments perfectly.",
+     "source": "s3",
+     "quote": "The three knobs control tone by cutting or boosting overlapping frequency bands, not by isolating three instruments perfectly."
+    }
+   ]
+  },
+  {
+   "heading": "Masking and the bass clash",
+   "body": "Frequency masking happens when two similar sounds play at once and one hides the other [s4]. Kick and bass compete for the low end, so they often mask each other [s4]. Two basslines at once will likely sound muddy and muffled on a big system, even when the tracks share a key [s2]. During most transitions, let one track own the bass [s3].",
+   "claims": [
+    {
+     "text": "Frequency masking happens when two similar sounds play at once and one hides the other.",
+     "source": "s4",
+     "quote": "Frequency masking is an auditory phenomenon that occurs when two similar sounds play at the same time, or in the same general location."
+    },
+    {
+     "text": "Kick and bass compete for the low end, so they often mask each other.",
+     "source": "s4",
+     "quote": "You’re likely to run into issues with kick and bass masking each other a fair amount, as they both compete for the low end of the mix."
+    },
+    {
+     "text": "Two basslines at once will likely sound muddy and muffled on a big system, even when the tracks share a key.",
+     "source": "s2",
+     "quote": "don’t play two basslines at the same time, as it will likely sound muddy and muffled over a club/festival sound system, even if the two tracks are in the same key."
+    },
+    {
+     "text": "During most transitions, let one track own the bass.",
+     "source": "s3",
+     "quote": "During most transitions, one track owns the bass."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Bring the new track in with its low EQ down, then swap the lows partway through the transition. [s5]",
+   "source": "s5",
+   "quote": "Four bars into the eight-bar transition, swap them over: bass down on the old track, bass up on the new one.",
+   "course_inference": false
+  },
+  {
+   "text": "Cut more than you boost. [s2]",
+   "source": "s2",
+   "quote": "generally when DJing, unless you’re addressing a specific problem such as compensating for lack of low end on an older tune for example, you’re going to be cutting rather than boosting EQ.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Turn each EQ knob fully down for four bars on a track you know and name what disappeared; do this for every new genre you play.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://www.fabfilter.com/learn/equalization/frequency-range-characteristics/",
+   "title": "Frequency range characteristics",
+   "publisher": "FabFilter",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.musicradar.com/news/eq-and-filter-tricks-for-djs",
+   "title": "5 essential EQ & filter tricks for DJs",
+   "publisher": "MusicRadar",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://digitaldjpool.com/blog/dj-eq-mixing-for-beginners/",
+   "title": "DJ EQ Mixing for Beginners",
+   "publisher": "Digital DJ Pool",
+   "kind": "practitioner",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.izotope.com/en/learn/what-is-frequency-masking.html",
+   "title": "What Is Frequency Masking?",
+   "publisher": "iZotope",
+   "kind": "manufacturer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://www.digitaldjtips.com/the-only-five-dj-transitions-youll-ever-need/",
+   "title": "The Only Five DJ Transitions You'll Ever Need",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Which EQ knob mainly affects hi-hats and cymbals?",
+   "options": [
+    "Low",
+    "Mid",
+    "High",
+    "Gain"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The high band covers hats, claps and cymbals. [s2]",
+   "source": "s2",
+   "quote": "the high EQ can do the same to hi-hats, claps, and cymbals"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Where do kick drums often have their fundamental frequency?",
+   "options": [
+    "50-125 Hz",
+    "1.5-4 kHz",
+    "6-9 kHz",
+    "9-16 kHz"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Kicks often sit in the 50-125 Hz bass region. [s1]",
+   "source": "s1",
+   "quote": "50-125 Hz\nGenerally, the first fundamentals of the bass region are generated in this area, e.g an open A string on a bass guitar has a fundamental frequency of 55 Hz. Kick drums often also have their fundamental frequency in this range."
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "What is frequency masking?",
+   "options": [
+    "A way to hide a track in the library",
+    "Similar sounds overlapping so one obscures the other",
+    "A type of filter",
+    "A clipping warning"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "One sound masks the other. [s4]",
+   "source": "s4",
+   "quote": "One masks the other, confusing your perception of either sound."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "If two tracks are in the same key, you can safely play both basslines together.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "They will likely sound muddy even in the same key. [s2]",
+   "source": "s2",
+   "quote": "even if the two tracks are in the same key."
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "EQ knobs cleanly separate instruments.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Bands overlap. [s3]",
+   "source": "s3",
+   "quote": "The three knobs control tone by cutting or boosting overlapping frequency bands, not by isolating three instruments perfectly."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "listen",
+   "instructions": "Load \"Flo Rida - Right Round\". Use the on-screen EQ kill switches in Mixxx to kill low, then mid, then high, four bars each, and write what vanished each time.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": null,
+   "self_check": "Low should remove weight from kick and bass, mid should affect the voice most, high should affect hats. Overlap between bands is normal."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Do a bass swap between two electronic tracks: incoming low fully down, swap lows on a phrase boundary, then fade out the old one.",
+   "folders": [
+    "electronic"
+   ],
+   "drill_id": "L4.D8.DDJP",
+   "self_check": "In your recording there should never be a stretch where two basslines are both full."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Repeat using the variant where you swap partway through an eight-bar transition.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": "L4.D8.DDJT",
+   "self_check": "The swap should land on a downbeat and the level meter should not jump into the red."
+  }
+ ],
+ "caveats": [
+  "Frequency band edges differ between sources and between mixers; treat numbers as orientation.",
+  "What your controller and Mixxx EQ actually do depends on the EQ settings in Mixxx, so trust your ears.",
+  "Instruments overlap across bands: a kick has a low thump and a higher click."
+ ],
+ "glossary": [
+  {
+   "term": "Frequency (Hz)",
+   "definition": "Where a sound sits from low to high; the audible range is about 20 Hz to 20 kHz.",
+   "source": "s1"
+  },
+  {
+   "term": "EQ",
+   "definition": "Controls that boost or cut a frequency range.",
+   "source": "s2"
+  },
+  {
+   "term": "Masking",
+   "definition": "One sound obscuring a similar one.",
+   "source": "s4"
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "id": "T-CORE-08",
+ "track": "core",
+ "title": "Tempo relationships: half-time, double-time and how far to pitch",
+ "level": 3,
+ "prerequisites": [
+  "T-CORE-01",
+  "T-CORE-05"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_sets"
+ ],
+ "summary": "Not every good pair has the same BPM. Learn how half and double time connect tracks, and how much you can change speed before it shows.",
+ "sections": [
+  {
+   "heading": "Half-time and double-time",
+   "body": "When a fast or slow drum pattern does not match the pulse felt from the rest of the groove, it is called a double-time or half-time feel [s1]. A dubstep tune can have a half-time feel of 71 BPM while its sub-bass drives a 142 BPM pulse [s2]. Mixxx Sync Lock notices when one track is double the BPM of another, for example 140 against 70, and matches them [s3].",
+   "claims": [
+    {
+     "text": "When a fast or slow drum pattern does not match the pulse felt from the rest of the groove, it is called a double-time or half-time feel.",
+     "source": "s1",
+     "quote": "In such cases, we use the terms double-time and half-time to describe the misalignment of the drums with the rest of the groove"
+    },
+    {
+     "text": "A dubstep tune can have a half-time feel of 71 BPM while its sub-bass drives a 142 BPM pulse.",
+     "source": "s2",
+     "quote": "with a distinctly half time implied 71bpm tempo. The track is instead propelled by a sub-bass following a four-to-the-floor 142bpm pattern."
+    },
+    {
+     "text": "Mixxx Sync Lock notices when one track is double the BPM of another, for example 140 against 70, and matches them.",
+     "source": "s3",
+     "quote": "Sync Lock will also notice if one of your tracks is double the BPM of another track and match them correctly. So if you want to mix a 140 BPM drum & bass track with a 70 bpm dubstep track, Sync Lock will make sure they are lined up properly."
+    }
+   ]
+  },
+  {
+   "heading": "How much to change the tempo",
+   "body": "Digital DJ Tips uses a rule of thumb of 5% up or down, so 95 to 105 BPM for a 100 BPM song [s4]. Some DJs prefer 2% or 3%, and there are no hard and fast rules [s4]. Key lock stops the track sounding too deep or high, but the further you move from the original BPM the more sound quality tends to drop [s4].",
+   "claims": [
+    {
+     "text": "Digital DJ Tips uses a rule of thumb of 5% up or down, so 95 to 105 BPM for a 100 BPM song.",
+     "source": "s4",
+     "quote": "As a rule of thumb we say 5% up or down, so 95 to 105 BPM for a 100 BPM song."
+    },
+    {
+     "text": "Some DJs prefer 2% or 3%, and there are no hard and fast rules.",
+     "source": "s4",
+     "quote": "Some people prefer 2% or 3% as a rule. Truth is there are no hard and fast rules here."
+    },
+    {
+     "text": "Key lock stops the track sounding too deep or high, but the further you move from the original BPM the more sound quality tends to drop.",
+     "source": "s4",
+     "quote": "The good thing about key lock is that it’ll stop songs sounding too deep or high if you move a long way from the original BPM, which can be good to give you a bit more leeway – but that bad thing is that the further you move from the original BPM, the harder the software has to work, and generally the result is the sound quality drops."
+    }
+   ]
+  },
+  {
+   "heading": "Bridging a gap",
+   "body": "One trick is to move both tracks toward a meeting tempo, for example pushing a 120 BPM track to 125 and slowing a 130 one to 125 [s4]. A clean cut from one speed to another is also a valid option [s4].",
+   "claims": [
+    {
+     "text": "One trick is to move both tracks toward a meeting tempo, for example pushing a 120 BPM track to 125 and slowing a 130 one to 125.",
+     "source": "s4",
+     "quote": "So to go from 120 to 130, you could push a track originally at 120 to 125, then slow down the incoming one to 125"
+    },
+    {
+     "text": "A clean cut from one speed to another is also a valid option.",
+     "source": "s4",
+     "quote": "There’s nothing wrong with a clean “drop” from one speed to another if done correctly."
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Before using Sync on a half or double pair, check that the beatgrid is right and the downbeats line up by ear; detection does not always give a proper grid. [s5]",
+   "source": "s5",
+   "quote": "There may be situations where BPM and beat detection do not result in a proper beat grid.",
+   "course_inference": false
+  },
+  {
+   "text": "Application by this course: Plan the BPM path of a set: move in small steps, and use a cut or echo out when the gap is too large to stretch.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/",
+   "title": "Drumbeats (Open Music Theory)",
+   "publisher": "Open Music Theory / VIVA Pressbooks",
+   "kind": "academic",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Dubstep",
+   "title": "Dubstep",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/djing_with_mixxx",
+   "title": "DJing With Mixxx",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.digitaldjtips.com/questions-far-deviate-original-bpm-mix/",
+   "title": "How Far Should I Deviate From The Original BPM In A Mix?",
+   "publisher": "Digital DJ Tips",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection.html",
+   "title": "Beat Detection",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+   "title": "The Mixxx User Interface",
+   "publisher": "Mixxx",
+   "kind": "reference",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Using the 5% rule of thumb, what range suits a 100 BPM track?",
+   "options": [
+    "90-110",
+    "95-105",
+    "99-101",
+    "50-200"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "5% either side of 100. [s4]",
+   "source": "s4",
+   "quote": "so 95 to 105 BPM for a 100 BPM song."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Which pair can Mixxx Sync Lock treat as double-time partners?",
+   "options": [
+    "140 and 70",
+    "140 and 100",
+    "128 and 110",
+    "90 and 120"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "140 is double 70. [s3]",
+   "source": "s3",
+   "quote": "mix a 140 BPM drum & bass track with a 70 bpm dubstep track"
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "Key lock removes all quality cost from large tempo changes.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Quality tends to drop as you move further. [s4]",
+   "source": "s4",
+   "quote": "The good thing about key lock is that it’ll stop songs sounding too deep or high if you move a long way from the original BPM, which can be good to give you a bit more leeway – but that bad thing is that the further you move from the original BPM, the harder the software has to work, and generally the result is the sound quality drops."
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "question": "Which are reasonable ways to handle a large BPM gap?",
+   "options": [
+    "Meet in the middle gradually",
+    "A clean cut to the new tempo",
+    "Turn the gain into the red",
+    "Delete the beatgrid"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Both are described by Digital DJ Tips. [s4]",
+   "source": "s4",
+   "quote": "There’s nothing wrong with a clean “drop” from one speed to another if done correctly."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Analyse all your folders, sort by BPM in Mixxx and list three pairs within 5% and one pair that is near double or half.",
+   "folders": [
+    "electronic",
+    "practice",
+    "bollywood",
+    "punjabi",
+    "romantic pop"
+   ],
+   "drill_id": "L9.HALFTIME",
+   "self_check": "For each pair compute the difference as a percentage yourself; for half/double pairs double the slower BPM first."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Try your half/double pair with Sync Lock, then check by ear that the \"1\"s coincide.",
+   "folders": [
+    "bollywood",
+    "punjabi",
+    "practice"
+   ],
+   "drill_id": "L9.D15",
+   "self_check": "No double-kick flamming, and both tracks should change section together."
+  },
+  {
+   "id": "p3",
+   "type": "mixxx_drill",
+   "instructions": "Take two tracks with a large gap and try both methods: gradual meeting tempo, then a cut.",
+   "folders": [
+    "bollywood",
+    "electronic"
+   ],
+   "drill_id": "L9.GAP",
+   "self_check": "Listen back and note where (if anywhere) the stretched audio sounds odd."
+  }
+ ],
+ "caveats": [
+  "The percentage limits are practitioner rules of thumb, not measured thresholds.",
+  "The Mixxx manual labels its 140 and 70 BPM example drum & bass and dubstep, which does not match the typical ranges in the subgenre lesson; take only the doubling idea from it.",
+  "BPM detection can report half or double the felt tempo.",
+  "Artifacts depend on software and material; vocals usually deserve extra care (course advice)."
+ ],
+ "glossary": [
+  {
+   "term": "Half-time feel",
+   "definition": "A backbeat slow enough to suggest half the underlying pulse.",
+   "source": "s1"
+  },
+  {
+   "term": "Sync Lock",
+   "definition": "Mixxx's automatic tempo and beat matching.",
+   "source": "s3"
+  },
+  {
+   "term": "Key lock",
+   "definition": "Keeps pitch steady as tempo changes.",
+   "source": "s6"
+  }
+ ]
+}

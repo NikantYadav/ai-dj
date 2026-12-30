@@ -1,0 +1,307 @@
+{
+ "id": "T-EDM-02",
+ "track": "edm",
+ "title": "Subgenres and tempo ranges",
+ "level": 2,
+ "prerequisites": [
+  "T-EDM-01",
+  "T-CORE-08"
+ ],
+ "skills": [
+  "theory_genre_edm",
+  "theory_rhythm"
+ ],
+ "summary": "House, techno, trance, dubstep, drum & bass and friends each have typical tempos and drum habits. Use them as a map, not a law.",
+ "sections": [
+  {
+   "heading": "Why tempo helps you guess genre",
+   "body": "Genre is shaped by several things, including the sounds, the patterns and the tempo [s1]. Ableton lists typical ranges: house 115-130, techno/trance 120-140, dubstep 135-145 and drum and bass 160-180 BPM [s1].",
+   "claims": [
+    {
+     "text": "Genre is shaped by several things, including the sounds, the patterns and the tempo.",
+     "source": "s1",
+     "quote": "The style (or genre) of a piece of music is determined by a number of factors, including the types of sounds and patterns used, and also the tempo."
+    },
+    {
+     "text": "Ableton lists typical ranges: house 115-130, techno/trance 120-140, dubstep 135-145 and drum and bass 160-180 BPM.",
+     "source": "s1",
+     "quote": "Dub: 60-90 bpm Hip-hop: 60-100 bpm House: 115-130 bpm Techno/trance: 120-140 bpm Dubstep: 135-145 bpm Drum and bass: 160-180 bpm"
+    }
+   ]
+  },
+  {
+   "heading": "House, techno, trance",
+   "body": "House has a repetitive four-on-the-floor beat at a typical 115 to 130 BPM [s2]. Its patterns include bass drums, off-beat hi-hats, snares and claps [s2]. Techno is made for continuous DJ sets, at about 120 to 150 BPM [s3]. Trance typically sits at 120 to 150 BPM, with repeating melodic phrases and builds toward one or two peaks or drops [s4].",
+   "claims": [
+    {
+     "text": "House has a repetitive four-on-the-floor beat at a typical 115 to 130 BPM.",
+     "source": "s2",
+     "quote": "characterized by a repetitive four-on-the-floor beat and a typical tempo of 115–130 beats per minute"
+    },
+    {
+     "text": "Its patterns include bass drums, off-beat hi-hats, snares and claps.",
+     "source": "s2",
+     "quote": "repetitive 4/4 rhythms including bass drums, off-beat hi-hats, snare drums, claps, and/or snaps"
+    },
+    {
+     "text": "Techno is made for continuous DJ sets, at about 120 to 150 BPM.",
+     "source": "s3",
+     "quote": "Techno is a genre of electronic music which is generally produced for use in a continuous DJ set, with tempos being in the range from 120 to 150 beats per minute (bpm)."
+    },
+    {
+     "text": "Trance typically sits at 120 to 150 BPM, with repeating melodic phrases and builds toward one or two peaks or drops.",
+     "source": "s4",
+     "quote": "Trance music is typically characterized by a tempo between 120 and 150 beats per minute (BPM),[7] repeating melodic phrases[7] and a musical form that distinctly builds tension and elements throughout a track often culminating in 1 to 2 \"peaks\" or \"drops\"."
+    }
+   ]
+  },
+  {
+   "heading": "Dubstep and drum & bass",
+   "body": "Dubstep has syncopated rhythms and prominent basslines, nearly always at 132 to 142 BPM [s5]. Drum and bass uses fast breakbeats, usually 165 to 185 BPM, with heavy bass and sub-bass [s6].",
+   "claims": [
+    {
+     "text": "Dubstep has syncopated rhythms and prominent basslines, nearly always at 132 to 142 BPM.",
+     "source": "s5",
+     "quote": "Dubstep is generally characterised by syncopated rhythmic patterns, prominent basslines, and a dark tone. … The tempo is nearly always in the range of 132–142 beats per minute"
+    },
+    {
+     "text": "Drum and bass uses fast breakbeats, usually 165 to 185 BPM, with heavy bass and sub-bass.",
+     "source": "s6",
+     "quote": "It is characterised by fast breakbeats (typically 165–185 beats per minute[2][3]) with heavy bass and sub-bass lines"
+    }
+   ]
+  },
+  {
+   "heading": "Festival styles",
+   "body": "Big room house is generally 126 to 132 BPM, with long build-ups and an electro-style drop over a four-on-the-floor kick [s7]. For future bass, Wikipedia gives a broad 130 to 175 BPM [s8].",
+   "claims": [
+    {
+     "text": "Big room house is generally 126 to 132 BPM, with long build-ups and an electro-style drop over a four-on-the-floor kick.",
+     "source": "s7",
+     "quote": "The genre is generally set at a tempo that falls between 126 and 132 BPM. Songs typically include long buildups followed by an electro-style drop accompanied by the four on the floor kick drums typical of house music."
+    },
+    {
+     "text": "For future bass, Wikipedia gives a broad 130 to 175 BPM.",
+     "source": "s8",
+     "quote": "4 time signature with BPM set between 130BPM to 175BPM.[11]"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Sort your library by BPM first and genre second, so you can see which neighbours are within reach.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: When a track's BPM falls in several ranges, decide its genre by drums and bass, not the number.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "title": "Tempo and genre (Learning Music)",
+   "publisher": "Ableton",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/House_music",
+   "title": "House music",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s3",
+   "url": "https://en.wikipedia.org/wiki/Techno",
+   "title": "Techno",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s4",
+   "url": "https://en.wikipedia.org/wiki/Trance_music",
+   "title": "Trance music",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s5",
+   "url": "https://en.wikipedia.org/wiki/Dubstep",
+   "title": "Dubstep",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s6",
+   "url": "https://en.wikipedia.org/wiki/Drum_and_bass",
+   "title": "Drum and bass",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s7",
+   "url": "https://en.wikipedia.org/wiki/Big_room_house",
+   "title": "Big room house",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s8",
+   "url": "https://en.wikipedia.org/wiki/Future_bass",
+   "title": "Future bass",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "Which drum feature is typical of house?",
+   "options": [
+    "Off-beat hi-hats over a four-on-the-floor kick",
+    "Only a snare on beat 1",
+    "No kick at all",
+    "A 6/8 kick"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "House is four-on-the-floor with off-beat hats. [s2]",
+   "source": "s2",
+   "quote": "characterized by a repetitive four-on-the-floor beat and a typical tempo of 115–130 beats per minute … repetitive 4/4 rhythms including bass drums, off-beat hi-hats, snare drums, claps, and/or snaps"
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Which genre is usually the fastest of these?",
+   "options": [
+    "House",
+    "Techno",
+    "Drum and bass",
+    "Hip-hop"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Drum and bass sits well above the others. [s1]",
+   "source": "s1",
+   "quote": "Drum and bass: 160-180 bpm"
+  },
+  {
+   "id": "q3",
+   "type": "mcq",
+   "question": "Which genre is generally set at 126-132 BPM with long build-ups and an electro-style drop?",
+   "options": [
+    "Big room house",
+    "Dub",
+    "Hip-hop",
+    "Drum and bass"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "That describes big room. [s7]",
+   "source": "s7",
+   "quote": "a tempo that falls between 126 and 132 BPM."
+  },
+  {
+   "id": "q4",
+   "type": "truefalse",
+   "question": "Tempo alone is enough to identify a genre.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Sounds and patterns matter as well as tempo. [s1]",
+   "source": "s1",
+   "quote": "The style (or genre) of a piece of music is determined by a number of factors, including the types of sounds and patterns used, and also the tempo."
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "question": "Which are typical of dubstep?",
+   "options": [
+    "Syncopated rhythms",
+    "Prominent basslines",
+    "A tempo around 70 BPM only",
+    "No bass"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Syncopation and bass; its implied half-time sits over a faster pulse. [s5]",
+   "source": "s5",
+   "quote": "Dubstep is generally characterised by syncopated rhythmic patterns, prominent basslines, and a dark tone."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "analyse",
+   "instructions": "Analyse the practice and electronic folders in Mixxx. For each track write BPM, then list every range in this lesson that contains it.",
+   "folders": [
+    "electronic",
+    "practice"
+   ],
+   "drill_id": null,
+   "self_check": "A BPM inside several ranges is normal; then listen to the drums and pick by sound."
+  },
+  {
+   "id": "p2",
+   "type": "listen",
+   "instructions": "For \"Baddadan\" and \"Say What - Rampa\", describe the kick pattern (every beat, or broken) and whether the feel is half-time.",
+   "folders": [
+    "practice"
+   ],
+   "drill_id": null,
+   "self_check": "Tap the kick: if you tap a steady pulse on every beat it is four-on-the-floor; otherwise it is broken or half-time."
+  }
+ ],
+ "caveats": [
+  "BPM ranges differ between sources: techno is 120-140 on Ableton and 120-150 on Wikipedia; the Wikipedia drum and bass article gives both 165-185 and 160-180.",
+  "Ranges overlap, so tempo alone never identifies a genre.",
+  "Trap and other styles are left out because no sourced range was found that was reliable enough."
+ ],
+ "glossary": [
+  {
+   "term": "House",
+   "definition": "Four-on-the-floor dance genre with off-beat hats.",
+   "source": "s2"
+  },
+  {
+   "term": "Techno",
+   "definition": "Electronic genre produced for continuous DJ sets.",
+   "source": "s3"
+  },
+  {
+   "term": "Drum and bass",
+   "definition": "Fast breakbeat genre with heavy bass.",
+   "source": "s6"
+  },
+  {
+   "term": "Dubstep",
+   "definition": "Syncopated, bass-heavy genre.",
+   "source": "s5"
+  }
+ ]
+}

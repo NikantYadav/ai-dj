@@ -1,0 +1,326 @@
+{
+ "id": "T-BW-01",
+ "track": "bollywood",
+ "title": "Taal basics: matra, vibhag, sam, khali, theka and laya",
+ "level": 1,
+ "prerequisites": [
+  "T-CORE-01",
+  "T-CORE-02"
+ ],
+ "skills": [
+  "theory_rhythm",
+  "theory_genre_bollywood"
+ ],
+ "summary": "Indian music organises time in repeating cycles called taals. This lesson gives you the words for the parts of a cycle, so you can hear where it starts again. Its sources describe Hindustani (North Indian) practice.",
+ "sections": [
+  {
+   "heading": "What a taal is",
+   "body": "Taal (tala) is the term used in Indian classical music for something similar to musical meter [s1]. One complete cycle of a taal is called an avartan, and it can be repeated more than once [s2]. A matra is the unit of the taal that measures musical time [s2]. Laya is the tempo [s2]. Hindustani theory names slow, medium and fast laya vilambit, madhya and drut [s1].",
+   "claims": [
+    {
+     "text": "Taal (tala) is the term used in Indian classical music for something similar to musical meter",
+     "source": "s1",
+     "quote": "It is the term used in Indian classical music similar to musical meter"
+    },
+    {
+     "text": "One complete cycle of a taal is called an avartan, and it can be repeated more than once",
+     "source": "s2",
+     "quote": "The complete cycle of a given tala is called Avartan. It can be repeated more than once."
+    },
+    {
+     "text": "A matra is the unit of the taal that measures musical time",
+     "source": "s2",
+     "quote": "The unit of Tala which indicates the measure of musical time is called Matra."
+    },
+    {
+     "text": "Laya is the tempo",
+     "source": "s2",
+     "quote": "The tempo of the musical time is referred to as ‘Laya’."
+    },
+    {
+     "text": "Hindustani theory names slow, medium and fast laya vilambit, madhya and drut",
+     "source": "s1",
+     "quote": "Vilambit (delayed, i.e., slow), Madhya (medium tempo) and Drut (fast)"
+    }
+   ]
+  },
+  {
+   "heading": "Sam, vibhag, tali and khali",
+   "body": "The sam is the starting matra of the cycle, on which the main rhythmic emphasis falls [s2]. The cycle is split into divisions called vibhags [s2]. Vibhags are not always the same length [s2]. Khali is a matra that counterbalances the sam [s2]. When a taal is kept by hand, the first beat of a vibhag is shown with a clap (tali), while an empty (khali) vibhag is shown with a wave or the back of the hand [s1].",
+   "claims": [
+    {
+     "text": "The sam is the starting matra of the cycle, on which the main rhythmic emphasis falls",
+     "source": "s2",
+     "quote": "The starting Matra of a Tala upon which the entire emphasis of the rhythm is laid is called ‘Sam’."
+    },
+    {
+     "text": "The cycle is split into divisions called vibhags",
+     "source": "s2",
+     "quote": "The Theka of a Tala is distributed into divisions called ‘Vibhag’."
+    },
+    {
+     "text": "Vibhags are not always the same length",
+     "source": "s2",
+     "quote": "The Vibhags may or may not be of equal duration."
+    },
+    {
+     "text": "Khali is a matra that counterbalances the sam",
+     "source": "s2",
+     "quote": "That Matra of a Tala which acts as a counterpoise for the ‘Sam’ to balance the rhythmic cycle is called ‘Khali’."
+    },
+    {
+     "text": "When a taal is kept by hand, the first beat of a vibhag is shown with a clap (tali), while an empty (khali) vibhag is shown with a wave or the back of the hand",
+     "source": "s1",
+     "quote": "the first beat of any vibhag is known as tali ('clap') and is accompanied by a clap of the hands, while an \"empty\" (khali) vibhag is indicated with a sideways wave of the dominant clapping hand (usually the right) or the placing of the back of the hand upon the base hand's palm instead."
+    }
+   ]
+  },
+  {
+   "heading": "Theka, and how this compares with bars",
+   "body": "The words that name the drum sounds are called bols [s2]. The theka is the basic set of bols that expresses a taal, and drummers elaborate on it [s2]. Vibhags are roughly like Western bars, but each cycle is counted additively in sections that may not have the same number of beats [s1]. A melody does not have to begin on the sam [s1]. So do not assume that the first word of a vocal line is the start of the cycle.",
+   "claims": [
+    {
+     "text": "The words that name the drum sounds are called bols",
+     "source": "s2",
+     "quote": "The words used to specify the sound produced while playing a Tala are called ‘Bol’."
+    },
+    {
+     "text": "The theka is the basic set of bols that expresses a taal, and drummers elaborate on it",
+     "source": "s2",
+     "quote": "Theka is the basic structure of a Tala which can be elaborated further"
+    },
+    {
+     "text": "Vibhags are roughly like Western bars, but each cycle is counted additively in sections that may not have the same number of beats",
+     "source": "s1",
+     "quote": "This is counted additively in sections (vibhag or anga) which roughly correspond to bars or measures but may not have the same number of beats"
+    },
+    {
+     "text": "A melody does not have to begin on the sam",
+     "source": "s1",
+     "quote": "melodies do not always begin on the first beat of the tala but may be offset"
+    }
+   ]
+  }
+ ],
+ "dj_application": [
+  {
+   "text": "Application by this course: Treat the sam as your 'one'. When you place a hot cue for a cut, put it on the sam you can hear in the drums, not automatically on the first syllable of the singer.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  },
+  {
+   "text": "Application by this course: A matra is not automatically one beat of the Mixxx beatgrid. Count the drum pattern against the grid for each track and note how many grid beats one cycle takes.",
+   "source": null,
+   "quote": null,
+   "course_inference": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://en.wikipedia.org/wiki/Tala_(music)",
+   "title": "Tala (music)",
+   "publisher": "Wikipedia",
+   "kind": "encyclopedia",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "s2",
+   "url": "https://www.nios.ac.in/media/documents/Hindustani_Music_242/hindustanimusictheorybook1/HMB1Ch3.pdf",
+   "title": "Elements of Tala (Hindustani Music, chapter 3)",
+   "publisher": "National Institute of Open Schooling (Government of India)",
+   "kind": "educational",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "type": "mcq",
+   "question": "What is the sam?",
+   "options": [
+    "The empty part of the cycle",
+    "The drum syllables",
+    "The first, most emphasised matra of the cycle",
+    "The speed of the music"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "The sam is the starting matra that carries the main emphasis [s2].",
+   "source": "s2",
+   "quote": "The starting Matra of a Tala upon which the entire emphasis of the rhythm is laid is called ‘Sam’."
+  },
+  {
+   "id": "q2",
+   "type": "mcq",
+   "question": "Which word means tempo?",
+   "options": [
+    "Theka",
+    "Vibhag",
+    "Laya",
+    "Khali"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Laya is the tempo of musical time [s2].",
+   "source": "s2",
+   "quote": "The tempo of the musical time is referred to as ‘Laya’."
+  },
+  {
+   "id": "q3",
+   "type": "truefalse",
+   "question": "Vibhags within a taal may be of unequal length.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Vibhags may or may not be equal [s2].",
+   "source": "s2",
+   "quote": "The Vibhags may or may not be of equal duration."
+  },
+  {
+   "id": "q4",
+   "type": "mcq",
+   "question": "What is a theka?",
+   "options": [
+    "A song section",
+    "The basic pattern of bols for a taal",
+    "A type of drum",
+    "A hand wave"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "The theka is the basic structure of the taal, built from bols [s2].",
+   "source": "s2",
+   "quote": "Theka is the basic structure of a Tala"
+  },
+  {
+   "id": "q5",
+   "type": "truefalse",
+   "question": "A melody must always start on the sam.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Melodies may be offset from the first beat [s1].",
+   "source": "s1",
+   "quote": "melodies do not always begin on the first beat of the tala but may be offset"
+  },
+  {
+   "id": "q6",
+   "type": "mcq",
+   "question": "In hand-keeping a taal, how is a khali vibhag shown?",
+   "options": [
+    "With a finger snap",
+    "With a wave or the back of the hand",
+    "With a louder clap",
+    "By stopping the music"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Khali is shown without a clap [s1].",
+   "source": "s1",
+   "quote": "while an \"empty\" (khali) vibhag is indicated with a sideways wave of the dominant clapping hand (usually the right) or the placing of the back of the hand upon the base hand's palm instead."
+  }
+ ],
+ "practice": [
+  {
+   "id": "p1",
+   "type": "count",
+   "instructions": "Play 'Kangna Tera Ni' in Mixxx. Once the drums are steady, tap along and find where the drum pattern starts again. Count the grid beats from one restart to the next, at least four cycles in a row.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "Your count returns to 1 at the same point of the drum pattern every time. If it slips, restart and listen to the bass strokes."
+  },
+  {
+   "id": "p2",
+   "type": "mixxx_drill",
+   "instructions": "Load 'Dil Luteya'. Set hot cue 1 on a restart of the drum cycle that you hear as the sam, then add cues one and two cycles later. Play from each cue.",
+   "folders": [
+    "punjabi"
+   ],
+   "drill_id": "L1.D2",
+   "self_check": "All three cues should sound like the same place in the pattern. Also check whether the vocal line starts before, on or after your cue."
+  },
+  {
+   "id": "p3",
+   "type": "listen",
+   "instructions": "Compare the two points where you hear the heaviest drum emphasis and the lightest part of the cycle in 'Aahun Aahun'. Clap on the first and wave on the second.",
+   "folders": [
+    "bollywood"
+   ],
+   "drill_id": null,
+   "self_check": "You can keep clap and wave going for a whole verse without losing your place. This is your own ear test; the sources give no answer for this track."
+  }
+ ],
+ "caveats": [
+  "The sources describe Hindustani (North Indian) theory. Carnatic (South Indian) music organises tala with different units and names.",
+  "Film and pop songs are not classical performances. Using taal words to describe them is a practical listening tool in this course.",
+  "Spellings vary: taal/tala, theka/theke, vibhag/vibhaga."
+ ],
+ "glossary": [
+  {
+   "term": "taal (tala)",
+   "definition": "Repeating rhythmic cycle; similar to meter",
+   "source": "s1"
+  },
+  {
+   "term": "avartan",
+   "definition": "One complete cycle",
+   "source": "s2"
+  },
+  {
+   "term": "matra",
+   "definition": "Time unit (beat) of a taal",
+   "source": "s2"
+  },
+  {
+   "term": "vibhag",
+   "definition": "Division of the cycle",
+   "source": "s2"
+  },
+  {
+   "term": "sam",
+   "definition": "First, emphasised matra",
+   "source": "s2"
+  },
+  {
+   "term": "tali",
+   "definition": "Clapped division start",
+   "source": "s2"
+  },
+  {
+   "term": "khali",
+   "definition": "Empty, waved counterweight to sam",
+   "source": "s2"
+  },
+  {
+   "term": "bol",
+   "definition": "Spoken name of a drum stroke",
+   "source": "s2"
+  },
+  {
+   "term": "theka",
+   "definition": "Basic bol pattern of a taal",
+   "source": "s2"
+  },
+  {
+   "term": "laya",
+   "definition": "Tempo",
+   "source": "s2"
+  }
+ ]
+}
