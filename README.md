@@ -137,3 +137,8 @@ These wait on the hardware tests above:
 - Demo mode with a ghost overlay
 - The Lesson 9 grid audit with Beat This
 - Pre-synthesised live cues
+
+
+## Credits
+BPM and key data provided by [GetSongBPM.com](https://getsongbpm.com).
+Lyrics from [LRCLIB](https://lrclib.net).
